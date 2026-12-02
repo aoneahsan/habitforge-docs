@@ -1,9 +1,10 @@
 # Packages — HabitForge docs
 
-**Last Updated:** 2026-11-16
+**Last Updated:** 2026-12-02
 
-Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4 (`packageManager`), `npmMinimalAgeGate: 0`.
-Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is excluded from the published site
+Node 26.14.0 (`.nvmrc`, `engines.node >=26.14.0`), Yarn 4.19.0 (`packageManager`), `npmMinimalAgeGate: 0`.
+Direct packages match the latest stable registry releases. Compatible transitive resolutions were refreshed with
+`yarn up -R '*'`. This file is excluded from the published site
 (`docusaurus.config.ts` → docs `exclude`).
 
 | Package | Range | Kind | Purpose |
@@ -16,9 +17,32 @@ Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is exclude
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting |
 | `react` / `react-dom` | ^19.3.1 | runtime | The UI runtime |
 | `@docusaurus/module-type-aliases`, `types` | ^3.10.2 | dev | Types for `yarn typecheck` |
-| `@types/node` | ^26.6.6 | dev | Node types for the config and the site-pages plugin |
-| `@types/react` | ^19.3.0 | dev | React types |
-| `typescript` | ~7.0.2 | dev | `yarn typecheck`. The site runs no `typescript-eslint` and no Capacitor CLI, the two tools that hold the rest of the fleet on 6.0 |
+| `@types/node` | ^26.6.11 | dev | Node types for the config and the site-pages plugin |
+| `@types/react` / `@types/react-dom` | ^19.3.3 / ^19.3.0 | dev | React types |
+| `oxlint` / `oxlint-tsgolint` | 1.96.0 / 7.0.2009 | dev | Type-aware lint, denying warnings, unsafe `any`, deprecated APIs, console calls and suspicious patterns |
+| `typescript` | ~7.0.2 | dev | Strict `yarn typecheck:clean`. The site runs no `typescript-eslint` and no Capacitor CLI, the two tools that hold the rest of the fleet on 6.0 |
+
+`yarn gates` runs the clean TypeScript check, type-aware lint and the existing build (claim, feed and SEO contract
+checks included). `yarn install --immutable` succeeds with `YN0086` warnings from Docusaurus and Algolia transitive
+peer declarations; the site's direct peers are satisfied. The warnings are recorded, not suppressed.
+
+## Remaining upstream advisories
+
+The recursive moderate-or-higher Yarn audit found 28 entries on 2026-12-02 (3 critical, 21 high, 4 moderate),
+down from 142 before the compatible refresh. These packages are used by the site generator and its development
+toolchain; the deployed output is static. Parent constraints rule out a safe forced transitive major:
+
+| Affected package | Locked version | Parent constraint | Latest registry release | Recheck trigger |
+|---|---:|---|---:|---|
+| `tinypool` | 1.1.1 | `@docusaurus/core@3.10.2` requires `^1.0.2` | 2.2.0 | Docusaurus adopts 2.x |
+| `websocket-driver` | 0.7.5 | `sockjs@0.3.24` requires `^0.7.4` | 0.8.3 | `sockjs` adopts 0.8.x or Docusaurus replaces its dev-server chain |
+| `tar` | 7.5.24 | `node-gyp@13.1.0` requires `^7.5.7` | 8.0.5 | `node-gyp` adopts 8.x |
+| `serialize-javascript` | 6.0.2 | `copy-webpack-plugin@11.0.0` and `css-minimizer-webpack-plugin@5.0.1` require 6.x | 7.1.4 | Docusaurus adopts newer webpack plugins |
+| `uuid` | 8.3.2 | `sockjs@0.3.24` requires 8.x | 14.0.3 | `sockjs` adopts a safe major |
+| `whatwg-encoding` | 3.1.1 | `encoding-sniffer@0.2.1` requires 3.x | 3.1.1 | Parent adopts `encoding-sniffer@1.x` |
+
+Recheck after the next Docusaurus, Node toolchain or parent package release. No advisory is marked fixed by a
+successful build alone.
 
 ## Workarounds
 

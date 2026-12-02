@@ -28,8 +28,8 @@ type Rival = {
   features: Record<string, Fact>;
 };
 
-const RIVALS = data.competitors as Rival[];
-const OURS = data.ours as Record<string, string>;
+const RIVALS: readonly Rival[] = data.competitors;
+const OURS: Record<string, string> = data.ours;
 
 const longDate = (iso: string): string =>
   new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
@@ -42,11 +42,15 @@ function priceText(price: Price): string {
   if (price.amount === null) return w.amountNotStated;
   if (price.amount === 0) return w.free;
   const money = Number.isInteger(price.amount) ? `$${price.amount}` : `$${price.amount.toFixed(2)}`;
-  const period = w.period[price.period as keyof typeof w.period];
+  const period = Object.entries(w.period).find(([key]) => key === price.period)?.[1];
   return period ? `${money} ${period}` : money;
 }
 
-const statusText = (status: string): string => w.status[status as keyof typeof w.status];
+const statusText = (status: string): string => {
+  const label = Object.entries(w.status).find(([key]) => key === status)?.[1];
+  if (!label) throw new Error(`RivalFacts: unknown feature status "${status}"`);
+  return label;
+};
 
 /** A link to a third party: a new tab, no ranking credit, no referrer. */
 export function Out({ href, children }: { href: string; children: ReactNode }): ReactNode {

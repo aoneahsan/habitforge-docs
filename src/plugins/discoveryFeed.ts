@@ -13,6 +13,32 @@ export type FeedItem = {
   updatedAt: Date;
 };
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+/** Validate the fields consumed by the feed and sitemap plugins before using Docusaurus plugin output. */
+export function isDocsContent(value: unknown): value is LoadedContent {
+  return isRecord(value) && Array.isArray(value.loadedVersions) && value.loadedVersions.every((version: unknown) =>
+    isRecord(version) && typeof version.isLast === 'boolean' && Array.isArray(version.docs) &&
+    isRecord(version.sidebars) && version.docs.every((doc: unknown) =>
+      isRecord(doc) && typeof doc.title === 'string' && typeof doc.description === 'string' &&
+      typeof doc.permalink === 'string' && typeof doc.id === 'string' && isRecord(doc.frontMatter)
+    )
+  );
+}
+
+/** Validate the blog fields read by the feed and sitemap pages. */
+export function isBlogContent(value: unknown): value is BlogContent {
+  return isRecord(value) && typeof value.blogTitle === 'string' &&
+    typeof value.blogDescription === 'string' && Array.isArray(value.blogPosts) &&
+    value.blogPosts.every((post: unknown) => isRecord(post) && isRecord(post.metadata) &&
+      typeof post.metadata.title === 'string' && typeof post.metadata.description === 'string' &&
+      typeof post.metadata.permalink === 'string' &&
+      (typeof post.metadata.date === 'string' || post.metadata.date instanceof Date)
+    );
+}
+
 export default function discoveryFeed(): Plugin {
   let items: FeedItem[] = [];
   return {
@@ -48,7 +74,8 @@ export default function discoveryFeed(): Plugin {
 export function docsFeedItems(allContent: AllContent): FeedItem[] {
   const instances = allContent['docusaurus-plugin-content-docs'] ?? {};
   const items = Object.values(instances).flatMap((raw) => {
-    const content = raw as LoadedContent;
+    if (!isDocsContent(raw)) throw new Error('discovery-feed: docs plugin returned invalid content');
+    const content = raw;
     const versions = content.loadedVersions.filter((version) => version.isLast);
     return versions.flatMap((version) =>
       version.docs.flatMap((doc) => {
@@ -90,9 +117,12 @@ export function docsFeedItems(allContent: AllContent): FeedItem[] {
  * @returns one entry per listed post, newest first
  */
 export function blogFeedItems(allContent: AllContent): FeedItem[] {
-  const instances = (allContent['docusaurus-plugin-content-blog'] ?? {}) as Record<string, BlogContent | undefined>;
+  const instances = allContent['docusaurus-plugin-content-blog'] ?? {};
   const items = Object.values(instances)
-    .flatMap((content) => content?.blogPosts ?? [])
+    .flatMap((content) => {
+      if (!isBlogContent(content)) throw new Error('discovery-feed: blog plugin returned invalid content');
+      return content.blogPosts;
+    })
     .filter((post) => !post.metadata.unlisted)
     .flatMap(({ metadata }) => {
       const updatedAt = parseDate(metadata.date);
@@ -115,7 +145,7 @@ export function siteFeedItems(allContent: AllContent): FeedItem[] {
 }
 
 function sortNewestFirst(items: FeedItem[]): FeedItem[] {
-  return items.sort(
+  return items.toSorted(
     (left, right) =>
       right.updatedAt.getTime() - left.updatedAt.getTime() ||
       left.permalink.localeCompare(right.permalink),

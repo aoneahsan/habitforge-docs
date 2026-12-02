@@ -1,10 +1,11 @@
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed';
 import { seoRedirects } from './plugins/seo-redirects.mts';
+import sitePagesPlugin, { withLastmod } from './plugins/site-pages';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 
@@ -246,9 +247,7 @@ const config: Config = {
           // One date source for every URL (plugins/site-pages.ts): a doc its own date, a page that lists others the
           // newest of what it lists. An undated URL fails the build.
           createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) =>
-            (require('./plugins/site-pages') as typeof import('./plugins/site-pages')).withLastmod(
-              await defaultCreateSitemapItems(params),
-            ),
+            withLastmod(await defaultCreateSitemapItems(params)),
         },
         gtag: undefined,
       } satisfies Preset.Options,
@@ -260,7 +259,7 @@ const config: Config = {
     // The retired /docs/tags/* pages lead to real pages; plugins/seo-contract.mts re-checks every one after the build.
     ['@docusaurus/plugin-client-redirects', { redirects: seoRedirects(fileURLToPath(new URL('.', import.meta.url))) }],
     // /sitemap and /feed as readable pages, and the dates sitemap.xml carries (plugins/site-pages.ts).
-    (require('./plugins/site-pages') as typeof import('./plugins/site-pages')).default,
+    sitePagesPlugin,
     /**
      * 🔴 THE CLAIM GATE — it reads the BUILT output, never the source.
      *
@@ -279,7 +278,6 @@ const config: Config = {
       return {
         name: 'habitforge-claim-gate',
         async postBuild({ outDir }: { outDir: string }) {
-          const { readdirSync, readFileSync, statSync } = await import('node:fs');
           const { join } = await import('node:path');
           const { RETIRED_CLAIMS, PLAY_LISTING_LIVE, NOT_LISTED_PATTERN } = await import('./src/lib/publicClaims');
 
@@ -337,8 +335,8 @@ const config: Config = {
               'habitforge-claim-gate: no built file says the Android app is unlisted, but PLAY_LISTING_LIVE is false — either the flips ran early or this gate is reading nothing.',
             );
           }
-          console.log(
-            `habitforge-claim-gate: ${files.length} built files scanned, 0 retired claims, ${notListedLines} truthful "not listed" file(s).`,
+          process.stdout.write(
+            `habitforge-claim-gate: ${files.length} built files scanned, 0 retired claims, ${notListedLines} truthful "not listed" file(s).\n`,
           );
         },
       };

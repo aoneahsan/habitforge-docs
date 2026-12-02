@@ -11,10 +11,9 @@
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
-import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
-import { blogFeedItems, siteFeedItems } from '../src/plugins/discoveryFeed';
+import { blogFeedItems, isBlogContent, isDocsContent, siteFeedItems } from '../src/plugins/discoveryFeed';
 import { APPS_LASTMOD } from '../src/data/platforms';
 
 /**
@@ -161,9 +160,10 @@ function docsGroups(version: DocsVersion): SiteGroup[] {
  * @returns no group, or the Blog group
  */
 function blogGroup(allContent: AllContent): SiteGroup[] {
-  const blog = allContent['docusaurus-plugin-content-blog']?.['default'] as BlogContent | undefined;
+  const blog = allContent['docusaurus-plugin-content-blog']?.['default'];
   const posts = blogFeedItems(allContent);
   if (blog === undefined || posts.length === 0) return [];
+  if (!isBlogContent(blog)) throw new Error('site-pages: blog plugin returned invalid content');
   const index: SitePage = { permalink: `${siteBase}/blog`, title: blog.blogTitle, description: blog.blogDescription, tags: [] };
   const pages = posts.map((post) => ({ permalink: post.permalink, title: post.title, description: post.description, tags: [] }));
   return [{ kind: 'category', key: index.permalink, label: 'Blog', pages: [index, ...pages] }];
@@ -178,10 +178,11 @@ function blogGroup(allContent: AllContent): SiteGroup[] {
  * @throws when the docs plugin (id "default") is off
  */
 function collect(allContent: AllContent, context: LoadContext): SitePagesData {
-  const docs = allContent[DOCS_PLUGIN]?.['default'] as DocsContent | undefined;
+  const docs = allContent[DOCS_PLUGIN]?.['default'];
   if (docs === undefined) {
     throw new Error('site-pages: /sitemap and /feed list the docs, so the docs plugin (id "default") must be on.');
   }
+  if (!isDocsContent(docs)) throw new Error('site-pages: docs plugin returned invalid content');
   const version = docs.loadedVersions.find((loaded) => loaded.isLast) ?? docs.loadedVersions[0];
   const entries = siteFeedItems(allContent).map((item) => ({
     permalink: item.permalink,
