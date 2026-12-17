@@ -146,13 +146,14 @@ const FEATURES: FeatureItem[] = [
     ),
   },
   {
-    title: 'Web now, Android in testing',
+    title: 'On the web and on Android',
     icon: DevicesIcon,
     href: '/docs/apps/android',
     description: (
       <>
-        Use it in any browser, or add the web app to your home screen. It works
-        offline and syncs when you reconnect. The Android app is on Google Play.
+        Use it in any browser, or add the web app to your home screen. If the
+        connection drops, check-ins wait on your device and go up when it
+        returns. The Android app is on Google Play.
       </>
     ),
   },

@@ -5,7 +5,7 @@ description: 'Official documentation for HabitForge, a habit tracker that draws 
 sidebar_position: 1
 slug: /
 last_update:
-  date: 2026-10-29
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - habit tracker
@@ -34,7 +34,8 @@ It runs as a web app and as an [Android app on Google Play](https://play.google.
 - **Watch the rope** — each habit's strength, from your current streak (40 per cent), your habits' average (30 per cent) and today's progress (30 per cent).
 - **Read your week** in [analytics](./features/analytics.md), unlock [achievements](./features/achievements.md), and join the [community](./features/community.md).
 - **Make it yours** with [ten appearance settings](./features/themes.md), dark mode included, that follow your account.
-- **Keep tracking offline** — the web app is a PWA that queues check-ins without a connection.
+- **Follow a course** day by day with a [template](./habits/templates.md), from day 1 or from wherever you have reached.
+- **Keep checking in when the connection drops** — check-ins wait on your device and go up when it returns.
 
 ## About this site
 

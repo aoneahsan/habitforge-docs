@@ -22,7 +22,7 @@ const sidebars: SidebarsConfig = {
         type: 'generated-index',
         slug: '/habits',
         description:
-          'Create a habit, check in, and read what the rope says: streaks, rope strength, points and levels, and how to pause or delete a habit.',
+          'Create a habit or start one from a template, check in, and read what the rope says: streaks, strength, points and levels, and how to pause or delete one.',
       },
       items: [
         'habits/create',
@@ -30,6 +30,7 @@ const sidebars: SidebarsConfig = {
         'habits/rope-strength',
         'habits/levels-and-points',
         'habits/manage',
+        'habits/templates',
       ],
     },
     {
@@ -57,7 +58,7 @@ const sidebars: SidebarsConfig = {
         type: 'generated-index',
         slug: '/apps',
         description:
-          'Run HabitForge as a web app that installs to your home screen and works offline, or as the Android app on Google Play.',
+          'Run HabitForge as a web app that installs to your home screen and keeps check-ins when the connection drops, or as the Android app on Google Play.',
       },
       items: [
         'apps/install-and-offline',

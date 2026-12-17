@@ -1,11 +1,11 @@
 ---
 id: changelog
 title: Changelog
-description: 'What is new in HabitForge, latest first: the 1.0 rebuild with offline check-ins, scored challenges, a generous free tier, and the pre-release history before it.'
+description: 'What is new in HabitForge, latest first: templates for courses with numbered days, AI drafts and Speak, card payments, and the rebuild and history before them.'
 sidebar_label: Changelog
 sidebar_position: 1
 last_update:
-  date: 2026-10-29
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - changelog
@@ -19,6 +19,18 @@ keywords:
 # Changelog
 
 **What is new in HabitForge, latest first.** These notes mirror the app's release notes, so what you read here matches what shipped.
+
+## Web — 2026-12-17 — templates: follow a course by its numbered days
+
+A habit can now follow a template: a list of numbered days with something to tick on each. The first one is
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course),
+180 days. Start on the day you have reached, tick what it asks for, and finish it from its own page or with the usual
+check-in on Today. A missed day waits for you to come back to it. Anybody can send us a template, and we read each one
+before it goes on the list. Details: [Templates](../habits/templates.md).
+
+Three faults are gone with it. Enter did nothing in fields that take several lines, since 2 December. A check-in made
+after the connection dropped could be lost, and is now kept on the device until it has been sent. On a phone, the open
+tab in Settings could be off the edge of the screen. The Android app gets all of this with its next release.
 
 ## Web — 2026-10-29 — card only, a clearer privacy policy, and HabitForge on Google Play
 

@@ -18,7 +18,15 @@
   color: var(--ifm-color-primary);
 }
 
+/* The gap between two rows of cards is the gap between two columns. */
+.features :global(.row) {
+  row-gap: calc(var(--ifm-spacing-horizontal) * 2);
+}
+
+/* 🔴 The card is a link, and a link is drawn as running text unless it is told otherwise: until 2026-12-17 its border
+   came out in pieces, across the icon and the last line of the words. */
 .featureCard {
+  display: block;
   padding: 1.5rem;
   border-radius: 14px;
   border: 1px solid var(--ifm-color-emphasis-200);
@@ -28,6 +36,7 @@
 }
 
 .featureCard:hover {
+  text-decoration: none;
   transform: translateY(-2px);
   /* ember-500 #ef4f35, was orange-500 rgba(249,115,22,…) */
   box-shadow: 0 8px 24px -12px rgba(239, 79, 53, 0.35);

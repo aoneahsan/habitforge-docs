@@ -5,7 +5,7 @@ description: Edit a habit's details, pause it while you are away, or delete it f
 sidebar_label: Manage habits
 sidebar_position: 5
 last_update:
-  date: 2026-09-01
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - habits
@@ -30,7 +30,7 @@ Pausing takes a habit off your daily list without losing your history. Use it wh
 
 ## Delete
 
-Deleting removes the habit and its history permanently. This cannot be undone, so pause instead if you might return to the habit later.
+Deleting removes the habit and its history permanently, including your place in a [template](./templates.md) if it followed one. This cannot be undone, so pause instead if you might return to the habit later.
 
 ## Tips
 

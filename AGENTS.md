@@ -1,6 +1,6 @@
 # HabitForge Docs — Project Guide
 
-**Last Updated**: 2026-12-02
+**Last Updated**: 2026-12-17
 
 <!-- fleet:node-26-14-0 v1 --> Node 26.14.0 (.nvmrc), packages latest — 2026-12-02
 
@@ -26,9 +26,9 @@ Public documentation / knowledge-base site for **HabitForge** (a habit tracker t
 
 - **Framework**: Docusaurus 3 (`@docusaurus/core` ^3.10.2), React 19, TypeScript ~7.0.2, Yarn 4.
 - **Search**: `@easyops-cn/docusaurus-search-local` (offline local search — no Algolia signup).
-- **Content**: 17 Markdown doc pages describing the REAL app (rewritten 2026-07-23): `intro` + `getting-started`, `habits/` ×5 (create, check-ins-and-streaks, rope-strength, levels-and-points, manage), `features/` ×5 (analytics, achievements, community, themes, reminders-and-notifications), `apps/` ×2 (install-and-offline, android), `reference/` ×3 (changelog, privacy-and-terms, support), plus 4 generated-index category pages. **HabitForge has NO trackers/timers/journals/browser-extension/iOS** — the old generic-template content (extension, timers, trackers, journals, productivity, mobile-iOS, etc.) was deleted 2026-07-23.
+- **Content**: Markdown doc pages describing the REAL app (rewritten 2026-07-23): `intro` + `getting-started`, `habits/` ×6 (create, check-ins-and-streaks, rope-strength, levels-and-points, manage, templates), `features/` ×7 (analytics, achievements, community, themes, reminders-and-notifications, ai-and-speak, tours-and-walkthrough), `apps/` ×2 (install-and-offline, android), `reference/` ×3 (changelog, privacy-and-terms, support), and the `compare/`, `developers/` and `white-label/` folders, plus generated-index category pages. **HabitForge has NO trackers/timers/journals/browser-extension/iOS** — the old generic-template content (extension, timers, trackers, journals, productivity, mobile-iOS, etc.) was deleted 2026-07-23.
 - **AEO/SEO**: `robots.txt` (AI-bot allowlist + sitemap directive), `llms.txt` (llmstxt.org format), `pricing.md` (machine-readable — 🔴 rewritten 2026-09-03: it had said the paid plans were *not yet available for purchase*, false since W2; it now mirrors the app's generated `/pricing.md` and names it as the source), site-wide JSON-LD (`WebSite` + `Organization` + `Person` + `SoftwareApplication`), Docusaurus sitemap plugin. Every page carries distinct `title`/`description` + `last_update` front-matter.
-- **Deploy target**: **GitHub Pages** (public repo) on the custom domain `habitforge-docs.aoneahsan.com` via `static/CNAME`, served from the `gh-pages` branch: build locally, then publish `build/` there by hand as a commit named `Deploy <main hash>: <what changed>` (last: `3af6471`, 2026-11-20). No GitHub Actions workflow since 2026-10-31 (`09c6c4c`). There is no Firebase config in this repo.
+- **Deploy target**: **GitHub Pages** (public repo) on the custom domain `habitforge-docs.aoneahsan.com` via `static/CNAME`, served from the `gh-pages` branch: build locally, then publish `build/` there by hand as a commit named `Deploy <main hash>: <what changed>`. The last one is at the top of `git log o/gh-pages`, once that branch is fetched by name (`git fetch o +refs/heads/gh-pages:refs/remotes/o/gh-pages`; a plain fetch brings `main` only). No GitHub Actions workflow since 2026-10-31 (`09c6c4c`). There is no Firebase config in this repo.
 - **Brand**: **ember on iron** — the app's own tokens, not a second palette. Light primary `#d03b23` (ember-600), dark `#ff7b63` (ember-400), dark ground `#120c0a` (iron-950); the `--hf-gradient-fire` is now one hue darkening (ember-500→700). Changed 2026-09-01: the old orange→red gradient came from a Radix theme the app no longer uses, the OG share card built the same day is ember/iron, and the old light primary `#ea580c` scored **3.56** against white — below AA. `src/css/custom.css` carries the measurements.
 
 ---
@@ -106,7 +106,7 @@ carve-out that was **REVOKED**. No default sub-agent may be used for any work, e
 - **Blog:** `blog/` holds the team's posts, one `.md` each (front matter: `slug`, `title`, `description`, `authors: [team]`, `image`, `date`; `{/* truncate */}` after the opening line), each image in `static/img/social/`. Empty, the blog stays off; the first post turns on the blog, its RSS and Atom feeds, its search index, its dated sitemap entries (a post is dated by its own `date`, never git), its place on `/sitemap`, `/feed` and `/feed.xml`, and the Blog links. The words live in `src/data/blog.ts` (2026-11-22).
 - Identifiers for app stores / Capacitor app id / npm: **N/A** for this docs site (those belong to the parent HabitForge app, not the docs).
 - Sitemap is regenerated on every `yarn build` (46 URLs as of 2026-07-23).
-- Editing docs: every page needs `title`, `description`, and `last_update.date` front-matter. Keep pages **brief and honest** (definition-first opening sentence, a few internal links) — the docs-are-a-footnote rule applies; do not pad to a fixed word count.
+- Editing docs: every page needs `title`, `description`, and `last_update.date` front-matter. 🔴 **The Arabic course's day list never enters this repository** (it is public; the list belongs to its author): name the template, link its page, quote no days. Keep pages **brief and honest** (definition-first opening sentence, a few internal links) — the docs-are-a-footnote rule applies; do not pad to a fixed word count.
 
 <!-- RULE:main-context-model-workflow v2026-07-16 -->
 <!-- Marker kept so the fleet write stays a no-op; the prose it guarded is now the pointer table above. -->

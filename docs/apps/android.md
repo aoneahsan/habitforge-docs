@@ -5,7 +5,7 @@ description: HabitForge on Android is a native app with over-the-air updates, so
 sidebar_label: The Android app
 sidebar_position: 2
 last_update:
-  date: 2026-10-29
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - android
@@ -21,7 +21,7 @@ keywords:
 
 **The HabitForge Android app is on Google Play:** [install it from its store page](https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge). This page describes what the native app adds.
 
-The web app works on Android too: it installs to the home screen and works offline — see [Install and offline](./install-and-offline.md).
+The web app works on Android too, and installs to the home screen. [Install and offline](./install-and-offline.md) says what it does when the connection drops.
 
 There is no iOS app yet, because it needs an Apple Developer account. On iPhone or iPad, use the web app and [add it to your home screen](./install-and-offline.md).
 
@@ -39,7 +39,7 @@ Sign-in on Android is **Google-only**, using the device's native account picker.
 
 ## Tips
 
-- **Use the web app on your phone in the meantime** — [add it to your home screen](./install-and-offline.md) and it behaves like an installed app.
+- **Prefer the browser?** [Add the web app to your home screen](./install-and-offline.md) and it opens like an installed app.
 - **Enable notifications only if you want them** — the rope works fine as a silent cue.
 - **Your data follows your Google account**, so the Android app and the web app stay in sync.
 

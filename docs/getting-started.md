@@ -5,7 +5,7 @@ description: Open HabitForge in any browser, sign in with Google, and create you
 sidebar_label: Get started
 sidebar_position: 2
 last_update:
-  date: 2026-10-29
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - getting started
@@ -22,7 +22,7 @@ topics:
 ## Open the app
 
 - **On the web:** go to [habitforge.aoneahsan.com](https://habitforge.aoneahsan.com) in any modern browser. It works on desktop and mobile.
-- **On Android:** install HabitForge from [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge), or open the web app in Chrome and [add it to your home screen](./apps/install-and-offline.md) — it installs and works offline. See [The Android app](./apps/android.md) for what the native app adds.
+- **On Android:** install HabitForge from [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge), or open the web app in Chrome and [add it to your home screen](./apps/install-and-offline.md) — it opens like an installed app. See [The Android app](./apps/android.md) for what the native app adds.
 
 There is no iOS app yet. On an iPhone or iPad, use the web app in Safari and [add it to your home screen](./apps/install-and-offline.md).
 
@@ -38,7 +38,7 @@ Your habits, streaks and settings sync to that Google account, so signing in on 
 
 ## Create your first habit
 
-A habit is something you want to build, break or maintain. From the dashboard, give it a name and a schedule, then check in each day to start a streak. The full walkthrough is in [Create a habit](./habits/create.md).
+A habit is something you want to build, break or maintain. From the dashboard, give it a name and a schedule, then check in each day to start a streak. The full walkthrough is in [Create a habit](./habits/create.md). Following a course or a routine with its own numbered days? [Start from a template](./habits/templates.md) instead.
 
 ## Tips
 

@@ -1,11 +1,11 @@
 ---
 id: install-and-offline
 title: Install and offline
-description: HabitForge is a PWA — install it to your home screen from any browser and keep checking in offline. Check-ins made without a connection sync when you reconnect.
+description: Install HabitForge to your home screen from any browser. If the connection drops while it is open, check-ins are kept on your device and sent when it returns.
 sidebar_label: Install & offline
 sidebar_position: 1
 last_update:
-  date: 2026-10-29
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - pwa
@@ -19,7 +19,7 @@ keywords:
 
 # Install and offline
 
-**HabitForge is a Progressive Web App (PWA), so you can install it to your home screen and keep tracking without a connection.** No app store is required for the web version — the browser installs it.
+**HabitForge is a Progressive Web App (PWA), so you can install it to your home screen from the browser.** It needs a connection to open. If the connection drops while it is open, you can still check in.
 
 ## Install from the browser
 
@@ -29,24 +29,22 @@ keywords:
 
 Once installed, HabitForge opens in its own window like any other app.
 
-## Offline support
+## When the connection drops
 
-HabitForge keeps working when you lose connectivity:
+HabitForge covers the page with a short message, which counts any check-ins still waiting. Press **Carry on offline** to go back to what you were doing:
 
-- Your habits and recent data are cached on the device.
-- **Check-ins you make offline are queued** and sync automatically when you reconnect.
-- The header shows when you are offline so you know changes are pending.
-
-Because sync is automatic, you rarely have to think about it — track as usual and HabitForge reconciles when the network returns.
+- **Check-ins still work.** Each one is kept on your device with the time you made it and sent when the connection returns. The numbered days of a [template](../habits/templates.md) work the same way.
+- **Everything else waits.** Friends, the community, the leaderboard, your export and your account need a connection, and so does a page you have not opened yet.
+- **The message leaves by itself** once you are back online.
 
 ## Tips
 
 - **Install it** so a home-screen tap is all it takes to check in.
-- **Trust the queue.** Offline check-ins are not lost; they sync later.
+- **Open the page you will need while you still have a signal.**
 - **On iOS, add to home screen** for a full-window, app-like experience.
 
 ## Where to next
 
-- [The Android app](./android.md) — what the native build adds, once it ships.
+- [The Android app](./android.md) — what the native app adds.
 - [Get started](../getting-started.md) — open the app and sign in.
 - [Themes and customiser](../features/themes.md) — set your look once, keep it everywhere.

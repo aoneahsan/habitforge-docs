@@ -5,7 +5,7 @@ description: Create a habit with a name, category, kind and schedule, plus the o
 sidebar_label: Create a habit
 sidebar_position: 1
 last_update:
-  date: 2026-09-01
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - habits
@@ -29,6 +29,8 @@ keywords:
 
 That is enough to save. The habit appears on your dashboard, ready for its first check-in.
 
+Following a course, a book or a routine that says what to do on each day? [Start from a template](./templates.md) and the habit brings its numbered days with it.
+
 ## The habit loop
 
 HabitForge is built around the cue → routine → reward loop from Charles Duhigg's *The Power of Habit*, extended with two more fields:
@@ -51,4 +53,5 @@ These fields are optional, but filling in a concrete **cue** and **reward** tend
 
 - [Check-ins and streaks](./check-ins-and-streaks.md) — how showing up builds a streak.
 - [Rope strength](./rope-strength.md) — what the strength meter shows.
+- [Templates](./templates.md) — follow a course by its numbered days.
 - [Manage habits](./manage.md) — edit, pause, or delete.

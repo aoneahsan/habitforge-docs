@@ -21,14 +21,15 @@ This file follows the [llmstxt.org](https://llmstxt.org) format and gives AI age
 - Achievements with a celebration moment and bonus points
 - An optional, opt-in community: feed, comments, challenges, friends, and a leaderboard, with report and block moderation
 - Light and dark themes plus a full theme customizer
-- Offline support as a Progressive Web App; check-ins made offline sync on reconnect
+- Templates: follow a course or a routine by its numbered days, with items to tick on each; the first is a 180-day Arabic course
+- Installs as a Progressive Web App; it needs a connection to open, and check-ins made after the connection drops wait on the device and are sent when it returns
+- An API with access keys, an MCP connection for AI assistants, signed webhooks and a calendar feed
 - Automatic in-app updates on the Android app
 
 ## What it does not do
 
 - No iOS app (there is no Apple Developer account); iPhone/iPad users run the web app
 - No browser extension
-- No public REST or GraphQL API and no programmatic integrations
 - No email/password or Apple sign-in — Google sign-in only
 - It does not provide health-care advice
 
@@ -47,12 +48,14 @@ This file follows the [llmstxt.org](https://llmstxt.org) format and gives AI age
 - Check-ins and streaks: https://habitforge-docs.aoneahsan.com/docs/habits/check-ins-and-streaks
 - Rope strength: https://habitforge-docs.aoneahsan.com/docs/habits/rope-strength
 - Levels and points: https://habitforge-docs.aoneahsan.com/docs/habits/levels-and-points
+- Templates: https://habitforge-docs.aoneahsan.com/docs/habits/templates — the list itself: https://habitforge.aoneahsan.com/templates
 - Analytics: https://habitforge-docs.aoneahsan.com/docs/features/analytics
 - Achievements: https://habitforge-docs.aoneahsan.com/docs/features/achievements
 - Community: https://habitforge-docs.aoneahsan.com/docs/features/community
 - Themes and customizer: https://habitforge-docs.aoneahsan.com/docs/features/themes
 - Install and offline: https://habitforge-docs.aoneahsan.com/docs/apps/install-and-offline
 - The Android app: https://habitforge-docs.aoneahsan.com/docs/apps/android
+- Developers (API, MCP, webhooks, calendar feed): https://habitforge-docs.aoneahsan.com/docs/developers
 - Changelog: https://habitforge-docs.aoneahsan.com/docs/reference/changelog
 - Privacy and terms: https://habitforge-docs.aoneahsan.com/docs/reference/privacy-and-terms
 - Support: https://habitforge-docs.aoneahsan.com/docs/reference/support

@@ -5,7 +5,7 @@ description: Where to read HabitForge's privacy policy and terms, how sign-in an
 sidebar_label: Privacy & terms
 sidebar_position: 2
 last_update:
-  date: 2026-07-23
+  date: 2026-12-17
   author: Ahsan Mahmood
 topics:
   - privacy
@@ -32,14 +32,14 @@ The in-app pages are the source of truth. If anything here differs from them, fo
 ## The essentials
 
 - **Sign-in is Google-only.** HabitForge uses your Google account to identify you; there is no password to store.
-- **Your data is your habits.** Habits, check-ins, streaks, achievements, and community activity are stored so the app can show them back to you.
+- **Your data is your habits.** Habits, check-ins, streaks, achievements, and community activity are stored so the app can show them back to you. If a habit follows a [template](../habits/templates.md), so is your place in it.
 - **Notifications are optional.** Push is off until you turn it on.
 - **The community is opt-in.** Nothing about you appears in the community unless you choose to participate, and you control your visibility.
 
 ## Export and deletion
 
 - **Export** your data from Settings.
-- **Delete your account** from Settings or the [delete-account page](https://habitforge.aoneahsan.com/delete-account). Deletion removes your habits, check-ins, community posts, and profile. It cannot be undone.
+- **Delete your account** from Settings or the [delete-account page](https://habitforge.aoneahsan.com/delete-account). Deletion removes your habits, check-ins, community posts, and profile. A template you sent that we published stays, without your name. It cannot be undone.
 
 ## Where to next
 
