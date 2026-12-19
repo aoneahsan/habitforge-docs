@@ -16,12 +16,12 @@ pages. It now passes. Planted defects it caught: the home guide inside a `hidden
 
 | Box | SA | Evidence (before) | Root fix | Contract check | Live proof |
 |---|---|---|---|---|---|
-| 2 · two content pages (achievements, themes) | SA-P33 | short pages with little of their own | `docs/features/achievements.md`: all twelve with points and rarity; `docs/features/themes.md`: what the customiser changes and what it does not; both linked from related guides (`check-ins-and-streaks.md`, `getting-started.md`) | self-canonical, sitemap, no noindex | pending deploy |
-| (A) docs home | thin home | cards only | `src/components/HomeGuide/`, `src/pages/index.tsx:75` | at least 500 words, 3 to 5 start steps, 8 to 12 guides, FAQPage equals the visible questions, a dated line | pending deploy |
-| entity graph with plan offers | entity graph | no Person or Zaions, too few offers | `src/data/publisherGraph.ts`, `docusaurus.config.ts:125`; offers read from `static/pricing.md` | every page; each price must be in `pricing.md` | pending deploy |
-| (B) "More from Zaions" band and `/ecosystem/` | mesh | no sibling linked | `src/components/MoreFromZaions/`, `src/theme/Footer/`, `src/pages/ecosystem.tsx` | band on every page except `/ecosystem/`; at least 20 products listed there | pending deploy |
-| link to the project page on aoneahsan.com | mesh | absent | `docusaurus.config.ts:389` | exact URL, visible, in every footer; no owned link is nofollow | pending deploy |
-| found on the way · the aoneahsan.com footer link opened the docs | mesh | `AUTHOR.url` was the docs address | `docusaurus.config.ts` (`AUTHOR.url`) | covered by the Person check | pending deploy |
+| 2 · two content pages (achievements, themes) | SA-P33 | short pages with little of their own | `docs/features/achievements.md`: all twelve with points and rarity; `docs/features/themes.md`: what the customiser changes and what it does not; both linked from related guides (`check-ins-and-streaks.md`, `getting-started.md`) | self-canonical, sitemap, no noindex | live 2026-12-19 |
+| (A) docs home | thin home | cards only | `src/components/HomeGuide/`, `src/pages/index.tsx:75` | at least 500 words, 3 to 5 start steps, 8 to 12 guides, FAQPage equals the visible questions, a dated line | live 2026-12-19 |
+| entity graph with plan offers | entity graph | no Person or Zaions, too few offers | `src/data/publisherGraph.ts`, `docusaurus.config.ts:125`; offers read from `static/pricing.md` | every page; each price must be in `pricing.md` | live 2026-12-19 |
+| (B) "More from Zaions" band and `/ecosystem/` | mesh | no sibling linked | `src/components/MoreFromZaions/`, `src/theme/Footer/`, `src/pages/ecosystem.tsx` | band on every page except `/ecosystem/`; at least 20 products listed there | live 2026-12-19 |
+| link to the project page on aoneahsan.com | mesh | absent | `docusaurus.config.ts:389` | exact URL, visible, in every footer; no owned link is nofollow | live 2026-12-19 |
+| found on the way · the aoneahsan.com footer link opened the docs | mesh | `AUTHOR.url` was the docs address | `docusaurus.config.ts` (`AUTHOR.url`) | covered by the Person check | live 2026-12-19 |
 
 ### Pending
 
