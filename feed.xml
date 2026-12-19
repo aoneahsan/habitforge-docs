@@ -5,8 +5,22 @@
     <link>https://habitforge-docs.aoneahsan.com/</link>
     <description><![CDATA[A habit tracker that draws your consistency as a rope you watch thicken, with other people building theirs beside you.]]></description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Achievements</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/features/achievements</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/achievements</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[All twelve HabitForge achievements, what unlocks each one and the points it adds. Together they are worth 3,005 points, a little over a quarter of the way to Forge Master.]]></description>
+    </item>
+    <item>
+      <title>Themes and customiser</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/features/themes</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/themes</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge ships light and dark themes plus a customiser for appearance, accent colour, radius, scaling and font size. Your choices follow your account.]]></description>
+    </item>
     <item>
       <title>HabitForge documentation</title>
       <link>https://habitforge-docs.aoneahsan.com/docs</link>
@@ -267,13 +281,6 @@
       <description><![CDATA[HabitForge drafts a habit's loop, reads your week back, helps word a post, and turns what you say into suggested check-ins, habits and posts. Nothing is saved until you press Save.]]></description>
     </item>
     <item>
-      <title>Themes and customiser</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/features/themes</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/themes</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[HabitForge ships light and dark themes plus a customiser for appearance, accent colour, radius, scaling and font size. Your choices follow your account.]]></description>
-    </item>
-    <item>
       <title>Support</title>
       <link>https://habitforge-docs.aoneahsan.com/docs/reference/support</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/reference/support</guid>
@@ -286,13 +293,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/tours-and-walkthrough</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Every main HabitForge page has a short tour behind the signpost button in the header, and the How HabitForge works page explains the whole app in six steps.]]></description>
-    </item>
-    <item>
-      <title>Achievements</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/features/achievements</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/achievements</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Achievements are milestones HabitForge unlocks as you build habits — streaks, points, and consistency goals — each with a celebration moment and bonus points.]]></description>
     </item>
     <item>
       <title>Analytics</title>
