@@ -3,6 +3,42 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## More from Zaions, the owner's order · 2026-12-19
+
+Roster re-vendored at `18807c9`: same order on the docs band; `/ecosystem/` lists 24, with aoneahsan.com and SlackVault added.
+
+## habitforge-docs#2 box 2 and projects-finalization-record#2 (A) and (B) · 2026-12-18 · commit: see `git log -- docs/search-consoles/fix-log.md`
+
+Contract: `yarn seo:contract` (`plugins/seo-contract.mts`, page checks in `plugins/seo-contract-pages.mts`), the last step
+of `yarn build`. On the previous build it failed with **223 problems**; the footer check, added later, failed on all 56
+pages. It now passes. Planted defects it caught: the home guide inside a `hidden` element plus one page without the band
+(17 problems), the project-page link removed plus two private paths in scripts (3).
+
+| Box | SA | Evidence (before) | Root fix | Contract check | Live proof |
+|---|---|---|---|---|---|
+| 2 · two content pages (achievements, themes) | SA-P33 | short pages with little of their own | `docs/features/achievements.md`: all twelve with points and rarity; `docs/features/themes.md`: what the customiser changes and what it does not; both linked from related guides (`check-ins-and-streaks.md`, `getting-started.md`) | self-canonical, sitemap, no noindex | pending deploy |
+| (A) docs home | thin home | cards only | `src/components/HomeGuide/`, `src/pages/index.tsx:75` | at least 500 words, 3 to 5 start steps, 8 to 12 guides, FAQPage equals the visible questions, a dated line | pending deploy |
+| entity graph with plan offers | entity graph | no Person or Zaions, too few offers | `src/data/publisherGraph.ts`, `docusaurus.config.ts:125`; offers read from `static/pricing.md` | every page; each price must be in `pricing.md` | pending deploy |
+| (B) "More from Zaions" band and `/ecosystem/` | mesh | no sibling linked | `src/components/MoreFromZaions/`, `src/theme/Footer/`, `src/pages/ecosystem.tsx` | band on every page except `/ecosystem/`; at least 20 products listed there | pending deploy |
+| link to the project page on aoneahsan.com | mesh | absent | `docusaurus.config.ts:389` | exact URL, visible, in every footer; no owned link is nofollow | pending deploy |
+| found on the way · the aoneahsan.com footer link opened the docs | mesh | `AUTHOR.url` was the docs address | `docusaurus.config.ts` (`AUTHOR.url`) | covered by the Person check | pending deploy |
+
+### Pending
+
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| Live proof of every row | not deployed yet | main session | publish `build/`, then the commands below |
+| Google re-crawl and Validate fix | console | daily audit | Validate fix |
+
+### Retest
+
+```bash
+H=https://habitforge-docs.aoneahsan.com
+for p in / /ecosystem/ /docs/features/achievements/ /docs/features/themes/; do curl -s -o /dev/null -w "%{http_code} $p\n" "$H$p"; done
+curl -s $H/ | grep -o 'More from Zaions' | head -1
+curl -s $H/docs/features/themes/ | grep -o 'aoneahsan.com/projects/com.aoneahsan.habitforge' | head -1
+```
+
 ## habitforge-docs#2 — URL-level indexing + AEO fix list · 2026-11-27 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
 Status: the trailing-slash boxes and box 1 fixed; box 2 Pending. `yarn build` (zero warnings) ends with
@@ -20,7 +56,6 @@ Rendered `/docs/` at 1440. Live-verified, google-pending (commit `153d72d`, gh-p
 
 | Box | Why not done | Who | Next action |
 |---|---|---|---|
-| 2 · 2 other content pages | quality and authority signal | content pass | a unique angle per page; two inbound links each |
 | Google re-crawl and Validate fix | console | daily audit | Validate fix |
 
 ### Retest

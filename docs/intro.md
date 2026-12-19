@@ -33,7 +33,7 @@ It runs as a web app and as an [Android app on Google Play](https://play.google.
 - **Check in daily** for streaks and points, and climb ten [levels](./habits/levels-and-points.md) from Spark to Forge Master.
 - **Watch the rope** — each habit's strength, from your current streak (40 per cent), your habits' average (30 per cent) and today's progress (30 per cent).
 - **Read your week** in [analytics](./features/analytics.md), unlock [achievements](./features/achievements.md), and join the [community](./features/community.md).
-- **Make it yours** with [ten appearance settings](./features/themes.md), dark mode included, that follow your account.
+- **Make it yours** with [nine appearance settings](./features/themes.md), dark mode included, that follow your account.
 - **Follow a course** day by day with a [template](./habits/templates.md), from day 1 or from wherever you have reached.
 - **Keep checking in when the connection drops** — check-ins wait on your device and go up when it returns.
 

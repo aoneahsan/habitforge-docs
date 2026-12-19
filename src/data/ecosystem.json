@@ -1,0 +1,223 @@
+{
+  "sourceCommit": "18807c9f5a7b28f8b6c7b84b58fdb7d8580b6363",
+  "vendoredOn": "2026-12-19",
+  "filter": "showcase: true, HabitForge itself dropped",
+  "products": [
+    {
+      "id": "rentparty",
+      "name": "RentParty",
+      "category": "web-app",
+      "liveUrl": "https://rentparty.aoneahsan.com",
+      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "visitName": "RentParty",
+      "mainOrder": 1
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "category": "web-app",
+      "liveUrl": "https://lifewell.aoneahsan.com",
+      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "visitName": "LifeWell",
+      "mainOrder": 2
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "category": "saas-package",
+      "liveUrl": "https://nativeupdate.aoneahsan.com",
+      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "visitName": "Native Update",
+      "mainOrder": 3
+    },
+    {
+      "id": "aoneahsan-portfolio",
+      "name": "Ahsan Mahmood",
+      "category": "web-app",
+      "liveUrl": "https://aoneahsan.com",
+      "docsUrl": "https://docs.aoneahsan.com",
+      "visitName": "aoneahsan.com",
+      "mainOrder": 4
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "category": "web-app",
+      "liveUrl": "https://labflow.aoneahsan.com",
+      "docsUrl": "https://labflow-docs.aoneahsan.com",
+      "visitName": "LabFlow",
+      "mainOrder": 5
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "category": "browser-extension",
+      "liveUrl": "https://vcpeai.aoneahsan.com",
+      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+      "visitName": "Video Controls Plus",
+      "mainOrder": 6
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "category": "web-app",
+      "liveUrl": "https://ztools.zaions.com",
+      "docsUrl": "https://ztools-docs.zaions.com",
+      "visitName": "ZTools",
+      "mainOrder": 7
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "category": "desktop-app-cli",
+      "liveUrl": "https://windowsweep.aoneahsan.com",
+      "docsUrl": null,
+      "visitName": "windowsweep",
+      "mainOrder": 8
+    },
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "category": "web-app",
+      "liveUrl": "https://achat.aoneahsan.com",
+      "docsUrl": "https://achat-docs.aoneahsan.com",
+      "visitName": "AchatAI",
+      "mainOrder": 9
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "category": "web-app",
+      "liveUrl": "https://clearhire.aoneahsan.com",
+      "docsUrl": "https://clearhire-docs.aoneahsan.com",
+      "visitName": "ClearHire",
+      "mainOrder": 10
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "category": "mobile-app",
+      "liveUrl": "https://netcage.aoneahsan.com",
+      "docsUrl": "https://netcage-docs.aoneahsan.com",
+      "visitName": "NetCage",
+      "mainOrder": 11
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "category": "wordpress-plugin-saas",
+      "liveUrl": "https://empora.aoneahsan.com",
+      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "visitName": "Empora",
+      "mainOrder": 13
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "category": "web-app",
+      "liveUrl": "https://trizlink.com",
+      "docsUrl": "https://docs.trizlink.com",
+      "visitName": "Trizlink",
+      "mainOrder": 14
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "category": "mobile-app",
+      "liveUrl": "https://callvault.aoneahsan.com",
+      "docsUrl": "https://callvault-docs.aoneahsan.com",
+      "visitName": "CallVault",
+      "mainOrder": 15
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "category": "web-app",
+      "liveUrl": "https://pregnancypal.aoneahsan.com",
+      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "visitName": "PregnancyPal",
+      "mainOrder": 16
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "category": "web-app",
+      "liveUrl": "https://tilawah.aoneahsan.com",
+      "docsUrl": null,
+      "visitName": "Tilawah",
+      "mainOrder": 17
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "category": "desktop-app-cli",
+      "liveUrl": "https://github.com/aoneahsan/macleanup",
+      "docsUrl": null,
+      "visitName": "macleanup",
+      "mainOrder": 18
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "category": "desktop-app-cli",
+      "liveUrl": "https://linux-cleanup.aoneahsan.com/",
+      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
+      "visitName": "linux-cleanup",
+      "mainOrder": 19
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "category": "mobile-app",
+      "liveUrl": "https://waylock.aoneahsan.com",
+      "docsUrl": "https://waylock-docs.aoneahsan.com",
+      "visitName": "Waylock",
+      "mainOrder": 20
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "category": "package",
+      "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "visitName": "Capacitor Auth Manager",
+      "mainOrder": null
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "category": "mobile-app",
+      "liveUrl": "https://eatthis.aoneahsan.com/",
+      "docsUrl": "https://eatthis-docs.aoneahsan.com/",
+      "visitName": "Eat This",
+      "mainOrder": null
+    },
+    {
+      "id": "slackvault",
+      "name": "SlackVault",
+      "category": "web-app",
+      "liveUrl": "https://slackvault.aoneahsan.com",
+      "docsUrl": "https://slackvault-docs.aoneahsan.com",
+      "visitName": "SlackVault",
+      "mainOrder": null
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "category": "mobile-app",
+      "liveUrl": "https://smsapp.aoneahsan.com",
+      "docsUrl": "https://smsapp-docs.aoneahsan.com",
+      "visitName": "SMS App",
+      "mainOrder": null
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "category": "package",
+      "liveUrl": "https://www.npmjs.com/package/strata-storage",
+      "docsUrl": "https://stratastorage-docs.aoneahsan.com",
+      "visitName": "Strata Storage",
+      "mainOrder": null
+    }
+  ]
+}

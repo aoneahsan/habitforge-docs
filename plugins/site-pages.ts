@@ -73,6 +73,8 @@ const DOCS_PLUGIN = 'docusaurus-plugin-content-docs';
 /** Each doc's date by permalink, filled by `allContentLoaded` and read by the sitemap's `createSitemapItems`. */
 const datedPages = new Map<string, string>();
 let siteBase = '';
+/** `/ecosystem/`'s date: the day the roster was vendored (`src/data/ecosystem.json`), read when the plugin starts. */
+let ecosystemLastmod: string | undefined;
 
 /**
  * A doc as its card shows it.
@@ -251,6 +253,7 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
     const pathname = routeKey(new URL(item.url).pathname);
     const lastmod =
       (pathname === `${siteBase}/apps` ? APPS_LASTMOD : undefined) ??
+      (pathname === `${siteBase}/ecosystem` ? ecosystemLastmod : undefined) ??
       datedPages.get(pathname) ??
       (listsEverything.has(pathname) ? newest(() => true) : newest((doc) => doc.startsWith(`${pathname}/`)));
     if (lastmod === undefined) {
@@ -268,6 +271,13 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
  */
 export default function sitePages(context: LoadContext): Plugin {
   siteBase = context.baseUrl.replace(/\/$/, '');
+  /* Read as a file, not imported: Docusaurus loads this plugin through jiti, whose JSON interop left the imported
+     roster's fields undefined here. */
+  const roster: unknown = JSON.parse(readFileSync(join(context.siteDir, 'src', 'data', 'ecosystem.json'), 'utf8'));
+  ecosystemLastmod =
+    typeof roster === 'object' && roster !== null && 'vendoredOn' in roster && typeof roster.vendoredOn === 'string'
+      ? roster.vendoredOn
+      : undefined;
   return {
     name: 'site-pages',
     async allContentLoaded({ allContent, actions }) {

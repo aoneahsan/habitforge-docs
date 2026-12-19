@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import HomeGuide from '@site/src/components/HomeGuide';
 
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
 import styles from './index.module.css';
@@ -71,6 +72,7 @@ export default function Home(): ReactNode {
       <HomepageHero />
       <main>
         <HomepageFeatures />
+        <HomeGuide />
       </main>
     </Layout>
   );

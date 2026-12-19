@@ -5,7 +5,7 @@ description: HabitForge ships light and dark themes plus a customiser for appear
 sidebar_label: Themes & customiser
 sidebar_position: 4
 last_update:
-  date: 2026-10-29
+  date: 2026-12-18
   author: Ahsan Mahmood
 topics:
   - themes
@@ -43,6 +43,19 @@ Selections use visual card previews rather than dropdowns, so you can see each o
 - **Signed in:** preferences also sync to your account, so the same look follows you to another device.
 
 Your choice is applied before the first paint, so you never see a flash of the wrong theme while the page loads.
+
+## Settings that make the app easier to use
+
+Three of the nine are about comfort rather than looks, and they are worth setting first:
+
+- **Text size** makes every word larger without the layout breaking at phone widths.
+- **Motion** turns the rope and page animations down or off. If your device already asks for reduced motion, HabitForge follows it without being told.
+- **Sound** stays off until you turn it on, so the app never makes a noise you did not ask for.
+
+## What the customiser does not change
+
+- **The browser's own toolbar colour** follows your device's light or dark setting, not the Appearance you pick here. If you choose Dark while your phone is set to light, the page is dark and the strip above it stays light.
+- **Emails and notifications** look the same whatever you choose.
 
 ## Where to next
 

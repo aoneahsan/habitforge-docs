@@ -8,6 +8,7 @@ import { seoRedirects } from './plugins/seo-redirects.mts';
 import sitePagesPlugin, { withLastmod } from './plugins/site-pages';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
+import { publisherGraph } from './src/data/publisherGraph';
 
 const SITE_URL = process.env.DOCS_SITE_URL ?? 'https://habitforge-docs.aoneahsan.com';
 const BASE_URL = process.env.DOCS_BASE_URL ?? '/';
@@ -24,7 +25,8 @@ const HAS_POSTS = existsSync(BLOG_DIR) && readdirSync(BLOG_DIR).some((name) => /
 const AUTHOR = {
   name: 'Ahsan Mahmood',
   email: 'aoneahsan@gmail.com',
-  url: SITE_URL,
+  /* His own site. This was SITE_URL, so the footer's "The team — aoneahsan.com" link pointed back at the docs. */
+  url: 'https://aoneahsan.com',
   linkedin: 'https://linkedin.com/in/aoneahsan',
   github: 'https://github.com/aoneahsan',
   npm: 'https://npmjs.com/~aoneahsan',
@@ -116,65 +118,12 @@ const config: Config = {
     {
       tagName: 'script',
       attributes: { type: 'application/ld+json' },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@graph': [
-          {
-            '@type': 'WebSite',
-            '@id': `${SITE_URL}/#website`,
-            url: SITE_URL,
-            name: 'HabitForge Docs',
-            description:
-              'Official documentation for HabitForge — a habit tracker that shows your consistency as a rope, with check-in streaks, points and levels, analytics, achievements, an optional community, and themes. Web and Android.',
-            inLanguage: 'en',
-            publisher: { '@id': `${SITE_URL}/#organization` },
-          },
-          {
-            '@type': 'Organization',
-            '@id': `${SITE_URL}/#organization`,
-            name: 'HabitForge',
-            url: APP_URL,
-            logo: `${SITE_URL}/img/logo.svg`,
-            sameAs: [AUTHOR.github, AUTHOR.linkedin, AUTHOR.npm],
-            founder: { '@id': `${SITE_URL}/#author` },
-          },
-          {
-            '@type': 'Person',
-            '@id': `${SITE_URL}/#author`,
-            name: AUTHOR.name,
-            email: AUTHOR.email,
-            url: AUTHOR.url,
-            sameAs: [AUTHOR.linkedin, AUTHOR.github, AUTHOR.npm],
-            jobTitle: 'Senior Full-Stack & Mobile Engineer',
-          },
-          {
-            '@type': 'SoftwareApplication',
-            '@id': `${APP_URL}/#app`,
-            name: 'HabitForge',
-            url: APP_URL,
-            description:
-              'HabitForge is a habit tracker that turns your consistency into a visual rope. It uses the cue-routine-reward habit loop, daily check-ins that build streaks, points and a ten-tier level, weekly analytics, achievements, an optional community, and light/dark themes. It runs on the web and on Android. There is a free plan plus Pro and Family plans; on the web a plan is paid for by card through Polar, the payment provider, and starts when the payment is confirmed.',
-            applicationCategory: 'ProductivityApplication',
-            operatingSystem: 'Web, Android',
-            /* 🔴 CORRECTED 2026-09-05 (RW-22): this comment used to say the offer stays
-               at 0 "until Pro and Family are purchasable" — a trigger that had already
-               fired. They ARE purchasable, off-site, and `static/pricing.md` and the
-               description above both say so.
-               The single 0 offer stays anyway, and now for the real reason: it describes
-               the free plan, which is genuinely acquirable at 0, and `isAccessibleForFree`
-               is true. Priced offers for Pro and Family are deliberately NOT listed — the
-               app's own prerenderer omits `SoftwareApplication` offers entirely, and the two
-               surfaces keep one shape. (Until 2026-10-29 this said the plans were "paid on a
-               payment page and granted by hand rather than bought in a checkout" — false since
-               card payments through Polar went live on 2026-10-02.) */
-            offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-            author: { '@id': `${SITE_URL}/#author` },
-            publisher: { '@id': `${SITE_URL}/#organization` },
-            isAccessibleForFree: true,
-            softwareHelp: SITE_URL,
-          },
-        ],
-      }),
+      /* Person https://aoneahsan.com/#person, Organization https://zaions.com/#organization (Zaions) and the
+         SoftwareApplication with every plan as an offer, read from static/pricing.md (src/data/publisherGraph.ts). The
+         app's prerendered pages carry the same @ids, so both hosts describe one person, one organization, one product. */
+      innerHTML: JSON.stringify(
+        publisherGraph(readFileSync(fileURLToPath(new URL('./static/pricing.md', import.meta.url)), 'utf8'), APP_URL, SITE_URL),
+      ),
     },
   ],
 
@@ -422,6 +371,7 @@ const config: Config = {
             ...(HAS_POSTS ? [{ label: 'Blog', to: BLOG_PATH }] : []),
             { label: 'Sitemap', to: '/sitemap' },
             { label: 'Feed', to: '/feed' },
+            { label: 'More from Zaions', to: '/ecosystem/' },
           ],
         },
         {
@@ -436,6 +386,7 @@ const config: Config = {
           title: 'Built by the HabitForge team',
           items: [
             { label: 'The team — aoneahsan.com', href: AUTHOR.url },
+            { label: 'The HabitForge project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.habitforge' },
             { label: 'LinkedIn', href: AUTHOR.linkedin },
             { label: 'GitHub', href: AUTHOR.github },
             { label: 'NPM packages', href: AUTHOR.npm },

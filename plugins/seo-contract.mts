@@ -10,11 +10,15 @@
  *   the 404 page and `/search`; every JSON-LD block parses (SA-P24, P29, P30).
  * - Every `sitemap.xml` URL is slashed and exists in the output.
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
+ * - Every page carries the publisher graph (Person, Zaions, the app with every plan) and the visible "More from Zaions"
+ *   band, `/ecosystem/` lists the roster without it, and the home page meets its floor (`seo-contract-pages.mts`).
+ * - No client bundle names a local absolute path or a path inside a private repository (`build/assets/js/*.js`).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {type Redirect, seoRedirects} from './seo-redirects.mts';
+import {bodyProblems} from './seo-contract-pages.mts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
 
@@ -79,8 +83,8 @@ const servedFile = (outDir: string, route: string): string => path.join(outDir, 
  * @param params.skip - top-level folders that belong to other locales
  * @returns the problems found
  */
-export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
-  outDir: string; prefix: string; siteUrl: string; redirects: readonly Redirect[]; skip: ReadonlySet<string>;
+export function checkLocale({outDir, prefix, siteUrl, redirects, skip, pricingMd = ''}: {
+  outDir: string; prefix: string; siteUrl: string; redirects: readonly Redirect[]; skip: ReadonlySet<string>; pricingMd?: string;
 }): string[] {
   const problems: string[] = [];
   const files = readdirSync(outDir, {withFileTypes: true}).flatMap((entry) => {
@@ -92,7 +96,9 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
     if (!relative.endsWith('index.html') && !PAGE_EXCEPTIONS.has(relative)) {
       problems.push(`${relative}: a page outside <route>/index.html is a 404 for its slashed address`);
     }
-    problems.push(...pageProblems(readFileSync(path.join(outDir, file), 'utf8'), relative, siteUrl));
+    const html = readFileSync(path.join(outDir, file), 'utf8');
+    problems.push(...pageProblems(html, relative, siteUrl));
+    if (!PAGE_EXCEPTIONS.has(relative) && !isRedirectPage(html)) problems.push(...bodyProblems(html, relative, pricingMd));
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (existsSync(sitemap)) {
@@ -126,9 +132,17 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const builtLocales = locales.filter((locale) => existsSync(path.join(buildDir, locale, 'index.html')));
   const redirects = seoRedirects(siteDir);
   const skip = new Set(locales);
-  problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, redirects, skip}));
+  const pricingMd = readFileSync(path.join(siteDir, 'static', 'pricing.md'), 'utf8');
+  problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, redirects, skip, pricingMd}));
+  const jsDir = path.join(buildDir, 'assets', 'js');
+  for (const name of existsSync(jsDir) ? readdirSync(jsDir).filter((entry) => entry.endsWith('.js')) : []) {
+    const local = /(?:\/home\/|\/Users\/|[A-Z]:\\\\Users)[^"'\s]*/.exec(readFileSync(path.join(jsDir, name), 'utf8'));
+    if (local) problems.push(`assets/js/${name}: names the local path ${local[0].slice(0, 80)}`);
+    const leak = /production-projects\/|all-projects-brand-kits|projects-finalization-record/.exec(readFileSync(path.join(jsDir, name), 'utf8'));
+    if (leak) problems.push(`assets/js/${name}: names the private path "${leak[0]}"`);
+  }
   for (const locale of builtLocales) {
-    problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, redirects, skip: new Set()}));
+    problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, redirects, skip: new Set(), pricingMd}));
   }
   if (problems.length > 0) {
     process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${problems.slice(0, 60).join('\n')}\n`);

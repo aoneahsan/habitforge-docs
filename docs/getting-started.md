@@ -51,3 +51,4 @@ A habit is something you want to build, break or maintain. From the dashboard, g
 - [Create a habit](./habits/create.md)
 - [Check-ins and streaks](./habits/check-ins-and-streaks.md)
 - [Levels and points](./habits/levels-and-points.md)
+- [Themes and customiser](./features/themes.md) — set text size, motion and dark mode before you settle in

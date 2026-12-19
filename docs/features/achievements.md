@@ -1,11 +1,11 @@
 ---
 id: achievements
 title: Achievements
-description: Achievements are milestones HabitForge unlocks as you build habits — streaks, points, and consistency goals — each with a celebration moment and bonus points.
+description: All twelve HabitForge achievements, what unlocks each one and the points it adds. Together they are worth 3,005 points, a little over a quarter of the way to Forge Master.
 sidebar_label: Achievements
 sidebar_position: 2
 last_update:
-  date: 2026-09-01
+  date: 2026-12-18
   author: Ahsan Mahmood
 topics:
   - achievements
@@ -18,25 +18,45 @@ keywords:
 
 # Achievements
 
-**Achievements are milestones HabitForge unlocks as you keep going.** Reaching a streak length, a points total, or a consistency goal unlocks an achievement, complete with a celebration moment and bonus points.
+**HabitForge has twelve achievements, and each one adds a fixed number of points the moment it unlocks.** Four are about streak length, three about how many check-ins you have made in total, two about other people and three about how you keep your habits. Together they are worth 3,005 points. Forge Master, the top [level](../habits/levels-and-points.md), starts at 11,000, so achievements carry you a little over a quarter of the way there and check-ins do the rest.
 
-## How they work
+## All twelve
 
-1. As you check in, HabitForge watches for milestones in the background.
-2. When you hit one, the achievement unlocks — with a short celebration naming the points it earned.
-3. Bonus points are added to your total, which can raise your [level](../habits/levels-and-points.md).
+| Achievement | What unlocks it | Points | Rarity |
+|---|---|---|---|
+| Week Warrior | A 7-day streak | 50 | Common |
+| Monthly Master | A 30-day streak | 200 | Rare |
+| Century Champion | A 100-day streak | 500 | Epic |
+| Year of Discipline | A 365-day streak | 1,000 | Legendary |
+| Getting Started | 10 check-ins in total | 30 | Common |
+| Habit Builder | 100 check-ins in total | 150 | Rare |
+| Habit Master | 1,000 check-ins in total | 500 | Epic |
+| Social Butterfly | 5 friends | 50 | Common |
+| Challenge Accepted | 3 challenges joined | 75 | Common |
+| Early Bird | 5 habits done before 7 AM | 100 | Rare |
+| Perfect Week | Every active habit done 7 days in a row | 150 | Rare |
+| Well Rounded | Active habits in 5 different categories | 200 | Epic |
+
+The streak achievements look at your longest current streak on any one habit, so a single habit kept for a week unlocks Week Warrior even if others lapsed. A paused habit's streak does not count while it is paused. A streak that breaks later does not take an achievement back.
+
+## How they unlock
+
+1. You check in, and HabitForge checks your records against the twelve.
+2. When one is reached, it unlocks with a short celebration that names the points it added.
+3. The points join your total, which can raise your [level](../habits/levels-and-points.md).
 4. Unlocked achievements are collected on your achievements page, where you can share one.
 
-You do not opt in or configure anything — achievements appear as you earn them.
+There is nothing to switch on. Early Bird reads the clock on your own device at the moment you checked in. Check-ins from before HabitForge started recording that time do not count towards it either way.
 
-## Tips
+## What they do not do
 
-- **Consistency unlocks the most.** Many achievements are about showing up repeatedly, not doing anything extra.
-- **Share a milestone.** The share button sends an achievement to another app, or copies a link to it.
-- **Let them be a surprise.** You do not need to chase achievements — they follow good habits.
+- **No achievement for a single day.** The smallest is ten check-ins, and the first streak one needs a full week.
+- **Nothing is hidden.** The twelve above are the whole list; there are no secret ones.
+- **Two need other people.** Social Butterfly and Challenge Accepted come from the [community](./community.md), which is optional. If you never add a friend, those two stay locked and nothing else changes.
 
 ## Where to next
 
 - [Levels and points](../habits/levels-and-points.md) — where the bonus points go.
-- [Community](./community.md) — share achievements with friends.
+- [Check-ins and streaks](../habits/check-ins-and-streaks.md) — how the streak behind four of the twelve is counted.
+- [Community](./community.md) — friends and challenges, for the two social achievements.
 - [Analytics](./analytics.md) — the trends that lead to milestones.

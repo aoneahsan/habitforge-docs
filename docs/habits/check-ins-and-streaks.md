@@ -52,4 +52,5 @@ Check-ins earn points that accumulate across all your habits. Points raise your 
 
 - [Rope strength](./rope-strength.md) — the picture behind the streak.
 - [Levels and points](./levels-and-points.md) — how points become a level.
+- [Achievements](../features/achievements.md) — the four streak lengths that unlock one, from 7 days to 365.
 - [Analytics](../features/analytics.md) — your week at a glance.
