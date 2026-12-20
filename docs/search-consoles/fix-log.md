@@ -5,11 +5,13 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 ## Moving guides: rival facts checked again · 2026-12-20
 
+Status: live since 2026-12-20, commit `c516ec3`, gh-pages `0c70cc4d`. Seen at 1440 and 390; live pages match the build; IndexNow 200.
+
 `src/data/rivals.json` carries the facts read on 2026-12-20 for all 12 rivals, and each guide's date follows. No headline price moved: Habitify's yearly and lifetime rows now cite its App Store listing, Way of Life's and Strides' in-app price lists changed, and HabitKit's free limit reads "up to four habits".
 
 Retest: open `/compare/strides`: the Strides Plus row lists $19.99 and $119.99 and no $99.99, dated 20 December 2026.
 
-Live proof: pending deploy.
+Live proof: live 2026-12-20.
 
 ## More from Zaions, the owner's order · 2026-12-19
 
@@ -35,7 +37,7 @@ pages. It now passes. Planted defects it caught: the home guide inside a `hidden
 
 | Box | Why not done | Who | Next action |
 |---|---|---|---|
-| Live proof of every row | not deployed yet | main session | publish `build/`, then the commands below |
+| Live proof of every row | live 2026-12-20 | — | done |
 | Google re-crawl and Validate fix | console | daily audit | Validate fix |
 
 ### Retest
