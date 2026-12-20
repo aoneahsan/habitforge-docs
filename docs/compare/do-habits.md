@@ -4,7 +4,7 @@ title: Moving from Do Habits to HabitForge
 description: "Moving from Do Habits to HabitForge: keep the CSV, turn several-times-a-day goals into one daily check-in, and use pause where you used vacation mode."
 sidebar_label: From Do Habits
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

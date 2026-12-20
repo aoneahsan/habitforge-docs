@@ -4,7 +4,7 @@ title: Moving from Strides to HabitForge
 description: "Moving from Strides to HabitForge: dated targets stay behind. Bring the daily and weekly habits, mark bad ones as break, and use a challenge where you had an accountability partner."
 sidebar_label: From Strides
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

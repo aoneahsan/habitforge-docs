@@ -3,6 +3,14 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## Moving guides: rival facts checked again · 2026-12-20
+
+`src/data/rivals.json` carries the facts read on 2026-12-20 for all 12 rivals, and each guide's date follows. No headline price moved: Habitify's yearly and lifetime rows now cite its App Store listing, Way of Life's and Strides' in-app price lists changed, and HabitKit's free limit reads "up to four habits".
+
+Retest: open `/compare/strides`: the Strides Plus row lists $19.99 and $119.99 and no $99.99, dated 20 December 2026.
+
+Live proof: pending deploy.
+
 ## More from Zaions, the owner's order · 2026-12-19
 
 Roster re-vendored at `18807c9`: same order on the docs band; `/ecosystem/` lists 24, with aoneahsan.com and SlackVault added.

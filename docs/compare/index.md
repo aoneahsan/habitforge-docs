@@ -5,7 +5,7 @@ description: Step-by-step guides for moving to HabitForge from other habit track
 sidebar_label: All the guides
 slug: /compare
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

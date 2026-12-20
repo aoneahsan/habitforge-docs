@@ -4,7 +4,7 @@ title: Moving from Fabulous to HabitForge
 description: "Moving from Fabulous to HabitForge: no coach here. Turn the parts of your routine you still do unprompted into habits, and let AI draft the wording only when you ask."
 sidebar_label: From Fabulous
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

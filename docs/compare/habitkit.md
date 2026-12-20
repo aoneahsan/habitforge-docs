@@ -4,7 +4,7 @@ title: Moving from HabitKit to HabitForge
 description: "Moving from HabitKit to HabitForge: you go from no account and nobody watching to a Google sign-in and a public profile you can switch off. Do that first."
 sidebar_label: From HabitKit
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

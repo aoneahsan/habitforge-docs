@@ -4,7 +4,7 @@ title: Moving from Habitica to HabitForge
 description: "Moving from Habitica to HabitForge: your party, gear and quests stay behind. Which habits to bring, how to sort them into build, break and maintain, and the dated facts."
 sidebar_label: From Habitica
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

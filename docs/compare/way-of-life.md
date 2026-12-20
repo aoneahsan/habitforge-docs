@@ -4,7 +4,7 @@ title: Moving from Way of Life to HabitForge
 description: "Moving from Way of Life to HabitForge: export the CSV or JSON on Android, turn red habits into break habits, and move each diary note into the habit’s cue."
 sidebar_label: From Way of Life
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
   author: Ahsan Mahmood
 topics:
   - moving to habitforge
