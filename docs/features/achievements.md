@@ -1,7 +1,7 @@
 ---
 id: achievements
 title: Achievements
-description: All twelve HabitForge achievements, what unlocks each one and the points it adds. Together they are worth 3,005 points, a little over a quarter of the way to Forge Master.
+description: "All twelve HabitForge achievements, what unlocks each and the points it adds: 3,005 points together, a little over a quarter of the way to Forge Master."
 sidebar_label: Achievements
 sidebar_position: 2
 last_update:

@@ -1,6 +1,6 @@
 ---
 id: support
-title: Support
+title: "Get help with HabitForge"
 description: 'How to get help with HabitForge: the in-app contact form, email the author, or open a docs issue. There is a free tier plus Pro and Family plans.'
 sidebar_label: Support
 sidebar_position: 3

@@ -1,7 +1,7 @@
 ---
 id: loop-habit-tracker
-title: Moving from Loop Habit Tracker to HabitForge
-description: "Moving from Loop Habit Tracker to HabitForge: you trade a no-account app for a Google sign-in. Keep the CSV, re-add your habits, and see where the rope and Loop’s score agree."
+title: "From Loop Habit Tracker to HabitForge"
+description: "Moving from Loop Habit Tracker to HabitForge: a Google sign-in replaces a no-account app. Keep the CSV, re-add habits, and compare the rope with Loop’s score."
 sidebar_label: From Loop Habit Tracker
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 id: everyday
 title: Moving from everyday to HabitForge
-description: "Moving from everyday to HabitForge: no new-tab board or email reminders here. Write down the habits on your board, re-add them, and expect a missed day to fray, not break."
+description: "Moving from everyday to HabitForge: no new-tab board or email reminders here. Write down your board's habits, re-add them, and expect a missed day to fray."
 sidebar_label: From everyday
 last_update:
   date: 2026-12-20

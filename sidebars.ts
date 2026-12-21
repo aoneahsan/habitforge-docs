@@ -21,6 +21,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         slug: '/habits',
+        title: 'Habits: create, check in, read the rope',
         description:
           'Create a habit or start one from a template, check in, and read what the rope says: streaks, strength, points and levels, and how to pause or delete one.',
       },
@@ -39,6 +40,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         slug: '/features',
+        title: 'HabitForge features beyond the check-in',
         description:
           'What HabitForge does beyond the daily check-in: analytics, achievements, the community, themes, reminders, AI and Speak, and the page tours.',
       },
@@ -116,8 +118,9 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         slug: '/reference',
+        title: 'HabitForge reference: changes, terms, help',
         description:
-          'The changelog, a plain summary of the privacy policy and terms, and where to get help.',
+          'The HabitForge changelog, a plain summary of the privacy policy and the terms of service, and where to get help when a check-in, streak or plan looks wrong.',
       },
       items: [
         'reference/changelog',

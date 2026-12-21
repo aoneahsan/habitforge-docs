@@ -164,7 +164,7 @@ function Feature({ title, description, icon, href }: FeatureItem): ReactNode {
     <div className={clsx('col col--4')}>
       <Link to={href} className={styles.featureCard}>
         <div>{icon}</div>
-        <Heading as="h3">{title}</Heading>
+        <Heading as="h2">{title}</Heading>
         <p>{description}</p>
       </Link>
     </div>

@@ -1,6 +1,6 @@
 ---
 id: authentication
-title: "HabitForge Access Keys: Scopes, Expiry and Rate Limits"
+title: "HabitForge access keys: scopes and limits"
 description: "Make a HabitForge access key, choose what it may read, change or delete, see it again within ten minutes of signing in, and keep inside the rate limits."
 slug: /developers/authentication
 sidebar_label: Access keys

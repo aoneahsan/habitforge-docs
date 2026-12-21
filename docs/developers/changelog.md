@@ -1,6 +1,6 @@
 ---
 id: changelog
-title: "HabitForge Developer Changelog: API, MCP and Webhooks"
+title: "Developer changelog: API, MCP, webhooks"
 description: "Every change to the HabitForge API, MCP connection, webhooks, calendar feed and two-step sign-in, newest first, so a script that worked last month still works."
 slug: /developers/changelog
 sidebar_label: Developer changelog

@@ -1,7 +1,7 @@
 ---
 id: habitnow
 title: Moving from HabitNow to HabitForge
-description: "Moving from HabitNow to HabitForge: only your habits come; tasks, calendar and timers need another home. Make the backup, leave the one-off tasks, re-add the rest by hand."
+description: "Moving from HabitNow to HabitForge: only habits come; tasks, calendar and timers need another home. Make the backup, skip the one-off tasks, re-add the rest."
 sidebar_label: From HabitNow
 last_update:
   date: 2026-12-20

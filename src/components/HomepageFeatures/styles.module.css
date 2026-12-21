@@ -42,8 +42,10 @@
   box-shadow: 0 8px 24px -12px rgba(239, 79, 53, 0.35);
 }
 
-.featureCard h3 {
+/* An h2, because nothing above the cards is: the page's outline goes h1 then h2. Drawn at the h3 size it had. */
+.featureCard h2 {
   margin: 0.5rem 0 0.4rem;
+  font-size: var(--ifm-h3-font-size);
 }
 
 .featureCard p {

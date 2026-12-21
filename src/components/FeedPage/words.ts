@@ -11,14 +11,17 @@ import { translate } from '@docusaurus/Translate';
 export function feedWords(withPosts = false) {
   return {
     title: translate({ id: 'docs.feed.title', message: 'Feed' }),
+    headTitle: translate({ id: 'docs.feed.head.title', message: 'HabitForge docs feed, newest change first' }),
     metaDescription: translate({
       id: 'docs.feed.meta.description',
-      message: 'Every HabitForge docs page, newest change first, with the RSS link for your feed-reader app.',
+      message:
+        'Every HabitForge docs page, newest change first, with the day its words last changed and the RSS link to paste into your own feed-reader app.',
     }),
     ...(withPosts && {
       metaDescription: translate({
         id: 'docs.feed.meta.description.with_posts',
-        message: 'Every HabitForge docs page and blog post, newest first, with the RSS link for your feed-reader app.',
+        message:
+          'Every HabitForge docs page and blog post, newest first, with the day each changed or went out and the RSS link to paste into your own feed-reader app.',
       }),
     }),
     intro: translate({

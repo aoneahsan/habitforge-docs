@@ -331,6 +331,9 @@ const config: Config = {
       logo: {
         alt: 'HabitForge logo',
         src: 'img/logo.svg',
+        // The mark is square and the navbar draws it 32px tall; stated so the page does not shift when it loads.
+        width: 32,
+        height: 32,
       },
       items: [
         { to: '/docs', label: 'Docs', position: 'left' },

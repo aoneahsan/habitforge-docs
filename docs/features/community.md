@@ -1,6 +1,6 @@
 ---
 id: community
-title: Community
+title: "Community: board, challenges and friends"
 description: HabitForge's community adds a board, challenges, friends and a leaderboard, with report and block tools. A new profile is visible by default; you can change it.
 sidebar_label: Community
 sidebar_position: 3

@@ -1,7 +1,7 @@
 ---
 id: delivered
 title: What a white-label licence delivers
-description: What the web and mobile platforms of a HabitForge licence include, what stays with us, and what a source buyout hands over.
+description: "What the web and mobile platforms of a HabitForge white-label licence include, what stays with us, and what a source buyout hands over to you outright."
 sidebar_label: What is delivered
 last_update:
   date: 2026-11-14

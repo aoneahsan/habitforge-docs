@@ -1,7 +1,7 @@
 ---
 id: faq
 title: White-label questions
-description: What buyers ask first about licensing HabitForge, from source code and exclusivity to domains, store accounts and members' data.
+description: "What buyers ask first about licensing HabitForge under their own name, from source code and exclusivity to domains, store accounts and members' data."
 sidebar_label: Questions
 last_update:
   date: 2026-11-14

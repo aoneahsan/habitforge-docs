@@ -1,7 +1,7 @@
 ---
 id: updates
-title: Updates and renewals for a HabitForge licence
-description: What counts as an update, the six months included with every licence and buyout, and how renewing by licence key works.
+title: "HabitForge licence updates and renewals"
+description: "What counts as an update, the six months included with every HabitForge licence and buyout, and how renewing by licence key works after those months end."
 sidebar_label: Updates and renewals
 last_update:
   date: 2026-11-13

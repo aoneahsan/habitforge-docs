@@ -1,0 +1,215 @@
+{
+  "id": "habitforge",
+  "name": "HabitForge",
+  "alternateNames": [
+    "Habit Forge"
+  ],
+  "kind": "product",
+  "tagline": "A habit tracker with a rope you can see.",
+  "definition": "HabitForge turns consistency into a rope you can see — and gives you people to build it with.",
+  "description": "HabitForge draws consistency as a rope: it thickens with what you keep, frays where you stopped, holds the rest. Most habit trackers quietly reset you to zero.",
+  "primaryKeyword": "habit tracker",
+  "secondaryKeywords": [
+    "habit tracker app",
+    "habit streak app",
+    "habit tracker with friends",
+    "habit challenges with friends",
+    "free habit tracker for Android"
+  ],
+  "audience": "People building or breaking a habit who want to see what their consistency adds up to, and to show up alongside friends doing the same.",
+  "category": "LifestyleApplication",
+  "platforms": [
+    "Web browser",
+    "Android"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "download": "/apps",
+    "features": "/how-habitforge-works",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare",
+    "faq": "/#faq",
+    "privacy": "/privacy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "The whole product for one person: 30 active habits, the community, the rope, achievements and points"
+    },
+    {
+      "name": "Pro",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "One person with the ceilings lifted: 100 habits and the full analytics history"
+    },
+    {
+      "name": "Pro yearly",
+      "price": 99.9,
+      "currency": "USD",
+      "unit": "year",
+      "includes": "Pro, paid for a year at once"
+    },
+    {
+      "name": "Family",
+      "price": 8.99,
+      "currency": "USD",
+      "unit": "seat a month, three to six seats",
+      "includes": "A household of three to six, each on higher limits than Pro"
+    },
+    {
+      "name": "Family yearly",
+      "price": 89.9,
+      "currency": "USD",
+      "unit": "seat a year, three to six seats",
+      "includes": "Family, paid for a year at once"
+    }
+  ],
+  "releaseDate": "2026-08-31",
+  "version": "1.10.4",
+  "themeColor": "#120c0a",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icon-512.png",
+    "og": "/og/og-default.png",
+    "screenshots": [
+      "/walkthrough/01-create-1440.webp",
+      "/walkthrough/02-checkin-1440.webp",
+      "/walkthrough/03-rope-1440.webp"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "Habitica",
+      "comparePath": "/compare/habitica",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Loop Habit Tracker",
+      "comparePath": "/compare/loop-habit-tracker",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Streaks",
+      "comparePath": "/compare/streaks",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Way of Life",
+      "comparePath": "/compare/way-of-life",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Productive",
+      "comparePath": "/compare/productive",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "HabitNow",
+      "comparePath": "/compare/habitnow",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Do Habits (Done)",
+      "comparePath": "/compare/do-habits",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Fabulous",
+      "comparePath": "/compare/fabulous",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Habitify",
+      "comparePath": "/compare/habitify",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Strides",
+      "comparePath": "/compare/strides",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "HabitKit",
+      "comparePath": "/compare/habitkit",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "everyday",
+      "comparePath": "/compare/everyday",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free; Pro $9.99 a month; Family $8.99 a seat a month, three to six seats",
+      "source": "/pricing",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Where it runs",
+      "value": "Any modern browser, and Android from Google Play; no iOS app",
+      "source": "/apps",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Sign-in",
+      "value": "Google only",
+      "source": "/signin",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/achievements",
+    "/admin",
+    "/analytics",
+    "/auth",
+    "/community",
+    "/dashboard",
+    "/developers",
+    "/habits",
+    "/help",
+    "/oauth",
+    "/referrals",
+    "/settings",
+    "/u"
+  ],
+  "locales": [
+    "en"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://habitforge.aoneahsan.com",
+      "indexNowKey": "579ac9060be853700f2fc66074c1caa9",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://habitforge-docs.aoneahsan.com",
+      "indexNowKey": "ce5e2d76be16ac78342e332bd6625972",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

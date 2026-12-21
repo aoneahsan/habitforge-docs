@@ -1,7 +1,7 @@
 ---
 id: ai-and-speak
 title: AI and Speak
-description: HabitForge drafts a habit's loop, reads your week back, helps word a post, and turns what you say into suggested check-ins, habits and posts. Nothing is saved until you press Save.
+description: "HabitForge drafts a habit's loop, reads your week back, helps word a post, and turns speech into suggested check-ins, habits and posts, saved only on Save."
 sidebar_label: AI and Speak
 sidebar_position: 6
 last_update:

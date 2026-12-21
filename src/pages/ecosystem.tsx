@@ -6,9 +6,9 @@ import Layout from '@theme/Layout';
 import { ECOSYSTEM } from '@site/src/data/ecosystem';
 import styles from './ecosystem.module.css';
 
-const TITLE = 'Products from Zaions — and the limit worth knowing about each';
+const TITLE = 'Products from Zaions, with one limit each';
 const DESCRIPTION =
-  'Twenty-two other products by Ahsan Mahmood under the Zaions name, from Android apps to developer packages, each with the one limit its own documentation states plainly.';
+  'Twenty-two other products by Ahsan Mahmood under the Zaions name, from Android apps to developer packages, each with the one limit its own docs state plainly.';
 
 /** `/ecosystem/`: every other showcase product, with its site and its docs. The band is left off this page. */
 export default function Ecosystem(): ReactNode {

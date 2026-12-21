@@ -1,6 +1,6 @@
 ---
 id: changelog
-title: Changelog
+title: "HabitForge changelog, latest first"
 description: 'What is new in HabitForge, latest first: templates for courses with numbered days, AI drafts and Speak, card payments, and the rebuild and history before them.'
 sidebar_label: Changelog
 sidebar_position: 1

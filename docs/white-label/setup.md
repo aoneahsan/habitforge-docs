@@ -1,7 +1,7 @@
 ---
 id: setup
 title: Setting up your white-label copy
-description: The steps from paying for a HabitForge licence to your copy going live on your own domain with your name, logo and colours.
+description: "The steps from paying for a HabitForge white-label licence to your copy going live on your own domain, with your own name, logo and colours in place."
 sidebar_label: Setting up your copy
 last_update:
   date: 2026-11-14

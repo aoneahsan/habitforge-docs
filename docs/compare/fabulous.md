@@ -1,7 +1,7 @@
 ---
 id: fabulous
 title: Moving from Fabulous to HabitForge
-description: "Moving from Fabulous to HabitForge: no coach here. Turn the parts of your routine you still do unprompted into habits, and let AI draft the wording only when you ask."
+description: "Moving from Fabulous to HabitForge: no coach here. Turn the routine you still keep unprompted into habits; AI drafts the wording only when you ask it to."
 sidebar_label: From Fabulous
 last_update:
   date: 2026-12-20

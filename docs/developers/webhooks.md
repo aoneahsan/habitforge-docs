@@ -1,6 +1,6 @@
 ---
 id: webhooks
-title: "HabitForge Webhooks: Events, Signatures and Retries"
+title: "HabitForge webhooks: events and signatures"
 description: "Have HabitForge post to your server when a habit, check-in, pause or achievement changes: the events, the Standard Webhooks signature, retries and how to test."
 slug: /developers/webhooks
 sidebar_label: Webhooks

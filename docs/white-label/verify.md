@@ -1,7 +1,7 @@
 ---
 id: verify
 title: Verify a HabitForge licence
-description: Every licensed HabitForge copy serves a licence file. Check a licence by its key or by the domain the copy runs on.
+description: "Every licensed HabitForge copy serves a licence file. Check a licence by its key or by the domain the copy runs on, and read what the check shows you."
 sidebar_label: Verify a licence
 last_update:
   date: 2026-11-13

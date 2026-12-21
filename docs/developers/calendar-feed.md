@@ -1,7 +1,7 @@
 ---
 id: calendar-feed
-title: "Your HabitForge Habits and Challenges in Any Calendar App"
-description: "Subscribe Google Calendar, Outlook or Apple Calendar to your HabitForge habit days and challenge dates with a read-only calendar feed, and stop it whenever you like."
+title: "HabitForge habits in any calendar app"
+description: "Subscribe Google Calendar, Outlook or Apple Calendar to your HabitForge habit days and challenge dates with a read-only feed, and stop it whenever you like."
 slug: /developers/calendar-feed
 sidebar_label: Calendar feed
 last_update:

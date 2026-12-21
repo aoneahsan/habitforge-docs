@@ -1,6 +1,6 @@
 ---
 id: templates
-title: Templates
+title: "Habit templates with numbered days"
 description: Follow a course or a routine by its numbered days. Choose a template, say which day you are on, tick what each day asks for, or send us one of your own.
 sidebar_label: Templates
 sidebar_position: 6

@@ -1,6 +1,6 @@
 ---
 id: analytics
-title: Analytics
+title: "Analytics: weekly charts of your habits"
 description: HabitForge's analytics turn your check-in history into weekly charts, so you can see which habits are holding and where consistency is slipping.
 sidebar_label: Analytics
 sidebar_position: 1

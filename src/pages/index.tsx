@@ -7,6 +7,7 @@ import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import HomeGuide from '@site/src/components/HomeGuide';
 
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
+import facts from '@site/seo/project.seo.json';
 import styles from './index.module.css';
 
 function HomepageHero(): ReactNode {
@@ -32,7 +33,8 @@ function HomepageHero(): ReactNode {
       </svg>
       <div className="container">
         <h1 className={styles.heroTitle}>{siteConfig.title}</h1>
-        <p className={styles.heroSubtitle}>{siteConfig.tagline}</p>
+        {/* The one-sentence definition from the facts file, the same words the app's home and every listing open with. */}
+        <p className={styles.heroSubtitle}>{facts.definition}</p>
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
@@ -63,10 +65,9 @@ function HomepageHero(): ReactNode {
 }
 
 export default function Home(): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title={`${siteConfig.title} — habit tracking with visual streaks`}
+      title="HabitForge habit tracker: how it works"
       description="How HabitForge works, page by page: the rope and what it measures, check-ins, streaks, points and levels, the optional community, and the web and Android apps."
     >
       <HomepageHero />

@@ -1,7 +1,7 @@
 ---
 id: index
-title: "HabitForge for Developers: API, MCP, Webhooks and Two-Step"
-description: "Use HabitForge from a script, an AI assistant, another app or your calendar: one API, one assistant connection, signed webhooks, and two-step sign-in to guard it all."
+title: "Developers: API, MCP, webhooks, two-step"
+description: "Use HabitForge from a script, an AI assistant, another app or your calendar: one API, one assistant connection, signed webhooks, and two-step sign-in."
 slug: /developers
 sidebar_label: Overview
 last_update:

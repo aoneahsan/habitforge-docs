@@ -11,10 +11,11 @@ import { translate } from '@docusaurus/Translate';
 export function sitemapWords(withPosts = false) {
   return {
     title: translate({ id: 'docs.sitemap.title', message: 'Sitemap' }),
+    headTitle: translate({ id: 'docs.sitemap.head.title', message: 'Every page of the HabitForge docs' }),
     metaDescription: translate({
       id: 'docs.sitemap.meta.description',
       message:
-        'Every page of the HabitForge docs in one place, grouped and searchable: habits, features, the apps and the reference pages.',
+        'Every page of the HabitForge docs in one place, grouped as the sidebar groups them and searchable: habits, features, the apps, moving over and the reference.',
     }),
     intro: translate({
       id: 'docs.sitemap.intro',

@@ -1,6 +1,6 @@
 ---
 id: getting-started
-title: Get started
+title: "Get started with HabitForge"
 description: Open HabitForge in any browser, sign in with Google, and create your first habit. Sign-in is Google only, and the Android app is on Google Play.
 sidebar_label: Get started
 sidebar_position: 2

@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
-title: "Two-Step Sign-In for Your HabitForge Account"
-description: "Turn on two-step sign-in for HabitForge with an authenticator app: recovery codes, remembering a browser for seven days, where a code is asked for, and what to do when the phone is lost."
+title: "Two-step sign-in for HabitForge"
+description: "Turn on two-step sign-in for HabitForge with an authenticator app: recovery codes, a browser remembered for seven days, and what to do when the phone is lost."
 slug: /developers/two-step-sign-in
 sidebar_label: Two-step sign-in
 last_update:

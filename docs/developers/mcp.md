@@ -1,7 +1,7 @@
 ---
 id: mcp
-title: "Connect Claude, ChatGPT, Claude Code or Cursor to HabitForge"
-description: "Connect an AI assistant to HabitForge through MCP: the address, the steps for Claude, ChatGPT, Claude Code and Cursor, what the consent page asks, and how removals are confirmed."
+title: "Connect an AI assistant to HabitForge"
+description: "Connect an AI assistant to HabitForge through MCP: the address, steps for Claude, ChatGPT, Claude Code and Cursor, the consent page, and confirmed removals."
 slug: /developers/mcp
 sidebar_label: AI assistants (MCP)
 last_update:

@@ -1,7 +1,7 @@
 ---
 id: android
 title: The Android app
-description: HabitForge on Android is a native app with over-the-air updates, so fixes reach you without a store release. Install it from Google Play.
+description: "HabitForge on Android is a native app with over-the-air updates, so fixes reach you without a store release. Install it from Google Play; sign in with Google."
 sidebar_label: The Android app
 sidebar_position: 2
 last_update:

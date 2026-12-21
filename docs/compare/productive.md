@@ -1,7 +1,7 @@
 ---
 id: productive
 title: Moving from Productive to HabitForge
-description: "Moving from Productive to HabitForge: templates and place-based reminders stay behind. Write your own habits, or let AI draft one you then save, and keep your paused habits paused."
+description: "Moving from Productive to HabitForge: templates and place-based reminders stay behind. Write your own habits or let AI draft one, and keep paused habits paused."
 sidebar_label: From Productive
 last_update:
   date: 2026-12-20

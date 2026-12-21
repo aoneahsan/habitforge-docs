@@ -1,7 +1,7 @@
 ---
 id: api
-title: "The HabitForge API: Base Address, OpenAPI and Pagination"
-description: "The HabitForge REST API: its base address, the OpenAPI 3.1 file that lists every route and field, cursor pagination and the error shape."
+title: "HabitForge API: base address and OpenAPI"
+description: "The HabitForge REST API: its base address, the OpenAPI 3.1 file that lists every route and field, the resources, cursor pagination, limits and the error shape."
 slug: /developers/api
 sidebar_label: API reference
 last_update:

@@ -26,7 +26,9 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get HabitForge',
-  description: 'Every place HabitForge is released: the web app, the Android app on Google Play, and these docs.',
+  headTitle: 'Get HabitForge: the web app, Android, docs',
+  description:
+    'Every place HabitForge is released: the web app in any browser, the Android app on Google Play, and these docs, with what each one is for and one link to each.',
   lead: 'Your habits and streaks on the web and on your phone, with these guides a tab away.',
 } as const;
 
