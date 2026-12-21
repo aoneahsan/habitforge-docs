@@ -76,3 +76,10 @@ for p in /docs /docs/ /docs/tags/habits/; do printf '%s %s\n' "$p" "$(curl -s -o
 curl -s "$H/docs/tags/habits/" | grep -o 'http-equiv="refresh"[^>]*'
 curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 0
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 57 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
