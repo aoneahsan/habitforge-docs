@@ -15,6 +15,7 @@ import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-do
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 import { blogFeedItems, isBlogContent, isDocsContent, siteFeedItems } from '../src/plugins/discoveryFeed';
 import { ABOUT_UPDATED } from '../src/data/aboutDeveloper';
+import { ECOSYSTEM_PAGES, ECOSYSTEM_PAGES_CHECKED } from '../src/data/ecosystemPages';
 import { APPS_LASTMOD } from '../src/data/platforms';
 
 /**
@@ -74,8 +75,6 @@ const DOCS_PLUGIN = 'docusaurus-plugin-content-docs';
 /** Each doc's date by permalink, filled by `allContentLoaded` and read by the sitemap's `createSitemapItems`. */
 const datedPages = new Map<string, string>();
 let siteBase = '';
-/** `/ecosystem/`'s date: the day the roster was vendored (`src/data/ecosystem.json`), read when the plugin starts. */
-let ecosystemLastmod: string | undefined;
 
 /**
  * A doc as its card shows it.
@@ -172,6 +171,24 @@ function blogGroup(allContent: AllContent): SiteGroup[] {
   return [{ kind: 'category', key: index.permalink, label: 'Blog', pages: [index, ...pages] }];
 }
 
+/** The products from the same developer: the list, then one page each. */
+function ecosystemGroup(): SiteGroup {
+  const key = `${siteBase}/ecosystem/`;
+  const list: SitePage = {
+    permalink: key,
+    title: 'Products from Zaions',
+    description: 'Every other product by the person who builds HabitForge, each with its one limit.',
+    tags: [],
+  };
+  const pages = Object.entries(ECOSYSTEM_PAGES).map(([id, copy]) => ({
+    permalink: `${key}${id}/`,
+    title: copy.title,
+    description: copy.intro,
+    tags: [],
+  }));
+  return { kind: 'category', key, label: 'More from Zaions', pages: [list, ...pages] };
+}
+
 /**
  * Collects what both pages draw.
  *
@@ -201,7 +218,7 @@ function collect(allContent: AllContent, context: LoadContext): SitePagesData {
       description: context.siteConfig.tagline,
       tags: [],
     },
-    groups: [...(version === undefined ? [] : docsGroups(version)), ...blogGroup(allContent)],
+    groups: [...(version === undefined ? [] : docsGroups(version)), ...blogGroup(allContent), ecosystemGroup()],
     entries,
     posts: blogFeedItems(allContent).length,
   };
@@ -254,7 +271,7 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
     const pathname = routeKey(new URL(item.url).pathname);
     const lastmod =
       (pathname === `${siteBase}/apps` ? APPS_LASTMOD : undefined) ??
-      (pathname === `${siteBase}/ecosystem` ? ecosystemLastmod : undefined) ??
+      (pathname === `${siteBase}/ecosystem` || pathname.startsWith(`${siteBase}/ecosystem/`) ? ECOSYSTEM_PAGES_CHECKED : undefined) ??
       (pathname === `${siteBase}/about-developer` ? ABOUT_UPDATED : undefined) ??
       datedPages.get(pathname) ??
       (listsEverything.has(pathname) ? newest(() => true) : newest((doc) => doc.startsWith(`${pathname}/`)));
@@ -266,20 +283,13 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
 }
 
 /**
- * The plugin: adds `/sitemap` and `/feed` and records each doc's date for {@link withLastmod}.
+ * The plugin: adds `/sitemap`, `/feed` and `/ecosystem/<id>/`, and records each doc's date for {@link withLastmod}.
  *
  * @param context - the site's load context
  * @returns the plugin Docusaurus loads
  */
 export default function sitePages(context: LoadContext): Plugin {
   siteBase = context.baseUrl.replace(/\/$/, '');
-  /* Read as a file, not imported: Docusaurus loads this plugin through jiti, whose JSON interop left the imported
-     roster's fields undefined here. */
-  const roster: unknown = JSON.parse(readFileSync(join(context.siteDir, 'src', 'data', 'ecosystem.json'), 'utf8'));
-  ecosystemLastmod =
-    typeof roster === 'object' && roster !== null && 'vendoredOn' in roster && typeof roster.vendoredOn === 'string'
-      ? roster.vendoredOn
-      : undefined;
   return {
     name: 'site-pages',
     async allContentLoaded({ allContent, actions }) {
@@ -299,6 +309,15 @@ export default function sitePages(context: LoadContext): Plugin {
         exact: true,
         modules: { site },
       });
+      for (const id of Object.keys(ECOSYSTEM_PAGES)) {
+        const entry = generatedModule(context.generatedFilesDir, await actions.createData(`ecosystem-${id}.json`, JSON.stringify({ id })));
+        actions.addRoute({
+          path: `${siteBase}/ecosystem/${id}/`,
+          component: '@site/src/components/EcosystemProduct',
+          exact: true,
+          modules: { entry },
+        });
+      }
     },
     async postBuild({ outDir }) {
       assertNoLocalPaths(outDir, context.siteDir);

@@ -35,6 +35,10 @@ Charts keep their labels readable on a phone, small links are easier to press, a
 [comparison page](https://habitforge.aoneahsan.com/compare) now leads to the next. The Android app gets all of this with
 its next release.
 
+The home page has less to load. Below each public page is a row of our other products you can step through, and each one
+has a page of its own [on the website](https://habitforge.aoneahsan.com/ecosystem) and [here](/ecosystem/), where we
+write down what to have ready before you start.
+
 ## Web — 2026-12-17 — templates: follow a course by its numbered days
 
 A habit can now follow a template: a list of numbered days with something to tick on each. The first one is

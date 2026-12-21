@@ -20,6 +20,7 @@ const CATEGORY_ICONS: Readonly<Record<string, GroupIconName>> = {
   '/docs/apps': 'apps',
   '/docs/compare': 'reference',
   '/docs/reference': 'reference',
+  '/ecosystem/': 'apps',
 };
 
 /** A page's card, with the words its search reads. */

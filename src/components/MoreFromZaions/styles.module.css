@@ -4,7 +4,21 @@
 .head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; }
 .title { margin: 0; font-size: 1.6rem; }
 .lede { margin: .35rem 0 0; color: var(--ifm-color-emphasis-700); max-width: 40rem; }
-.list { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); column-gap: 2.5rem; }
-.item { border-top: 1px solid var(--ifm-color-emphasis-200); padding: .9rem 0; }
-.name { display: inline-flex; min-height: 44px; align-items: center; font-weight: 700; }
-.line { margin: 0; font-size: .9rem; color: var(--ifm-color-emphasis-700); }
+.track { position: relative; list-style: none; margin: 1.75rem 0 0; padding: 0; display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.track::-webkit-scrollbar { display: none; }
+.track:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 3px; }
+.slide { flex: 0 0 100%; min-width: 0; margin: 0; display: flex; flex-direction: column; scroll-snap-align: start; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-color); padding: 1.25rem; }
+@media (min-width: 640px) { .slide { flex-basis: calc((100% - 1rem) / 2); } }
+@media (min-width: 997px) { .slide { flex-basis: calc((100% - 2rem) / 3); } }
+.mark { object-fit: contain; }
+.name { margin: .85rem 0 0; font-size: 1.15rem; }
+.line { margin: .35rem 0 .75rem; font-size: .95rem; color: var(--ifm-color-emphasis-700); }
+.links { margin: auto 0 0; display: flex; flex-wrap: wrap; column-gap: 1.25rem; font-size: .95rem; }
+.links a { display: inline-flex; min-height: 44px; align-items: center; }
+.controls { display: flex; align-items: center; gap: .5rem; margin-top: 1rem; }
+.step { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid var(--ifm-color-emphasis-500); background: var(--ifm-background-color); color: var(--ifm-font-color-base); cursor: pointer; }
+.step:hover { border-color: var(--ifm-color-primary); color: var(--ifm-color-primary); }
+.step:active { background: var(--ifm-color-emphasis-200); }
+.step:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+[dir='rtl'] .turns { transform: scaleX(-1); }
+.position { margin-inline-start: .5rem; font-variant-numeric: tabular-nums; color: var(--ifm-color-emphasis-700); font-size: .9rem; }
