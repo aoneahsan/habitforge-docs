@@ -1,0 +1,13 @@
+/** `/about-developer/`, in the site's Infima tokens. */
+.hero { padding: 2.5rem 0 1.5rem; }
+.measure { max-width: 44rem; }
+.lead { font-size: 1.15rem; color: var(--ifm-color-emphasis-800); }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+.section { padding: 2rem 0; border-top: 1px solid var(--ifm-color-emphasis-200); }
+.journey { list-style: none; padding: 0; margin: 0; }
+.journey li { display: grid; gap: .25rem; border-top: 1px solid var(--ifm-color-emphasis-200); padding: .75rem 0; }
+.journey time { font-weight: 700; font-variant-numeric: tabular-nums; }
+.journey p { margin: 0; color: var(--ifm-color-emphasis-800); }
+@media (min-width: 40rem) { .journey li { grid-template-columns: 12rem 1fr; gap: 1.5rem; } }
+.links { list-style: none; padding: 0; margin: 0; }
+.links li { padding: .35rem 0; }

@@ -11,3 +11,10 @@
 .faq h3 { margin: 1.1rem 0 .35rem; font-size: 1.05rem; }
 .faq p { margin: 0; color: var(--ifm-color-emphasis-800); }
 .updated { margin-top: 2rem; font-size: .9rem; color: var(--ifm-color-emphasis-700); }
+.terms > div { border-top: 1px solid var(--ifm-color-emphasis-200); padding: .75rem 0; }
+.terms dt { font-weight: 700; }
+.terms dd { margin: .25rem 0 0; color: var(--ifm-color-emphasis-800); }
+.glossary { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); column-gap: 2.5rem; margin: 0; }
+.glossary > div { border-top: 1px solid var(--ifm-color-emphasis-200); padding: .6rem 0; }
+.glossary dt { font-weight: 700; }
+.glossary dd { margin: .2rem 0 0; color: var(--ifm-color-emphasis-800); }

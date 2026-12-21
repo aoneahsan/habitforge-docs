@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
-import Heading from '@theme/Heading';
 
 import { FAQ, GUIDE_UPDATED, INTRO, POPULAR, START_HERE, plain } from './content';
-import type { Run } from './content';
+import ReferenceSections from './ReferenceSections';
+import { Runs } from './Runs';
 import styles from './styles.module.css';
 
 const UPDATED_TEXT = new Date(`${GUIDE_UPDATED}T00:00:00Z`).toLocaleDateString('en-GB', {
@@ -14,15 +14,10 @@ const UPDATED_TEXT = new Date(`${GUIDE_UPDATED}T00:00:00Z`).toLocaleDateString('
   timeZone: 'UTC',
 });
 
-function Runs({ runs }: { readonly runs: readonly Run[] }): ReactNode {
-  return runs.map((run, index) =>
-    typeof run === 'string' ? run : <Link key={`${run.to}-${String(index)}`} to={run.to}>{run.label}</Link>,
-  );
-}
-
 /**
- * The docs home below the feature cards: what these pages explain, where to start, the guides people open most, and
- * the questions about the docs themselves, with FAQPage data built from the same answers.
+ * The docs home below the feature cards: what these pages explain, where to start, the guides people open most, the
+ * long reference half (`ReferenceSections.tsx`), and the questions about the docs themselves, with FAQPage data built
+ * from the same answers.
  */
 export default function HomeGuide(): ReactNode {
   const faqPage = {
@@ -40,7 +35,7 @@ export default function HomeGuide(): ReactNode {
         <script type="application/ld+json">{JSON.stringify(faqPage)}</script>
       </Head>
       <section className={`${styles.section} ${styles.intro}`}>
-        <Heading as="h2">What these pages explain</Heading>
+        <h2 id="what-these-pages-explain">What these pages explain</h2>
         <div className={styles.measure}>
           {INTRO.map((runs, index) => (
             <p key={String(index)}><Runs runs={runs} /></p>
@@ -48,7 +43,7 @@ export default function HomeGuide(): ReactNode {
         </div>
       </section>
       <section className={styles.section}>
-        <Heading as="h2">Start here</Heading>
+        <h2 id="start-here">Start here</h2>
         <ol className={`${styles.steps} ${styles.measure}`}>
           {START_HERE.map((step) => (
             <li key={step.to}><Link to={step.to}>{step.label}</Link>: {step.line}</li>
@@ -56,15 +51,16 @@ export default function HomeGuide(): ReactNode {
         </ol>
       </section>
       <section className={styles.section}>
-        <Heading as="h2">Popular guides</Heading>
+        <h2 id="popular-guides">Popular guides</h2>
         <ul className={styles.guides}>
           {POPULAR.map((guide) => (
             <li key={guide.to}><Link to={guide.to}>{guide.label}</Link>: {guide.line}</li>
           ))}
         </ul>
       </section>
+      <ReferenceSections />
       <section className={styles.section}>
-        <Heading as="h2">Questions about these docs</Heading>
+        <h2 id="faq">Questions about these docs</h2>
         <div className={styles.faq}>
           {FAQ.map(({ question, answer }) => (
             <div key={question}>

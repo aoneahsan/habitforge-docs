@@ -14,6 +14,7 @@ import { join, relative, sep } from 'node:path';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 import { blogFeedItems, isBlogContent, isDocsContent, siteFeedItems } from '../src/plugins/discoveryFeed';
+import { ABOUT_UPDATED } from '../src/data/aboutDeveloper';
 import { APPS_LASTMOD } from '../src/data/platforms';
 
 /**
@@ -254,6 +255,7 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
     const lastmod =
       (pathname === `${siteBase}/apps` ? APPS_LASTMOD : undefined) ??
       (pathname === `${siteBase}/ecosystem` ? ecosystemLastmod : undefined) ??
+      (pathname === `${siteBase}/about-developer` ? ABOUT_UPDATED : undefined) ??
       datedPages.get(pathname) ??
       (listsEverything.has(pathname) ? newest(() => true) : newest((doc) => doc.startsWith(`${pathname}/`)));
     if (lastmod === undefined) {

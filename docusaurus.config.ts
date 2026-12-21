@@ -388,6 +388,7 @@ const config: Config = {
         {
           title: 'Built by the HabitForge team',
           items: [
+            { label: 'About the developer', to: '/about-developer/' },
             { label: 'The team — aoneahsan.com', href: AUTHOR.url },
             { label: 'The HabitForge project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.habitforge' },
             { label: 'LinkedIn', href: AUTHOR.linkedin },
@@ -398,7 +399,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} HabitForge · MIT licensed docs.`,
+      copyright: `HabitForge — developed with love by the Zaions team · © ${new Date().getFullYear()} HabitForge · MIT licensed docs.`,
     },
     prism: {
       theme: prismThemes.github,

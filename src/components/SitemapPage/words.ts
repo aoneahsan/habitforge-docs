@@ -61,6 +61,13 @@ export function sitemapWords(withPosts = false) {
     }),
     groupDocs: translate({ id: 'docs.sitemap.group.docs', message: 'Start here' }),
     groupSite: translate({ id: 'docs.sitemap.group.site', message: 'This site' }),
+    about: {
+      title: translate({ id: 'docs.sitemap.about.title', message: 'About the developer' }),
+      description: translate({
+        id: 'docs.sitemap.about.description',
+        message: 'Who builds HabitForge, where the rope came from, and the dates the app grew by.',
+      }),
+    },
     emptyTitle: translate({ id: 'docs.sitemap.empty.title', message: 'No pages match “{query}”' }),
     emptyBody: translate({
       id: 'docs.sitemap.empty.body',

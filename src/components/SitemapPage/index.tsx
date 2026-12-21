@@ -119,6 +119,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
     { path: '/pricing.md', ...words.pricing },
   ];
   const feedPage: SitePage = { permalink: '/feed', title: feed.title, description: feed.metaDescription, tags: [] };
+  const aboutPage: SitePage = { permalink: '/about-developer/', ...words.about, tags: [] };
   const groups: readonly Group[] = [
     ...site.groups.map(
       (group): Group => ({
@@ -128,7 +129,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
         cards: group.pages.map(cardOf),
       }),
     ),
-    { key: 'site', label: words.groupSite, icon: 'site', cards: [site.home, feedPage].map(cardOf) },
+    { key: 'site', label: words.groupSite, icon: 'site', cards: [site.home, feedPage, aboutPage].map(cardOf) },
   ];
 
   const asked = text.trim();

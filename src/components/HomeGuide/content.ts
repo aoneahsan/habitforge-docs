@@ -10,7 +10,7 @@ export type Run = string | { readonly to: string; readonly label: string };
 const APP = 'https://habitforge.aoneahsan.com';
 const PLAY = 'https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge';
 
-export const GUIDE_UPDATED = '2026-12-18';
+export const GUIDE_UPDATED = '2026-12-21';
 
 export const INTRO: readonly (readonly Run[])[] = [
   [

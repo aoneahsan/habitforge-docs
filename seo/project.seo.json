@@ -30,6 +30,9 @@
     "changelog": "/feed",
     "compare": "/compare",
     "faq": "/#faq",
+    "about": "/about-developer",
+    "aboutDeveloper": "/about-developer",
+    "contact": "https://habitforge-docs.aoneahsan.com/docs/reference/support/",
     "privacy": "/privacy",
     "terms": "/terms"
   },
