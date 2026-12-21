@@ -1,0 +1,2954 @@
+# HabitForge docs
+
+> HabitForge turns consistency into a rope you can see — and gives you people to build it with.
+
+# HabitForge Docs
+
+Source: https://habitforge-docs.aoneahsan.com/
+
+## Your consistency, drawn as a rope
+
+Each habit is drawn as a rope that thickens from a thin thread towards a chain as you keep showing up, and frays where you stopped. A deterministic picture, not a prediction.
+
+## Check in, build a streak
+
+Mark a habit done on each day it is due. Consecutive check-ins build a streak and earn points, around the cue → routine → reward loop.
+
+## Points, levels and achievements
+
+Showing up earns points, and points earn ten levels from Spark to Forge Master. Milestones unlock achievements, and each one is worth points.
+
+## Read your week
+
+Weekly analytics turn your check-in history into charts, so you can see which habits are holding and where consistency is slipping.
+
+## The community, and who sees you
+
+Post to a board, add friends, and join challenges scored against a target. A new profile is public and on the leaderboard until you change one switch and one separate choice. Neither is opt-in.
+
+## On the web and on Android
+
+Use it in any browser, or add the web app to your home screen. If the connection drops, check-ins wait on your device and go up when it returns. The Android app is on Google Play.
+
+## What these pages explain
+
+This site explains how HabitForge works, one page at a time, for people who already use it and for anyone still deciding. HabitForge draws each habit as a rope: it thickens on the days you check in and frays where you stopped, and every page here says exactly how that picture is worked out.
+You will find the cue, routine and reward written on each habit, the strength score and its three parts, how a streak starts, breaks and starts again, and the points behind each of the ten levels. Then come the parts you can leave alone until you want them: friends and challenges, templates you follow by the day, reminders, and the nine appearance settings. If you build on HabitForge, the developer pages cover the API, the MCP connection for AI assistants, webhooks and calendar feeds.
+Every guide describes what the app does today. Where a feature has a limit, needs a paid plan or does not reach a platform, the page says so beside the feature itself. The app is at habitforge.aoneahsan.com , the plans are on its pricing page , and the Android app is on Google Play .
+
+## Start here
+
+- Getting started : open the app, sign in with Google and land on your first screen.
+- Create a habit : name it, give it a schedule, and write its cue, routine and reward.
+- Check-ins and streaks : what one check-in counts for, and what a missed day changes.
+- Rope strength : the three parts behind the rope, for the day a number surprises you.
+
+## Popular guides
+
+- Levels and points : ten levels from Spark to Forge Master, and where every point comes from.
+- Achievements : all twelve, what unlocks each one and the points it adds.
+- Manage a habit : edit it, pause it while you are away, or delete it for good.
+- Templates : follow a course by its numbered days, starting with a complete Arabic course.
+- Analytics : weekly charts that show which habits are holding and which are slipping.
+- Community : friends, challenges and a leaderboard, and how to make your profile private.
+- Reminders and notifications : one daily reminder, one per habit on its due days, and the in-app bell.
+- AI and Speak : what AI drafts for you, and why nothing is saved until you say so.
+- Themes and customiser : nine settings, from dark mode to text size and motion.
+- Install and offline : add the web app to your home screen; check-ins wait on your device when the connection drops.
+- Android : the Google Play app, and how it updates without a store release.
+- Developers : the API, MCP for AI assistants, webhooks and calendar feeds.
+
+## Questions about these docs
+
+### Do these pages cover the Android app too?
+
+Yes. The web app and the Android app work the same way, and one Google account shows the same habits on both. The Android page covers what differs: installing from Google Play and updates that arrive without a store release. There is no iOS app; on an iPhone you use the web app in Safari.
+
+### Which features need a paid plan?
+
+None. Every feature is on the free plan, limited by scale: 30 active habits and 90 days of analytics history, for example. Pro is $9.99 a month and Family is $8.99 a seat a month, and both lift those limits. The pricing page lists every limit.
+
+### Is there an API?
+
+Yes. You can reach your own habits through a REST API, connect an AI assistant through MCP, receive signed webhooks and subscribe a calendar to your habit days. The developer pages start with making an access key.
+
+### How do I know a page is current?
+
+Each guide shows the date it last changed at its foot, and the changelog lists what changed in the app, newest first. If a page and the app disagree, the app is right and the page is the bug.
+
+### Where do I report something a page gets wrong?
+
+Use the in-app contact form or one of the other routes on the support page . The source of these docs is public on GitHub, so you can also open an issue there.
+
+Last updated 18 December 2026 · Written by Ahsan Mahmood under the Zaions name
+
+---
+
+# Get HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/apps/
+
+Your habits and streaks on the web and on your phone, with these guides a tab away.
+HabitForge web app
+
+## In your browser
+
+Check off today, see your streaks and plan the week on any computer.
+Open HabitForge Google Play
+
+## On your Android phone
+
+Tick a habit the moment it is done, with reminders that arrive on time.
+Get it on Google Play Documentation
+
+## These docs
+
+How habits, streaks, reminders and the community work, one page each.
+You're reading it
+
+---
+
+# HabitForge documentation
+
+Source: https://habitforge-docs.aoneahsan.com/docs/
+
+HabitForge is a habit tracker that draws your consistency as a rope you can see. A new habit is a thread. Keep showing up and it thickens through string, rope and cable towards a chain; stop, and it frays where you stopped, while the rest of what you built stays.
+
+It runs as a web app and as an Android app on Google Play . There is no iOS build and no browser extension.
+
+## Where to start
+
+- New here? Get started covers opening the app and signing in.
+
+- Building your first habit? Create a habit walks through the form, then check-ins and streaks .
+
+- Curious about the rope? Rope strength explains the meter.
+
+## What HabitForge does
+
+- Track habits you want to build, break or maintain, around the cue → routine → reward loop.
+
+- Check in daily for streaks and points, and climb ten levels from Spark to Forge Master.
+
+- Watch the rope — each habit's strength, from your current streak (40 per cent), your habits' average (30 per cent) and today's progress (30 per cent).
+
+- Read your week in analytics , unlock achievements , and join the community .
+
+- Make it yours with nine appearance settings , dark mode included, that follow your account.
+
+- Follow a course day by day with a template , from day 1 or from wherever you have reached.
+
+- Keep checking in when the connection drops — check-ins wait on your device and go up when it returns.
+
+## About this site
+
+- Open the app: habitforge.aoneahsan.com
+
+- Docs source: github.com/aoneahsan/habitforge-docs
+
+- Built by: the HabitForge team , at aoneahsan@gmail.com
+
+The app source is private; these docs are public. There is a free tier, plus Pro and Family plans; pricing lists what each covers.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Apps & offline
+
+Source: https://habitforge-docs.aoneahsan.com/docs/apps/
+
+Run HabitForge as a web app that installs to your home screen and keeps check-ins when the connection drops, or as the Android app on Google Play.
+
+## 📄️Install & offline
+
+Install HabitForge to your home screen from any browser. If the connection drops while it is open, check-ins are kept on your device and sent when it returns.
+
+## 📄️The Android app
+
+HabitForge on Android is a native app with over-the-air updates, so fixes reach you without a store release. Install it from Google Play; sign in with Google.
+
+---
+
+# The Android app
+
+Source: https://habitforge-docs.aoneahsan.com/docs/apps/android/
+
+The HabitForge Android app is on Google Play: install it from its store page . This page describes what the native app adds.
+
+The web app works on Android too, and installs to the home screen. Install and offline says what it does when the connection drops.
+
+There is no iOS app yet, because it needs an Apple Developer account. On iPhone or iPad, use the web app and add it to your home screen .
+
+## Automatic updates
+
+The Android app updates itself in the background. When a fix or improvement ships, the app fetches it and applies it, so you get updates without waiting for a full store release. You keep using HabitForge normally while updates arrive.
+
+## Notifications
+
+Push notifications are optional and off unless you turn them on. When enabled, HabitForge can send you the occasional announcement. Your daily and per-habit reminders are separate: they are raised by your own device and arrive whether or not push is on. On Android 13 and newer, the app asks for notification permission the first time you opt in — never at launch.
+
+## Signing in
+
+Sign-in on Android is Google-only , using the device's native account picker. See Get started .
+
+## Tips
+
+- Prefer the browser? Add the web app to your home screen and it opens like an installed app.
+
+- Enable notifications only if you want them — the rope works fine as a silent cue.
+
+- Your data follows your Google account , so the Android app and the web app stay in sync.
+
+## Where to next
+
+- Install and offline — the web/PWA install path.
+
+- Get started — sign in and add a habit.
+
+- Changelog — what each release added.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Install and offline
+
+Source: https://habitforge-docs.aoneahsan.com/docs/apps/install-and-offline/
+
+HabitForge is a Progressive Web App (PWA), so you can install it to your home screen from the browser. It needs a connection to open. If the connection drops while it is open, you can still check in.
+
+## Install from the browser
+
+- Desktop (Chrome, Edge): use the install icon in the address bar, or the browser menu's "Install HabitForge".
+
+- Android: the browser offers "Add to Home screen". The native app is on Google Play as well.
+
+- iPhone / iPad: in Safari, tap Share → Add to Home Screen . This is how iOS users run HabitForge, since there is no App Store build.
+
+Once installed, HabitForge opens in its own window like any other app.
+
+## When the connection drops
+
+HabitForge covers the page with a short message, which counts any check-ins still waiting. Press Carry on offline to go back to what you were doing:
+
+- Check-ins still work. Each one is kept on your device with the time you made it and sent when the connection returns. The numbered days of a template work the same way.
+
+- Everything else waits. Friends, the community, the leaderboard, your export and your account need a connection, and so does a page you have not opened yet.
+
+- The message leaves by itself once you are back online.
+
+## Tips
+
+- Install it so a home-screen tap is all it takes to check in.
+
+- Open the page you will need while you still have a signal.
+
+- On iOS, add to home screen for a full-window, app-like experience.
+
+## Where to next
+
+- The Android app — what the native app adds.
+
+- Get started — open the app and sign in.
+
+- Themes and customiser — set your look once, keep it everywhere.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Moving to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/
+
+There is one guide per app, each with the steps for moving across and a table of what we read on that app's own pages, with the date we read it. HabitForge has no importer, so every move is done by hand, and each guide says what will not come with you.
+
+To decide whether to move, start with the comparison page . These guides are for once you have decided.
+
+## The guides
+
+- Moving from Habitica · last checked 20 December 2026
+- Moving from Loop Habit Tracker · last checked 20 December 2026
+- Moving from Streaks · last checked 20 December 2026
+- Moving from Way of Life · last checked 20 December 2026
+- Moving from Productive · last checked 20 December 2026
+- Moving from HabitNow · last checked 20 December 2026
+- Moving from Do Habits (Done) · last checked 20 December 2026
+- Moving from Fabulous · last checked 20 December 2026
+- Moving from Habitify · last checked 20 December 2026
+- Moving from Strides · last checked 20 December 2026
+- Moving from HabitKit · last checked 20 December 2026
+- Moving from everyday · last checked 20 December 2026
+
+## What HabitForge does not do
+
+- No iOS app. On an iPhone or iPad, HabitForge runs in the browser .
+
+- No home screen widgets. To check in, you open the app.
+
+- No health or wearable sync. A check-in is something you do on purpose.
+
+- No guided way to replace a habit. You can mark a habit as one to break and write down its cue and reward. Nothing here walks you through keeping those while you change the routine.
+
+## Where to next
+
+- Get started : open the app and sign in.
+
+- Create a habit : every field on the form.
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Do Habits to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/do-habits/
+
+Do Habits is an iPhone tracker for goals you can log several times a day, with Apple Health and a vacation mode. HabitForge counts one check-in per habit per day, on the web and Android.
+
+## Many logs a day, or one
+
+If you log the same habit five times a day, or you need Apple Health and your iPhone widgets, stay. HabitForge has no iOS app, no widgets and no health sync ( the full list ).
+
+If the free three habits ran out, the free plan here holds 30. You also get a web and Android app, a rope where Do Habits has a chain, and friends and challenges around it.
+
+## Bringing your habits
+
+- Export the CSV from Do Habits. HabitForge cannot read it; keep it for the list and for your old numbers.
+
+- Sign in with Google .
+
+- Rethink every multi-log goal. “Drink water, 8 times” becomes one habit you check in once, when the day’s water is done. Create a habit .
+
+- Use pause for vacation mode. Pausing a habit keeps its history; the current run starts again when you resume.
+
+- Write the cue on the habit you log most. One sentence: what comes right before it.
+
+- Leave Do Habits on your phone for the first week. Your rope starts as a thread and will look thin next to a long chain.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Do Habits (Done) yourself .
+What Do Habits (Done) charges Plan | Price | Terms | Source |
+Free | Free | The free version allows up to 3 habits | apps.apple.com |
+One-Time Premium Upgrade | $8.99 once | App Store in-app purchase list, US; a Lifetime Membership item is also listed at $19.99 | apps.apple.com |
+Done Premium Yearly | $59.99 a year | The same list also shows a Yearly item at $19.99 and Growth Bundle items at $4.99 a month and $29.99 or $99.99 a year | apps.apple.com |
+
+Do Habits (Done) and HabitForge, feature by feature Feature | Do Habits (Done) | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( dohabitsapp.com ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Yes ( dohabitsapp.com ) | Yes |
+Pause a habit and come back | Yes ( apps.apple.com ) | Yes |
+Reminders | Yes ( apps.apple.com ) | Yes |
+Friends, challenges or a feed | Not stated on the pages we checked | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Not stated on the pages we checked | Yes |
+iOS app | Yes ( dohabitsapp.com ) | No |
+Check in offline | Not stated on the pages we checked | Yes |
+Export your data | Yes ( dohabitsapp.com ) | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Yes ( apps.apple.com ) | No |
+Health or wearable sync | Yes ( apps.apple.com ) | No |
+A free plan | Yes ( apps.apple.com ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks : why one check-in a day.
+
+- Do Habits beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from everyday to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/everyday/
+
+everyday shows a board of chains on the web, on your phone and in every new browser tab. HabitForge shows a rope per habit, on the web and Android, with no browser extension.
+
+## The board in every tab
+
+If seeing your board each time you open a tab is what keeps you honest, or you want email reminders, stay. HabitForge has neither.
+
+If three free habits is not enough, the free plan here holds 30. You also get the cue and reward written next to each habit, a rope that frays where a chain breaks, and people in the room with you. The things we lack are in what HabitForge does not do .
+
+## Bringing your habits
+
+- Write down what is on your board. The pages we read do not mention an export.
+
+- Sign in with Google .
+
+- Re-add them with a cue each, if you know it. Create a habit .
+
+- Use pause where you used skip days. A skipped day on everyday is close to a paused habit here.
+
+- Get ready for your first miss to look different. A chain goes back to nothing when it breaks. The rope frays and keeps what you kept .
+
+- Keep the extension for a week while the rope is still a thread.
+
+everyday’s pages also do not say whether a habit carries its cue, routine and reward or keeps the days before a miss, or whether it tracks habits you want to stop or has friends or a feed, offline check-ins, AI help, a household plan, widgets, health sync or open source code, so those rows are left out of the table along with the export.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check everyday yourself .
+What everyday charges Plan | Price | Terms | Source |
+Free | Free | Up to 3 habits, free forever | everyday.app |
+Premium | $2.50 a month | Billed annually at $29.99 per year; $7.49 per month when billed month-to-month | everyday.app |
+Lifetime | $99 once | Limited number of lifetime licences | everyday.app |
+
+everyday and HabitForge, feature by feature Feature | everyday | HabitForge |
+A picture of the habit beyond a streak number | Yes ( everyday.app ) | Yes |
+Pause a habit and come back | Partly ( everyday.app ) | Yes |
+Reminders | Yes ( everyday.app ) | Yes |
+Web app | Yes ( everyday.app ) | Yes |
+Android app | Yes ( everyday.app ) | Yes |
+iOS app | Yes ( everyday.app ) | No |
+A free plan | Yes ( everyday.app ) | Yes |
+
+## Next
+
+- Check-ins and streaks .
+
+- everyday beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Fabulous to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/fabulous/
+
+Fabulous coaches you through whole routines, with audio sessions and a coach you can book. HabitForge has no coach. You write your own habits, and AI drafts the wording only when you ask.
+
+## Coach or tracker
+
+If being guided through your morning is the reason it works, stay. HabitForge will not walk you through anything, and nothing guides you through replacing one habit with another .
+
+Come over if you want a tracker, not a coach: your own habits, each with its cue and reward, a rope that shows where you stand, a free plan with no end date, and a price on the page.
+
+## Bringing your habits
+
+- Notice what you still do without the audio. Two or three parts of the routine, no more. Those are your first habits. Fabulous’s pages do not mention an export.
+
+- Sign in with Google .
+
+- Make each part its own habit, with the step before it as the cue. “After my morning coffee.” Create a habit .
+
+- Ask for a draft when the words will not come. Draft with AI fills the loop from the name. It is a suggestion; nothing is kept until you press Save.
+
+- Find people, not a coach. The community is others tracking beside you. None of them is there to guide you.
+
+- Give the rope a week. It starts as a thread .
+
+Its pages also do not say whether a habit carries its cue, routine and reward, shows more than a streak number, or keeps the days before a miss, or whether it tracks habits you want to stop or has pausing, reminders, a web app, offline check-ins, AI help, a household plan, widgets, health sync or open source code, so those rows are left out of the table along with the export.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Fabulous yourself .
+What Fabulous charges Plan | Price | Terms | Source |
+Premium | Amount not stated | Billed monthly or annually after a trial; the amount is not stated on the pages we checked | thefabulous.co |
+
+Fabulous and HabitForge, feature by feature Feature | Fabulous | HabitForge |
+Friends, challenges or a feed | Yes ( thefabulous.co ) | Yes |
+Android app | Yes ( play.google.com ) | Yes |
+iOS app | Yes ( thefabulous.co ) | No |
+A free plan | Partly ( thefabulous.co ) | Yes |
+
+## Next
+
+- Check-ins and streaks .
+
+- Fabulous beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Habitica to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habitica/
+
+Habitica turns your tasks into a retro role-playing game: an avatar to dress, a party, quests and monsters. HabitForge has none of that. There is one rope per habit, and it thickens while you keep going.
+
+## Is the game the point?
+
+Stay if the game is why it works. Nothing here replaces the avatar or the quests, and Habitica’s source is open while ours is not. Its Group Plan is also priced per group; ours is per seat.
+
+Come over if you have started to notice that you look after the character more than the habit. You get cue, routine and reward written on each habit, and a rope that shows how strong it is. Before you decide, read what HabitForge does not do : no iOS app, no widgets, no health sync.
+
+## Bringing your habits
+
+Nothing imports. The pages we read do not mention a Habitica export, so the list is yours to write.
+
+- Go through your Habitica dailies and habits with a pen. Cross out anything you only kept for the gold or the drops.
+
+- Sign in with Google . No password, no character creation.
+
+- Sort what is left into three. Something to start is build . Something you want to stop is break . Something you already do every day is maintain . Create a habit has every field.
+
+- Bring your party, if they will come. They need their own accounts. Then friends and challenges are where you meet; a challenge is the nearest thing to a quest, without the boss.
+
+- Expect the first few days to feel quiet. There is no damage when you miss and no loot when you keep. Your rope starts as a thread and that is all that changes.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Habitica yourself .
+What Habitica charges Plan | Price | Terms | Source |
+Free | Free | Can be fully enjoyed for free; subscriptions and gems are optional | apps.apple.com |
+Subscription | $4.99 a month | Also $14.99 every three months, $29.99 every six months, $47.99 a year; prices may vary by location | apps.apple.com |
+Group Plan | $9 a month | Plus $3 per additional member, billed monthly | habitica.com |
+
+Habitica and HabitForge, feature by feature Feature | Habitica | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( apps.apple.com ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Not stated on the pages we checked | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( apps.apple.com ) | Yes |
+Friends, challenges or a feed | Yes ( habitica.com ) | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Yes ( habitica.com ) | Yes |
+iOS app | Yes ( habitica.com ) | No |
+Check in offline | Not stated on the pages we checked | Yes |
+Export your data | Not stated on the pages we checked | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Yes ( habitica.com ) | Yes |
+Home screen widgets | Yes ( apps.apple.com ) | No |
+Health or wearable sync | Not stated on the pages we checked | No |
+A free plan | Yes ( apps.apple.com ) | Yes |
+Open source | Yes ( habitica.com ) | No |
+
+## Next
+
+- Check-ins and streaks , for what one day counts as.
+
+- Habitica beside HabitForge has the same facts with the case for each side.
+
+- Every other guide .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Habitify to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habitify/
+
+Habitify runs on watch, phone, Mac and web, with reminders stacked on other habits, location reminders, Apple Health and Zapier. HabitForge runs on the web and Android, with one daily reminder.
+
+## Every device, or two
+
+If you live on an Apple Watch, or you depend on Zapier or location reminders, stay.
+
+Come over if three free habits is too few (the free plan here holds 30), or you want cue, routine and reward on the habit itself, a rope that shows strength rather than a tick, and AI that drafts a habit or a weekly reflection when you ask. The gaps are listed in what HabitForge does not do .
+
+## Bringing your habits
+
+- List your habits, and beside each, the habit its reminder is stacked on. The pages we read do not mention an export.
+
+- Sign in with Google .
+
+- Turn each stack into a cue. “After I brush my teeth” goes in the cue field. It is a sentence you read; nothing fires when you get there. Create a habit .
+
+- Use pause where you used Off mode. Manage habits .
+
+- Move friend challenges and leaderboards to the community . Your friends need their own accounts.
+
+- Pick one reminder time for the day, since there is one.
+
+- Keep Habitify for a week. Your rope starts as a thread .
+
+Habitify’s pages also do not say whether a habit carries its cue, routine and reward, shows more than a streak number, or keeps the days before a miss, or whether it tracks habits you want to stop or has offline check-ins, AI help, a household plan, widgets or open source code, so those rows are left out of the table along with the export.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Habitify yourself .
+What Habitify charges Plan | Price | Terms | Source |
+Free | Free | 3 habits, free forever | habitify.me |
+Premium | $4.17 a month | Habitify Pro Yearly is $49.99 on the App Store (US), about $4.17 a month; Monthly is $8.99. Its own pricing page fills prices in by visitor region | apps.apple.com |
+Premium lifetime | $119.99 once | Habitify Pro Lifetime on the App Store (US); the same list also shows a PRO Lifetime item at $59.99 | apps.apple.com |
+
+Habitify and HabitForge, feature by feature Feature | Habitify | HabitForge |
+Pause a habit and come back | Yes ( habitify.me ) | Yes |
+Reminders | Yes ( habitify.me ) | Yes |
+Friends, challenges or a feed | Yes ( habitify.me ) | Yes |
+Web app | Yes ( habitify.me ) | Yes |
+Android app | Yes ( habitify.me ) | Yes |
+iOS app | Yes ( habitify.me ) | No |
+Health or wearable sync | Yes ( habitify.me ) | No |
+A free plan | Yes ( habitify.me ) | Yes |
+
+## Next
+
+- Check-ins and streaks .
+
+- Habitify beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from HabitKit to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habitkit/
+
+HabitKit is a grid you fill one tile a day, with no account, no feed and nobody watching. HabitForge needs a Google sign-in and puts other people beside you. It is a different kind of quiet.
+
+## How quiet you want it
+
+If nobody watching is the point, stay. A new HabitForge profile is public and ranked until you change it in Settings.
+
+Come over if other people are what keep you going, you want a web app as well, and you want the habit’s cue, routine and reward written down beside the rope. Like HabitKit’s grid, the rope keeps the days you kept after a miss. Unlike it, there is no widget ( other gaps ).
+
+## Bringing your habits
+
+- Export a backup from HabitKit. HabitForge cannot read it. Keep it anyway; it holds your history.
+
+- Sign in with Google .
+
+- Decide how public you want to be, before anything else. In Settings, switch off the public profile and leaderboard if you want it as quiet as HabitKit.
+
+- Re-add each habit. One you are quitting is a break habit. Create a habit .
+
+- Set a daily reminder if the grid on your home screen was your reminder. The widget does not come across.
+
+- Look at the rope after a week, not a day. It starts as a thread .
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitKit yourself .
+What HabitKit charges Plan | Price | Terms | Source |
+Free | Free | Free for up to four habits; no account, works offline | habitkit.app |
+HabitKit Pro 1 Month | $1.99 a month | First-listed App Store item; the list also shows 1 Month at $0.99 and $4.99 | apps.apple.com |
+HabitKit Pro 1 Year | $11.99 a year | The list also shows 1 Year at $5.99 and $24.99 | apps.apple.com |
+HabitKit Pro Lifetime | $29.99 once | The list also shows Lifetime at $14.99, and a HabitKit Pro item at $59.99 with no period | apps.apple.com |
+
+HabitKit and HabitForge, feature by feature Feature | HabitKit | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( habitkit.app ) | Yes |
+A missed day leaves the kept days in place | Yes ( habitkit.app ) | Yes |
+Habits you want to stop | Yes ( apps.apple.com ) | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( habitkit.app ) | Yes |
+Friends, challenges or a feed | No ( habitkit.app ) | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Yes ( habitkit.app ) | Yes |
+iOS app | Yes ( habitkit.app ) | No |
+Check in offline | Yes ( habitkit.app ) | Yes |
+Export your data | Yes ( apps.apple.com ) | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Yes ( apps.apple.com ) | No |
+Health or wearable sync | Not stated on the pages we checked | No |
+A free plan | Yes ( habitkit.app ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks .
+
+- HabitKit beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from HabitNow to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habitnow/
+
+HabitNow is a to-do list, a calendar and a habit tracker in one Android app, paid for once. HabitForge is only the habit part.
+
+## One app for everything, or one for habits
+
+If your to-do list and your habits belong in the same app, stay. HabitForge will not hold your tasks or your calendar.
+
+If habits are the whole job, HabitForge gives each one a cue, routine and reward, a rope you can watch thicken, a web app beside the Android one, and other people tracking with you. It has no widgets; the rest of what it does not do is worth a look.
+
+## Bringing your habits
+
+- Make a backup in HabitNow. HabitForge cannot read it, but it is your record. Then open the habit list and copy from there.
+
+- Leave the tasks. One-off to-dos and calendar entries do not belong here. Decide where they go before you start.
+
+- Sign in with Google and add the habits one by one. Create a habit .
+
+- Drop the timers. A check-in here is a tick that you did it, with no clock attached.
+
+- Install the Android app and set a daily reminder . It is the nearest thing to the widget you had.
+
+- Give it two weeks before you uninstall HabitNow. Every rope starts as a thread .
+
+HabitNow’s pages do not say whether a habit carries its cue, routine and reward, whether a missed day keeps the days before it, or whether it tracks habits you want to stop or has pausing, a web app, an iOS app, offline check-ins, AI help, a household plan, health sync or open source code, so those rows are left out of the table.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitNow yourself .
+What HabitNow charges Plan | Price | Terms | Source |
+Free | Free | Non-premium users keep their data on the device only | habitnow.app |
+Premium | Amount not stated | A one-time premium upgrade through Google Play Billing; the amount is not stated on the pages we checked | habitnow.app |
+
+HabitNow and HabitForge, feature by feature Feature | HabitNow | HabitForge |
+A picture of the habit beyond a streak number | Yes ( play.google.com ) | Yes |
+Reminders | Yes ( play.google.com ) | Yes |
+Friends, challenges or a feed | Partly ( habitnow.app ) | Yes |
+Android app | Yes ( play.google.com ) | Yes |
+Export your data | Yes ( play.google.com ) | Yes |
+Home screen widgets | Yes ( play.google.com ) | No |
+A free plan | Yes ( habitnow.app ) | Yes |
+
+## Next
+
+- Check-ins and streaks .
+
+- HabitNow beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Loop Habit Tracker to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/loop-habit-tracker/
+
+Loop is a free, open-source Android tracker with no account. HabitForge needs a Google sign-in and keeps your records on our servers. Weigh that first, because everything else is smaller.
+
+## The account question
+
+If you chose Loop because your data never leaves your phone, stay. HabitForge cannot offer that, and it is not open source.
+
+If you want the same idea, that a missed day does not wipe out the days you kept, on the web as well as Android, with other people beside you and the cue, routine and reward written down, it is worth a try. What HabitForge does not do lists the gaps, widgets among them.
+
+## Bringing your habits
+
+- Export the CSV from Loop and keep it somewhere safe. HabitForge cannot read it. It is your old record and your list.
+
+- Sign in with Google . This is the step Loop never asked of you.
+
+- Re-add each habit from the CSV. Create a habit . Loop’s habit score and the rope are close cousins: both keep what you kept after a missed day.
+
+- Replace the widget with a reminder. HabitForge has no home screen widget. Set a daily reminder and install the Android app so it is one tap away.
+
+- Leave Loop installed. Its score took months to build, and your rope starts as a thread . Compare them after a few weeks, not after one.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Loop Habit Tracker yourself .
+What Loop Habit Tracker charges Plan | Price | Terms | Source |
+Free | Free | Completely free and open source (GPLv3); no paid plan on the pages we checked | loophabits.org |
+
+Loop Habit Tracker and HabitForge, feature by feature Feature | Loop Habit Tracker | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( play.google.com ) | Yes |
+A missed day leaves the kept days in place | Yes ( play.google.com ) | Yes |
+Habits you want to stop | Not stated on the pages we checked | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( loophabits.org ) | Yes |
+Friends, challenges or a feed | Not stated on the pages we checked | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Yes ( loophabits.org ) | Yes |
+iOS app | Not stated on the pages we checked | No |
+Check in offline | Yes ( play.google.com ) | Yes |
+Export your data | Yes ( play.google.com ) | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Yes ( play.google.com ) | No |
+Health or wearable sync | Not stated on the pages we checked | No |
+A free plan | Yes ( loophabits.org ) | Yes |
+Open source | Yes ( loophabits.org ) | No |
+
+## Next
+
+- Check-ins and streaks : how a missed day is handled here.
+
+- Loop Habit Tracker beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Productive to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/productive/
+
+Productive gives you a library of habit templates, guided challenges and reminders that fire when you reach a place. HabitForge gives you one daily reminder at a time you choose, and you write the habits yourself.
+
+## Templates or your own words
+
+If you rely on templates, or on a reminder that goes off when you arrive at the gym, stay. HabitForge has neither.
+
+Come over if the week-long trial left you wanting a plan that stays free, a web app, and a rope that keeps what you kept where a chain counts from the last miss. What HabitForge does not do has the rest.
+
+## Bringing your habits
+
+- Write down the habits you still do. Productive’s pages do not mention an export.
+
+- Sign in with Google .
+
+- Start each habit from its name. If you miss the templates, press Draft with AI on a new habit. It fills in the loop from the name; nothing is saved until you press Save, and you can change every word before you do. Create a habit .
+
+- Pause what was paused. A habit you had paused in Productive can be paused here as well, history kept. See manage habits .
+
+- Set one reminder time. There is no location trigger, so choose the hour you are usually at the place.
+
+- Recreate a guided challenge as a community one. You or a friend sets it up in the community ; nobody guides it.
+
+- Read the rope, not a chain. Each one starts as a thread and thickens as you keep going.
+
+Productive’s pages also do not say whether a habit carries its cue, routine and reward, whether a missed day keeps the days before it, or whether it tracks habits you want to stop or has a web app, an Android app, offline check-ins, AI help, a household plan, widgets, health sync or open source code, so those rows are left out of the table along with the export.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Productive yourself .
+What Productive charges Plan | Price | Terms | Source |
+Free trial | Amount not stated | Try free for a week; the App Store lists the app as Free with in-app purchases | productiveapp.io |
+Premium 1 Month | $10.99 a month | App Store in-app purchase list, US | apps.apple.com |
+Premium 1 Year | $79.99 a year | The same list also shows 1 Year items at $19.99, $39.99 and $59.99 | apps.apple.com |
+
+Productive and HabitForge, feature by feature Feature | Productive | HabitForge |
+A picture of the habit beyond a streak number | Yes ( productiveapp.io ) | Yes |
+Pause a habit and come back | Yes ( apps.apple.com ) | Yes |
+Reminders | Yes ( productiveapp.io ) | Yes |
+Friends, challenges or a feed | Yes ( productiveapp.io ) | Yes |
+iOS app | Yes ( apps.apple.com ) | No |
+A free plan | Partly ( productiveapp.io ) | Yes |
+
+## Next
+
+- Check-ins and streaks .
+
+- Productive beside HabitForge .
+
+- More guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Streaks to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/streaks/
+
+Streaks lives on Apple devices. HabitForge has no iOS app: on an iPhone you would use the web app in the browser, and lose the widgets and the Apple Health link.
+
+## iPhone or not
+
+If you are keeping your iPhone and Apple Watch, Streaks fits better. It is one $5.99 purchase, it has widgets everywhere, and Apple Health ticks some tasks off for you. HabitForge does none of that; the full list of gaps is short but real.
+
+Moving makes sense if you are going to Android, or you work at a computer most of the day. You also get a rope that frays on a missed day where Streaks sends the count back to zero, and a community rather than a shared task.
+
+## Bringing your habits
+
+- Screenshot your Streaks list. It holds up to 24 tasks; we found no export on its pages.
+
+- Sign in with Google on the web, or on Android if that is the reason you are moving.
+
+- Turn negative tasks into break habits. Everything else is build or maintain. Create a habit .
+
+- On an iPhone, add the web app to your home screen . It is the closest you get to an icon.
+
+- Tick the Health-driven ones by hand. Nothing here reads Apple Health. A check-in is something you do on purpose.
+
+- Expect day one to look thin. Your rope starts as a thread however long your Streaks count was.
+
+- Move shared tasks into a challenge. A task you shared through iCloud becomes a challenge you both join, from any device with a browser.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Streaks yourself .
+What Streaks charges Plan | Price | Terms | Source |
+Streaks | $5.99 once | A one-time purchase with no subscription; App Store price in the US | apps.apple.com |
+
+Streaks and HabitForge, feature by feature Feature | Streaks | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( streaks.app ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Yes ( streaks.app ) | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( streaks.app ) | Yes |
+Friends, challenges or a feed | Partly ( streaks.app ) | Yes |
+Web app | No ( apps.apple.com ) | Yes |
+Android app | No ( apps.apple.com ) | Yes |
+iOS app | Yes ( streaks.app ) | No |
+Check in offline | Yes ( apps.apple.com ) | Yes |
+Export your data | Not stated on the pages we checked | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Yes ( streaks.app ) | No |
+Health or wearable sync | Yes ( streaks.app ) | No |
+A free plan | No ( streaks.app ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks : what a day counts as, and what a miss does.
+
+- Streaks beside HabitForge .
+
+- Other guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Strides to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/strides/
+
+Strides tracks numbers and dated targets as well as habits, with a pace that tells you whether you are on track. HabitForge tracks whether you showed up, so “12 books by June” has no place here.
+
+## Targets or habits
+
+If most of what you track is a number heading for a date, stay. HabitForge has no targets of that kind and no SMART goals.
+
+Come over if the habits were always the part that mattered: the cue, routine and reward in your own words, a rope that frays where Strides shows a success rate dropping, and a community that works on Android and the web. Read what HabitForge does not do before you move.
+
+## Bringing your habits
+
+- If you are on Strides Plus, export your data. That is where the export sits. Keep the file; HabitForge cannot read it. On the free plan, list the habits by hand.
+
+- Sign in with Google .
+
+- Bring only the daily and weekly habits. Leave the dated goals and the number trackers behind. A bad habit you tracked is break here. Create a habit .
+
+- Replace your accountability partner with a challenge. On Strides that runs through iCloud on Apple devices. Here, a challenge works between anyone with an account, on Android or the web.
+
+- Let the rope start thin. It starts as a thread on your first check-in.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Strides yourself .
+What Strides charges Plan | Price | Terms | Source |
+Free | Free | Free forever to track what is most important to you | apps.apple.com |
+Strides Plus | Amount not stated | Monthly, annual or lifetime; the App Store lists Strides Plus items at $4.99, $7.99, $9.99, $19.99, $29.99, $39.99, $119.99 and $149.99 without stating which is which | apps.apple.com |
+
+Strides and HabitForge, feature by feature Feature | Strides | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( stridesapp.com ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Yes ( apps.apple.com ) | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( stridesapp.com ) | Yes |
+Friends, challenges or a feed | Partly ( stridesapp.com ) | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Yes ( stridesapp.com ) | Yes |
+iOS app | Yes ( stridesapp.com ) | No |
+Check in offline | Not stated on the pages we checked | Yes |
+Export your data | Yes ( apps.apple.com ) | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Not stated on the pages we checked | No |
+Health or wearable sync | Yes ( apps.apple.com ) | No |
+A free plan | Yes ( apps.apple.com ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks .
+
+- Strides beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# Moving from Way of Life to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/way-of-life/
+
+Way of Life gives each habit a colour for each day, green or red, and it has been doing that since 2010. HabitForge draws the same days as a rope and puts the cue, routine and reward beside it.
+
+## Green, red, or a rope
+
+If a minute a day of marking green or red is all you want, with a diary note for what set a bad habit off and charts going back years, Way of Life already does that well.
+
+Come over if the notes have turned into the useful part. Here the trigger lives on the habit as its cue , and the rope shows how strong the habit is, where a chain shows how many days. Check what HabitForge does not do first: no widgets, no Siri.
+
+## Bringing your habits
+
+- On Android, export your data as CSV or JSON. Keep the file. HabitForge cannot read it, but it holds your years.
+
+- Sign in with Google .
+
+- Re-add each habit. Every one you were marking red is a break habit here. Create a habit .
+
+- Copy your best diary note into the cue. Pick the note that names what set it off most often. That sentence is the cue.
+
+- Set a daily reminder . It stands in for the widgets, Siri and Shortcuts you had on Apple devices.
+
+- Do not compare colours with ropes in week one. Your rope starts as a thread ; your Way of Life chart has years behind it.
+
+Way of Life’s pages do not say whether a habit carries its cue, routine and reward, whether a missed day keeps the days before it, or whether it has pausing, friends or challenges, a web app, offline check-ins, AI help, a household plan, health sync or open source code, so those rows are left out of the table.
+
+Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Way of Life yourself .
+What Way of Life charges Plan | Price | Terms | Source |
+Free | Free | Free with in-app purchases; Premium unlocks unlimited habits | apps.apple.com |
+Premium | Amount not stated | The App Store lists Premium items at $4.99, $14.99, $29.99 and $44.99 without stating their periods; the website shows no price | apps.apple.com |
+
+Way of Life and HabitForge, feature by feature Feature | Way of Life | HabitForge |
+A picture of the habit beyond a streak number | Yes ( wayoflifeapp.com ) | Yes |
+Habits you want to stop | Yes ( wayoflifeapp.com ) | Yes |
+Reminders | Yes ( wayoflifeapp.com ) | Yes |
+Android app | Yes ( play.google.com ) | Yes |
+iOS app | Yes ( apps.apple.com ) | No |
+Export your data | Yes ( play.google.com ) | Yes |
+Home screen widgets | Yes ( apps.apple.com ) | No |
+A free plan | Yes ( apps.apple.com ) | Yes |
+
+## Next
+
+- Check-ins and streaks .
+
+- Way of Life beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 20, 2026
+
+---
+
+# HabitForge for developers
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/
+
+Your habits do not have to live only in HabitForge. A spreadsheet can tally your check-ins every morning,
+Claude can check you in when you tell it you went for a run, and your own server can hear the moment a streak
+ends. Everything here works on every plan, Free included, and every door opens only as far as you tick.
+
+## Which one do you need?
+
+You want | Use |
+A script or an app of yours to read or change your habits | An access key and the API |
+Claude, ChatGPT, Claude Code or Cursor to work with your habits | The MCP connection |
+Your server told when something changes | Webhooks |
+Your habit days and challenge dates in Google Calendar, Outlook or Apple Calendar | A calendar feed |
+Your account kept safe while all of this is switched on | Two-step sign-in |
+
+## What can it reach?
+
+- Yours, in full: habits, their schedules and pauses, check-ins, settings and notifications. Points and
+achievements can be read; they are earned, never written.
+
+- Shared, read only: the household you belong to, your friends and their posts as your feed shows them, and the
+challenges you have joined. Nothing outside HabitForge posts, comments, likes, invites, joins or leaves.
+
+- Never: anyone else's habits, anything an admin sees, and your payments.
+
+## What holds whichever way you use?
+
+- A key or an assistant acts as you and no further. The database checks every row against your account, so a
+connection cannot reach what your own screen cannot.
+
+- Deleting is never on by default. It is a separate tick, and an assistant that wants to delete something sends
+you to HabitForge to confirm it first.
+
+- Every key, connection and webhook address is listed under Settings → Other apps , where you can remove it at
+once. You get an email when one is added.
+
+Limit | Free | Pro | Family |
+Access keys | 5 | 25 | 50 |
+API requests a day | 5,000 | 50,000 | 100,000 |
+Webhook addresses | 3 | 20 | 40 |
+Assistant connections | 3 | 10 | 25 |
+Calendar feeds | 2 | 10 | 20 |
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# The HabitForge API
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/api/
+
+One REST API for your habits, described in full by an OpenAPI file built from the same source.
+
+## What is the base address?
+
+```
+https://tmccieiihtqinjsceqil.supabase.co/functions/v1/api/v1
+```
+
+```
+curl -H "Authorization: Bearer $HABITFORGE_KEY" "https://tmccieiihtqinjsceqil.supabase.co/functions/v1/api/v1/habits?limit=5"
+```
+
+## Where is the full reference?
+
+File | Address |
+OpenAPI 3.1, JSON | /v1/openapi.json |
+The same, as Markdown | /v1/openapi.md |
+
+Both come from the code the API runs, so neither lists a route that does not exist or misses one that does.
+
+## What are the resources?
+
+Resource | What it holds | Can |
+habits | Your habits: cue, routine, reward, reminder, due days | list, get, create, update, delete |
+habit_schedules | Every schedule a habit has had; a new one starts today | list, get, create |
+habit_pauses | When each habit was paused and resumed | list, get, create, update |
+checkins | Every day you marked a habit done | list, get, create, delete |
+settings | Language, week start, time zone, reminders, appearance | list, get, update |
+notifications | Your notifications and whether you read them | list, get, update |
+points · achievements | What you earned and unlocked | list, get |
+household · household_members | Your household and who is in it | list, get |
+friends · friend_posts · friend_comments · friend_likes | Your friends and their activity, as your feed shows it | list, get |
+challenges · challenge_members | The challenges you joined and who takes part | list, get |
+habit_days · challenge_days · calendar | Your due days and challenge dates | list, get |
+
+A check-in made through the API counts exactly like one made on the dashboard: the streak, the rope and the
+points move the same way, and the check-in window applies.
+
+## How does pagination work?
+
+Lists come 20 rows a page , 50 at most . A page with more after it carries meta.next_cursor ; send it
+back as cursor for the next page. A cursor is a bookmark, so a check-in made while you read does not shift
+the rows.
+
+## What about limits and errors?
+
+They are the same on every route: see Access keys .
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# Access keys
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/authentication/
+
+An access key lets your own script use HabitForge as you, within what you tick. It starts hf_pat_ and
+goes in the Authorization header.
+
+## How do you make a key?
+
+- Open Settings → Other apps and choose Make a key .
+
+- Name it after where it will live, for example Morning tally to my spreadsheet .
+
+- Tick what it may do, group by group. Read is ticked for you; Change and Delete are not.
+
+- Choose how long it lasts: 30, 90 or 365 days. A key that can only read may also never expire.
+
+- Copy it. HabitForge shows it in full this once.
+
+## Can you see a key again?
+
+Yes, within ten minutes of signing in . After that HabitForge asks you to sign in again, then shows it. With
+two-step sign-in on, it also asks for a code. Someone who finds your laptop open an hour later cannot read your
+keys off the screen.
+
+## What do the scopes mean?
+
+Scope | Lets a key |
+habits:read · habits:write · habits:delete | See, change, and delete your habits, their schedules and pauses |
+checkins:read · checkins:write · checkins:delete | See your check-ins, check in, and undo a check-in |
+settings:read · settings:write | See and change your settings |
+notifications:read · notifications:write | See your notifications and mark them read |
+points:read · achievements:read | See your points and the achievements you unlocked |
+household:read · friends:read · challenges:read | See your household, your friends' activity and your challenges, read only |
+calendar:read | Read your habit days and challenge dates together |
+
+## How do you replace or remove a key?
+
+Replace issues a new key and keeps the old one working for 24 hours, so a script can be moved over without a
+gap. Remove stops a key at once.
+
+## How does an app connect without a key?
+
+An assistant or another app uses the MCP connection : it sends you to a HabitForge page, you tick what
+it may reach, and it never sees a key at all.
+
+## What are the rate limits?
+
+Each key and each connected app may send 120 requests a minute . Your account also has a daily total, set by
+your plan and shared by every key and app, so making more keys never raises it. The headers RateLimit-Limit ,
+RateLimit-Remaining and RateLimit-Reset say where you stand; past a limit the API answers 429 with
+Retry-After .
+
+## What does an error look like?
+
+```
+{ "error": { "code": "scope_required", "message": "This credential needs the habits:delete permission.", "details": { "scope": "habits:delete" }, "correlation_id": "req_…" } }
+```
+
+Program against code ; message is for people. A HabitForge rule, such as your plan's habit limit, answers
+409 conflict with the rule in message . Quote the correlation_id if you write to us about a request.
+
+Status | Usually means |
+400 | A field is missing or not allowed |
+401 | The key is missing, expired or removed |
+403 | The key lacks a scope, or you need to sign in again to see a key |
+404 | Nothing of yours at that address |
+409 | A HabitForge rule refused the change |
+429 | Too many requests; wait for Retry-After |
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# Calendar feed
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/calendar-feed/
+
+A calendar feed puts your habit days and challenge dates in the calendar you already look at. It updates by
+itself and can only be read.
+
+## How do you subscribe?
+
+- Open Settings → Other apps → Calendar feed and choose Make a calendar feed .
+
+- Copy its address.
+
+- In Google Calendar choose Other calendars → From URL ; in Outlook Add calendar → Subscribe from web ; on
+Apple Calendar File → New Calendar Subscription . Paste the address.
+
+Calendar apps fetch a feed on their own schedule, often every few hours, so a change can take a while to appear.
+
+## What is in it?
+
+Each active habit on the days it is due, from a week back to eight weeks ahead, at its reminder time, and the
+first and last day of each challenge you have joined. Paused habits drop out while the pause is open.
+
+## Is the address a secret?
+
+Yes. Anyone with it can read the feed, so treat it like a key: it carries its own hf_cal_ token, which only reads
+this one feed. You can see the address again under the ten-minute rule .
+
+## How do you stop a feed?
+
+Remove it under Settings → Other apps. The address stops working at once and your calendar app shows the
+calendar as empty or unreachable.
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# Developer changelog
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/changelog/
+
+Every change to the API, the MCP connection, webhooks and the calendar feed, newest first. The API's version is
+part of its address, /v1 ; the OpenAPI file always describes the version
+it sits under.
+
+## 20 November 2026
+
+- Access keys under Settings → Other apps, the /v1 API with its OpenAPI file, the MCP connection for AI
+assistants, webhooks for habits, check-ins, pauses and achievements, the calendar feed of habit days and
+challenge dates, and two-step sign-in under Settings → Security.
+
+- Households, friends and challenges can be read, never changed, from outside HabitForge.
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# Connect an AI assistant (MCP)
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/mcp/
+
+Claude, ChatGPT and other assistants can read your habits and check you in when you ask them to. Tell it
+"I meditated this morning" and it checks the habit in; ask "which habits have I missed this week?" and it reads
+your check-ins. Each assistant sends you to a HabitForge page first, where you choose what it can reach.
+
+## What is the address?
+
+```
+https://tmccieiihtqinjsceqil.supabase.co/functions/v1/mcp
+```
+
+It is also under Settings → Other apps , with a copy button. You never paste a key into an assistant.
+
+## How do you connect each assistant?
+
+These apps move their menus between releases. If a step does not match what you see, look for Connectors
+in the app's settings.
+
+### Claude
+
+- In Claude, open Settings → Connectors and choose Add custom connector .
+
+- Name it HabitForge and paste the address above.
+
+- Press Connect . Claude opens a HabitForge page; tick what it may reach and approve.
+
+### ChatGPT
+
+- In ChatGPT, open Settings → Apps and connectors , and turn on developer mode under Advanced .
+
+- Choose Create , name it HabitForge and paste the address above.
+
+- When ChatGPT opens a HabitForge page, tick what it may reach and approve.
+
+### Claude Code
+
+```
+claude mcp add --transport http habitforge https://tmccieiihtqinjsceqil.supabase.co/functions/v1/mcp
+```
+
+Then type /mcp inside Claude Code and choose habitforge to sign in.
+
+### Cursor
+
+Add this to ~/.cursor/mcp.json , save, and press the sign-in button Cursor shows beside HabitForge:
+
+```
+{ "mcpServers": { "habitforge": { "url": "https://tmccieiihtqinjsceqil.supabase.co/functions/v1/mcp" } } }
+```
+
+## What does the consent page ask?
+
+It names the app, shows the address it will send you back to, and lists what it may reach in the same groups
+as an access key : Read ticked, Change and Delete not.
+You can give it a label, such as Claude on my laptop . Nothing is shared until you approve.
+
+## How are removals handled?
+
+An assistant never deletes in one step. When it wants to delete a habit or undo a check-in, it gets a link to a
+HabitForge page that shows exactly what would go; you remove it there, or leave it and the request runs out on
+its own after ten minutes.
+
+## How do you disconnect it?
+
+Settings → Other apps → Connected apps → Remove. The assistant is cut off at once, even mid-conversation.
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# Two-step sign-in
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/two-step-sign-in/
+
+Two-step sign-in adds a six-digit code from your phone after Google, so a stolen Google session is not enough
+to open your habits, your keys or your connected apps.
+
+## How do you turn it on?
+
+- Open Settings → Security and choose Set up two-step sign-in .
+
+- Scan the code with an authenticator app (Google Authenticator, 1Password, Authy or any TOTP app), or type the
+key it shows.
+
+- Enter the six digits it gives you.
+
+- Save the ten recovery codes, then tick that you saved them.
+
+## What are recovery codes for?
+
+Each one signs you in once without your phone. HabitForge shows them when you turn two-step on and never again;
+New codes replaces the whole set. Keep them somewhere that is not the phone, such as a password manager. Using
+one emails you, so you know if it was not you.
+
+## What does "Remember this browser" do?
+
+On the code screen you can tick Remember this browser for 7 days . It is off unless you tick it. For that week
+this browser skips the code; Google is still asked every time. A remembered browser never counts for showing a
+key again or for admin pages, which always want a fresh code. Settings → Security lists the browsers you
+remembered, and Forget ends one at once.
+
+## Where else does it ask for a code?
+
+Before HabitForge shows an access key, a webhook secret or a feed address again, and when you approve an
+assistant. An assistant that may only read skips the code on a browser you remembered; one that may change or
+delete anything always asks.
+
+## Lost your phone and your codes?
+
+Write to us from Help . Support checks it is you before turning two-step
+sign-in off, gives you a reference starting HF- , and HabitForge emails you when it is done, so you can set it
+up again on the new phone.
+
+## Do admins have to use it?
+
+Yes. HabitForge's own team cannot open an admin page without a code entered in that same sign-in.
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# Webhooks
+
+Source: https://habitforge-docs.aoneahsan.com/docs/developers/webhooks/
+
+HabitForge tells your server when something changes in your account, signed so your server can check it came
+from us. Add an address under Settings → Other apps → Webhooks , choose its events, and check the signature on
+every request.
+
+## Which events are there?
+
+Webhooks cover your own account. Nothing shared (household, friends, challenges) sends one.
+
+Event | Sent when |
+habit.created · habit.updated · habit.deleted | You add, change or delete a habit |
+habit.paused · habit.resumed | You pause a habit or it resumes |
+completion.created · completion.deleted | You check in, or undo a check-in |
+achievement.unlocked | You unlock an achievement |
+webhook.test | You send a test event |
+
+Each payload carries the same fields the API returns for that record, no more. The
+OpenAPI file lists them.
+
+## Which addresses are accepted?
+
+- https:// only, on port 443 or 8443.
+
+- Never a private or local address: localhost , 127.0.0.1 , 10.x.x.x , 192.168.x.x , link-local addresses or
+cloud metadata addresses. A host name that resolves to one of them is refused too, at registration and at send.
+
+## What does a request carry?
+
+HabitForge follows Standard Webhooks . Each request has webhook-id (the
+same on every retry: use it to ignore a repeat), webhook-timestamp (seconds since 1970) and
+webhook-signature ( v1, and a base64 HMAC-SHA256; more than one during a secret rotation).
+
+The signing secret starts whsec_ . You can see it again under the same
+ten-minute rule as a key. Rotating signs with both secrets for 24
+hours.
+
+## How do you check a request?
+
+Check before you parse, against the exact bytes you received.
+
+```
+import { Webhook } from 'standardwebhooks';
+
+const wh = new Webhook(process.env.HABITFORGE_WEBHOOK_SECRET); // the whsec_… value
+
+app.post('/hooks/habitforge', express.raw({ type: 'application/json' }), (req, res) => {
+
+let event;
+
+try {
+
+event = wh.verify(req.body, req.headers); // throws on a bad signature or an old timestamp
+
+} catch {
+
+return res.sendStatus(400);
+
+}
+
+if (alreadyHandled(req.headers['webhook-id'])) return res.sendStatus(200);
+
+queue.add(event); // answer fast, do the work later
+
+res.sendStatus(200);
+
+});
+```
+
+In any other language: decode the secret after whsec_ from base64, sign
+webhook-id + "." + webhook-timestamp + "." + raw body with HMAC-SHA256, base64 it, compare it with each v1,
+value in constant time, and refuse a timestamp more than 300 seconds away from now.
+
+## What if your server does not answer?
+
+Any 2xx counts as delivered. Anything else is a failed attempt, retried at once, then after 5 seconds, 5
+minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours. A delivery that fails all eight stays in the log,
+ready to send again.
+
+An address is turned off only by 410 Gone (at once; answer with it when you retire an address) or by 5
+days of failing without one delivery getting through. HabitForge emails you the last error when it does.
+
+## How do you test, replay and pause?
+
+Send a test event posts webhook.test now. The delivery log lists every attempt with its status, the
+response code and when the next retry is due. Send again repeats a delivery with the same webhook-id .
+Pause stops sending until you resume.
+
+Edit this page
+Last updated on Nov 20, 2026
+
+---
+
+# HabitForge features beyond the check-in
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/
+
+What HabitForge does beyond the daily check-in: analytics, achievements, the community, themes, reminders, AI and Speak, and the page tours.
+
+## 📄️Analytics
+
+HabitForge's analytics turn your check-in history into weekly charts, so you can see which habits are holding and where consistency is slipping.
+
+## 📄️Achievements
+
+All twelve HabitForge achievements, what unlocks each and the points it adds: 3,005 points together, a little over a quarter of the way to Forge Master.
+
+## 📄️Community
+
+HabitForge's community adds a board, challenges, friends and a leaderboard, with report and block tools. A new profile is visible by default; you can change it.
+
+## 📄️Themes & customiser
+
+HabitForge ships light and dark themes plus a customiser for appearance, accent colour, radius, scaling and font size. Your choices follow your account.
+
+## 📄️Reminders and notifications
+
+An in-app bell tells you what happened while you were away, and your own device raises the reminders: one a day, and one per habit on the days it is due.
+
+## 📄️Tours & how it works
+
+Every main HabitForge page has a short tour behind the signpost button in the header, and the How HabitForge works page explains the whole app in six steps.
+
+---
+
+# Achievements
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/achievements/
+
+HabitForge has twelve achievements, and each one adds a fixed number of points the moment it unlocks. Four are about streak length, three about how many check-ins you have made in total, two about other people and three about how you keep your habits. Together they are worth 3,005 points. Forge Master, the top level , starts at 11,000, so achievements carry you a little over a quarter of the way there and check-ins do the rest.
+
+## All twelve
+
+Achievement | What unlocks it | Points | Rarity |
+Week Warrior | A 7-day streak | 50 | Common |
+Monthly Master | A 30-day streak | 200 | Rare |
+Century Champion | A 100-day streak | 500 | Epic |
+Year of Discipline | A 365-day streak | 1,000 | Legendary |
+Getting Started | 10 check-ins in total | 30 | Common |
+Habit Builder | 100 check-ins in total | 150 | Rare |
+Habit Master | 1,000 check-ins in total | 500 | Epic |
+Social Butterfly | 5 friends | 50 | Common |
+Challenge Accepted | 3 challenges joined | 75 | Common |
+Early Bird | 5 habits done before 7 AM | 100 | Rare |
+Perfect Week | Every active habit done 7 days in a row | 150 | Rare |
+Well Rounded | Active habits in 5 different categories | 200 | Epic |
+
+The streak achievements look at your longest current streak on any one habit, so a single habit kept for a week unlocks Week Warrior even if others lapsed. A paused habit's streak does not count while it is paused. A streak that breaks later does not take an achievement back.
+
+## How they unlock
+
+- You check in, and HabitForge checks your records against the twelve.
+
+- When one is reached, it unlocks with a short celebration that names the points it added.
+
+- The points join your total, which can raise your level .
+
+- Unlocked achievements are collected on your achievements page, where you can share one.
+
+There is nothing to switch on. Early Bird reads the clock on your own device at the moment you checked in. Check-ins from before HabitForge started recording that time do not count towards it either way.
+
+## What they do not do
+
+- No achievement for a single day. The smallest is ten check-ins, and the first streak one needs a full week.
+
+- Nothing is hidden. The twelve above are the whole list; there are no secret ones.
+
+- Two need other people. Social Butterfly and Challenge Accepted come from the community , which is optional. If you never add a friend, those two stay locked and nothing else changes.
+
+## Where to next
+
+- Levels and points — where the bonus points go.
+
+- Check-ins and streaks — how the streak behind four of the twelve is counted.
+
+- Community — friends and challenges, for the two social achievements.
+
+- Analytics — the trends that lead to milestones.
+
+Edit this page
+Last updated on Dec 18, 2026
+
+---
+
+# AI and Speak
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/ai-and-speak/
+
+Four features use AI, each sending Anthropic — or OpenAI, when our Anthropic credit is used up — only what that request needs. An AI draft can be wrong. Nothing
+reaches your habits, check-ins or the community until you press Save or Post.
+
+## What the four features do
+
+- Habit drafts. On a new habit, Draft with AI fills the cue, routine, reward, craving and investment from
+the habit's name. Put back what I had restores what you wrote.
+
+- Weekly reflections. The dashboard reads your last seven finished days back, habit by habit, with one
+suggestion.
+
+- Post wording. On the community board, Help me word this rewords a post you wrote. It never writes one
+from nothing.
+
+- Speak. Speak listens to what you did and what you want to start, then suggests records for you to check.
+
+## What can Speak do?
+
+One recording can suggest three kinds of record: check-ins for habits you did today or yesterday, a new habit
+with its cue, routine and reward, and a community post. Nothing is saved until you press Save. Change or skip
+any suggestion first.
+
+## How do I start?
+
+Press Speak, then Start recording. The microphone is asked for only then. Recordings run up to 2 minutes.
+
+## What are Spark, Pulse and Surge?
+
+The AI levels. Spark is on Free. Pulse is on Pro. Surge is on Family, and on Pro after three unbroken paid
+months. Settings → AI shows your level and this month's use, which comes back on the 1st. The allowance for
+each feature is on the plans page .
+
+## Where do my recordings go, and for how long?
+
+Settings → Your recordings: play, read or delete. The audio is deleted after 30 days; the words and
+suggestions stay until you delete the recording or your account.
+
+Who processes what, and the full detail, is in the
+privacy policy .
+
+Edit this page
+Last updated on Oct 29, 2026
+
+---
+
+# Analytics
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/analytics/
+
+Analytics turn your check-in history into a weekly picture of how your habits are doing. Instead of a single number, you get charts that show the shape of your consistency over time.
+
+## What you will see
+
+- Weekly summaries of check-ins across your habits.
+
+- Trends that make a slipping habit visible before the rope frays.
+
+- Per-habit history so you can tell which habits are holding and which need attention.
+
+Charts are drawn with D3 and read directly from your own check-in data — nothing is estimated or inferred about you.
+
+## Tips
+
+- Look weekly, act daily. The weekly view spots patterns; the daily check-in fixes them.
+
+- Compare habits. If one habit is dragging, its trend line usually shows it first.
+
+- Use it after a slip. Analytics make it obvious when a habit is recovering.
+
+## Where to next
+
+- Check-ins and streaks — the data behind the charts.
+
+- Rope strength — the same story, drawn as a rope.
+
+- Achievements — milestones worth celebrating.
+
+Edit this page
+Last updated on Sep 1, 2026
+
+---
+
+# Community
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/community/
+
+The community is the side of HabitForge for people who track better together. You can use HabitForge entirely on your own, and nothing makes you post. Being seen , though, is on by default: a new profile is public and appears on the leaderboard until you change it. Both controls are in Settings and are described below.
+
+## What is inside
+
+- Board — post updates, like and comment, and delete your own posts. The app calls this the board.
+
+- Challenges — create or join a shared goal over a set window. Every participant's check-ins are
+scored against the target, standings update as people check in, and when the window closes the
+challenge names a winner. If several people tie, they all win — no tie-breaker invents a
+difference the challenge never measured.
+
+- Friends — send and accept friend requests to build your circle.
+
+- Leaderboard — see where you stand by points, with your level
+badge. Opting out hides you from everyone else's board, and you can still see your own rank.
+
+### Challenges bound to a habit
+
+Some challenges are tied to a habit rather than to check-ins in general. When you join one of those you pick
+which of your own habits it scores — so the same challenge can measure a run for one person and a page of
+reading for another. If you later delete the habit you picked, your score freezes where it was rather than
+quietly reopening.
+
+## Staying safe
+
+Community features include moderation you control:
+
+- Report any post or comment you think breaks the rules.
+
+- Block a user to remove them from your board, comments, search, leaderboard, requests, and notifications. Blocking also ends any friendship.
+
+You choose your profile visibility and can take yourself off the leaderboard in Settings. Both start switched on, so this is a choice you make rather than one you are asked for: a new profile is public and ranked until you change it.
+
+## Tips
+
+- Join one challenge, not ten. A single shared goal is easier to sustain.
+
+- Set your visibility first. Decide what you want public before you post.
+
+- Use block freely. It is a personal filter — the other person is not notified.
+
+## Where to next
+
+- Achievements — milestones worth sharing.
+
+- Levels and points — what the leaderboard ranks.
+
+- Privacy and terms — how community data is handled.
+
+Edit this page
+Last updated on Sep 1, 2026
+
+---
+
+# Reminders and notifications
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/reminders-and-notifications/
+
+HabitForge has two separate things that tell you something: a bell inside the app, and reminders your device raises on its own. Both are yours to turn off.
+
+## The bell
+
+The bell in the header collects what happened while you were away — an achievement you unlocked, a friend
+request, a comment on your post, a challenge you joined starting or finishing. Opening it marks what you have
+read, and the count clears.
+
+Nothing in the bell is sent to you by email or push. It waits until you come back.
+
+## The daily reminder
+
+Turn on Daily reminders in Settings and pick a time. Once a day, at that time, your device raises a
+notification nudging you to check in.
+
+Two things worth knowing:
+
+- It comes from your device, not from our servers. Your phone schedules it locally, so it arrives whether
+or not you have a connection, and no reminder times leave your device.
+
+- One switch covers both channels. There is no separate "push" toggle to find. Turning the switch on asks
+your device for notification permission the first time — never at launch, and never before you ask for it.
+
+If you deny permission, or turn notifications off for HabitForge at the operating-system level, the switch
+turns itself back off rather than promising something it cannot deliver.
+
+## A reminder for one habit
+
+Each habit can carry its own reminder. Open the habit, switch on Remind me about this habit and pick a
+time; the nudge arrives at that time on the days that habit is actually due — every day for a daily habit,
+weekdays only for a weekday one, and just the days you picked for anything else.
+
+- It is titled with the habit's own name , so a glance at the lock screen tells you what it is for.
+
+- Pausing the habit stops it. A paused habit is not due, and nudging you about something the app itself
+has stopped counting would be worse than silence.
+
+- The same switch governs it. Turning Daily reminders off in Settings turns every per-habit reminder off
+too — there is no second place to look.
+
+- One nudge a day at most, per habit , and turning any of them off never affects your streak.
+
+## Email
+
+HabitForge sends very little email: a welcome message, the occasional achievement, and a weekly digest
+carrying your own week. There are no marketing emails.
+
+## Turning it all off
+
+- The bell cannot be turned off, but it never interrupts you — it only fills in.
+
+- Reminders — the daily one and every per-habit one — are off until you turn them on, and the one switch in Settings turns them all back off.
+
+- Email preferences live in Settings alongside the reminder.
+
+## Where to next
+
+- Achievements — most of what the bell announces.
+
+- Themes and customiser — including a Sound setting for in-app cues.
+
+- Privacy and terms — what is collected and why.
+
+Edit this page
+Last updated on Sep 1, 2026
+
+---
+
+# Themes and customiser
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/themes/
+
+HabitForge lets you shape how the app looks across nine separate settings, from a light/dark switch to the shape of a corner. Open the customiser from the palette icon in the header — it is on every page, at every width, and it works whether or not you are signed in.
+
+## The nine settings
+
+Setting | What it changes |
+Appearance | Light, Dark, or follow your system. |
+Colour | Ember, Quench, or Indigo — the accent used by buttons, highlights, and the active navigation. |
+Corners | Square, Soft, Rounded, or Full. |
+Density | How much breathing room sits between things. |
+Text size | Scales the type without breaking the layout. |
+Typeface | The font the app is set in. |
+Panels | How cards and panels are treated. |
+Motion | Animation, including turning it off. Your system's "reduce motion" setting is respected on its own. |
+Sound | Short cues on a few actions, off by default. |
+
+Selections use visual card previews rather than dropdowns, so you can see each option before you choose it. A Reset to defaults option restores the original look.
+
+## Where your choices are saved
+
+- Signed out: preferences save on your device, so the app reopens the way you left it.
+
+- Signed in: preferences also sync to your account, so the same look follows you to another device.
+
+Your choice is applied before the first paint, so you never see a flash of the wrong theme while the page loads.
+
+## Settings that make the app easier to use
+
+Three of the nine are about comfort rather than looks, and they are worth setting first:
+
+- Text size makes every word larger without the layout breaking at phone widths.
+
+- Motion turns the rope and page animations down or off. If your device already asks for reduced motion, HabitForge follows it without being told.
+
+- Sound stays off until you turn it on, so the app never makes a noise you did not ask for.
+
+## What the customiser does not change
+
+- The browser's own toolbar colour follows your device's light or dark setting, not the Appearance you pick here. If you choose Dark while your phone is set to light, the page is dark and the strip above it stays light.
+
+- Emails and notifications look the same whatever you choose.
+
+## Where to next
+
+- Analytics — read your week.
+
+- Install and offline — keep your look on an installed copy.
+
+Edit this page
+Last updated on Dec 18, 2026
+
+---
+
+# Page tours and How HabitForge works
+
+Source: https://habitforge-docs.aoneahsan.com/docs/features/tours-and-walkthrough/
+
+HabitForge shows you around in two ways: a short tour of the page you are on, and one page that explains the whole app in six steps. Both are there whenever you want them, and neither starts by itself.
+
+## The page tour
+
+Nine pages have a tour: the landing page, Today, Habits, New habit, Analytics, Achievements, Community, Settings and Plans.
+
+- Start it from the signpost button, Take a tour of this page . It sits beside the theme button in the header, on every page that has a tour, on a phone too.
+
+- The first time you open one of those pages, a short line under the button says New here? Take a quick tour of this page. It shows once per page, and once for your account, so a second device does not repeat it. It leaves by itself after a few seconds.
+
+- Move through it with Back and Next . All steps lets you jump to any step, and Skip tour or Escape closes it at any point.
+
+- Share a step. The address carries the step ( ?tour=3 ), so a link opens the tour at that step.
+
+On a phone the step card sits at the bottom of the screen, and the part of the page it explains is scrolled into view.
+
+## How HabitForge works
+
+How HabitForge works is the whole app in six steps, one real screen each:
+
+- Create a habit : name it, pick build, break or maintain, and write the loop.
+
+- Check in each day : one press on Today, and press it again to undo.
+
+- Watch the rope thicken : thread, string, rope, cable, chain.
+
+- Keep going with other people : the board, friends, challenges and the leaderboard.
+
+- Say it with Speak : say what you did, and nothing is saved until you press Save.
+
+- Pick a plan when you need one : Free is the whole product; Pro and Family lift the ceilings.
+
+It is open to everyone, signed in or not. Find it under How it works in the sidebar's foot, in the site footer, and on the sitemap . The address carries the step too ( ?step=3 ), and the arrow keys and a swipe move between steps.
+
+Edit this page
+Last updated on Oct 25, 2026
+
+---
+
+# Get started
+
+Source: https://habitforge-docs.aoneahsan.com/docs/getting-started/
+
+Getting started with HabitForge takes two steps: open the app, then sign in with Google. There is no separate account to create and no password to remember.
+
+## Open the app
+
+- On the web: go to habitforge.aoneahsan.com in any modern browser. It works on desktop and mobile.
+
+- On Android: install HabitForge from Google Play , or open the web app in Chrome and add it to your home screen — it opens like an installed app. See The Android app for what the native app adds.
+
+There is no iOS app yet. On an iPhone or iPad, use the web app in Safari and add it to your home screen .
+
+## Sign in
+
+HabitForge uses Google sign-in only. On the web this is a Google popup; on Android it uses the native account picker. There is no email-and-password option, no Apple sign-in, and no anonymous mode.
+
+- Click Continue with Google .
+
+- Pick the Google account you want to use.
+
+- You land on the dashboard, ready to add a habit.
+
+Your habits, streaks and settings sync to that Google account, so signing in on another device restores everything, down to the ten appearance settings you chose.
+
+## Create your first habit
+
+A habit is something you want to build, break or maintain. From the dashboard, give it a name and a schedule, then check in each day to start a streak. The full walkthrough is in Create a habit . Following a course or a routine with its own numbered days? Start from a template instead.
+
+## Tips
+
+- Start with one or two habits. Consistency compounds faster than a long list you cannot keep.
+
+- Pick a real cue. "After my morning coffee" beats "sometime today" — the cue → routine → reward loop is what makes a habit stick.
+
+- Check in honestly. The rope is only useful if it reflects what actually happened.
+
+## Where to next
+
+- Create a habit
+
+- Check-ins and streaks
+
+- Levels and points
+
+- Themes and customiser — set text size, motion and dark mode before you settle in
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Habits: create, check in, read the rope
+
+Source: https://habitforge-docs.aoneahsan.com/docs/habits/
+
+Create a habit or start one from a template, check in, and read what the rope says: streaks, strength, points and levels, and how to pause or delete one.
+
+## 📄️Create a habit
+
+Create a habit with a name, category, kind and schedule, plus the optional cue, routine, reward, craving and investment fields from The Power of Habit.
+
+## 📄️Check-ins & streaks
+
+A check-in tells HabitForge you did a habit today. Consecutive check-ins build a streak and earn points, and your longest streak is kept even when a run breaks.
+
+## 📄️Rope strength
+
+HabitForge's habit-strength meter. The rope thickens from a thread towards a chain as you keep going, and frays where you stopped. Calculated, not predicted.
+
+## 📄️Levels & points
+
+Points come from check-ins and achievements across all your habits, and enough of them raise your level through ten forge tiers, from Spark to Forge Master.
+
+## 📄️Manage habits
+
+Edit a habit's details, pause it while you are away, or delete it for good. Pausing keeps your history; deleting removes the habit permanently.
+
+## 📄️Templates
+
+Follow a course or a routine by its numbered days. Choose a template, say which day you are on, tick what each day asks for, or send us one of your own.
+
+---
+
+# Check-ins and streaks
+
+Source: https://habitforge-docs.aoneahsan.com/docs/habits/check-ins-and-streaks/
+
+A check-in is how you tell HabitForge you did a habit. Each day a habit is due, you mark it done from the dashboard. Consecutive check-ins build a streak , and every check-in adds points .
+
+## How it works
+
+- Open the dashboard. Habits due today sit at the top with a check button.
+
+- Tap the button to check in for that habit.
+
+- Your streak for the habit goes up, points are added, and the rope grows a little stronger.
+
+- Miss a due day and the streak resets — the rope starts to fray.
+
+Streaks count consecutive on-schedule days, so a habit scheduled for weekdays is not broken by skipping a weekend it was not due.
+
+## Your longest streak is kept
+
+A broken streak resets the one you are running. It does not erase the longest one you have ever reached —
+that is kept separately and shown on your dashboard and on the leaderboard.
+
+It only ever goes up. Missing a day costs you the current run and nothing else, which is the point: the
+number that says what you are capable of should not be deleted by one bad week.
+
+## Points and level
+
+Check-ins earn points that accumulate across all your habits. Points raise your forge level through ten tiers — see Levels and points .
+
+## Tips
+
+- Check in at the same time each day. A fixed moment (right after your cue) makes the check-in itself a habit.
+
+- Do not backfill dishonestly. The rope is only useful when it reflects what really happened.
+
+- A reset is not a failure. Streaks are meant to restart; the level and total points you have earned stay with you.
+
+## Where to next
+
+- Rope strength — the picture behind the streak.
+
+- Levels and points — how points become a level.
+
+- Achievements — the four streak lengths that unlock one, from 7 days to 365.
+
+- Analytics — your week at a glance.
+
+Edit this page
+Last updated on Sep 1, 2026
+
+---
+
+# Create a habit
+
+Source: https://habitforge-docs.aoneahsan.com/docs/habits/create/
+
+A habit in HabitForge is something you want to build, break, or maintain, tracked on a schedule you choose. Creating one is a single form: give it a name and a schedule, and optionally describe the behaviour using the habit-loop fields.
+
+## The basics
+
+- Name — what the habit is, in plain words. "Drink water after waking" is clearer than "Be healthy".
+
+- Category — used to group and colour your habits.
+
+- Type — build a new habit, break an old one, or maintain one you already have.
+
+- Schedule — how often the habit should happen (for example daily, or specific days of the week).
+
+That is enough to save. The habit appears on your dashboard, ready for its first check-in.
+
+Following a course, a book or a routine that says what to do on each day? Start from a template and the habit brings its numbered days with it.
+
+## The habit loop
+
+HabitForge is built around the cue → routine → reward loop from Charles Duhigg's The Power of Habit , extended with two more fields:
+
+- Cue — the trigger. "After my morning coffee."
+
+- Routine — the behaviour itself.
+
+- Reward — what you get out of it, in your own words.
+
+- Craving — why you want it.
+
+- Investment — what you put in to make it stick.
+
+These fields are optional, but filling in a concrete cue and reward tends to keep a habit alive longer than the name alone.
+
+## Tips
+
+- Start small. Two habits done daily beat ten done once.
+
+- Write the cue as an "after". Anchoring a habit to an existing routine gives it a reliable trigger.
+
+- Phrase the reward as identity. "I am someone who finishes what they start" is more durable than "get fit".
+
+## Where to next
+
+- Check-ins and streaks — how showing up builds a streak.
+
+- Rope strength — what the strength meter shows.
+
+- Templates — follow a course by its numbered days.
+
+- Manage habits — edit, pause, or delete.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Levels and points
+
+Source: https://habitforge-docs.aoneahsan.com/docs/habits/levels-and-points/
+
+Points are the total you build across every habit; your level is the tier those points put you in. Check-ins earn points, achievements add bonus points, and as your total grows you climb a ten-step forge ladder.
+
+## The forge ladder
+
+There are ten tiers, from your first check-in to a long-running practice:
+
+Level | Tier |
+1 | Spark |
+2 | Kindling |
+3 | Ember |
+4 | Flame |
+5 | Forge Hand |
+6 | Apprentice Smith |
+7 | Journeyman |
+8 | Blacksmith |
+9 | Master Smith |
+10 | Forge Master |
+
+Early tiers come quickly so progress feels real in the first week; later tiers widen so the top stays meaningful. Your points are the source of truth — every screen computes your level from them, so a level is simply the tier your current point total falls into.
+
+## Where you see it
+
+- A level tile on the dashboard shows your points, current tier, and progress to the next.
+
+- A level badge appears on your profile and, if you join the community , on leaderboard rows.
+
+## Tips
+
+- Points reward consistency, not intensity. Many small check-ins outpace a single burst.
+
+- Achievements are a shortcut. Unlocking one adds bonus points — see Achievements .
+
+- The number is a nudge, not the goal. The rope tells you how a habit is doing; the level tells you how far you have come overall.
+
+## Where to next
+
+- Check-ins and streaks — where points come from.
+
+- Achievements — bonus points and celebration moments.
+
+- Community — the leaderboard your level appears on.
+
+Edit this page
+Last updated on Sep 1, 2026
+
+---
+
+# Manage habits
+
+Source: https://habitforge-docs.aoneahsan.com/docs/habits/manage/
+
+Every habit has a menu for changing it after you create it: edit, pause, or delete. Open a habit's menu (the ⋮ button on its card) to choose one.
+
+## Edit
+
+Change a habit's name, category, type, schedule, or any of the habit-loop fields . Edits apply going forward and do not rewrite your past check-ins.
+
+## Pause
+
+Pausing takes a habit off your daily list without losing your history. Use it when a habit does not apply for a while — travel, illness, a season change. Its history and points stay intact, and you can resume it any time. A paused habit is not counted as missed while it is paused. Resuming does start the run again from zero , so a pause protects what you have already earned rather than the streak you were on.
+
+## Delete
+
+Deleting removes the habit and its history permanently, including your place in a template if it followed one. This cannot be undone, so pause instead if you might return to the habit later.
+
+## Tips
+
+- Pause, do not delete, for a break. You keep the history and the points; the current run restarts when you resume.
+
+- Edit the schedule rather than starting over. Changing days keeps the habit's history and rope.
+
+- Delete to declutter. If a habit no longer fits your life, removing it keeps your dashboard focused.
+
+## Where to next
+
+- Create a habit — the fields you are editing.
+
+- Check-ins and streaks — what a pause keeps, and what it does not.
+
+- Account and data — deleting your whole account.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Rope strength
+
+Source: https://habitforge-docs.aoneahsan.com/docs/habits/rope-strength/
+
+The rope is HabitForge's way of showing how strong a habit is. A brand-new habit is a thin thread; as you keep checking in, it thickens towards a chain. Slip, and it starts to fray. The rope is drawn with D3 and updates as you check in.
+
+## What it measures
+
+The rope's strength is a deterministic, client-side calculation — not a machine-learning model and not a prediction. It combines three things:
+
+- Current streak , 40 per cent — how many on-schedule days in a row.
+
+- Average across your habits , 30 per cent — how the rest of your habits are running.
+
+- Done today , 30 per cent — how much of today you have already completed.
+
+Because it is deterministic, the same inputs always produce the same rope. There is no hidden scoring and nothing is guessed about you.
+
+## Reading the rope
+
+The rope moves through stages as it strengthens — roughly thread → string → rope → cable → chain. A thin, frayed strand means a habit that is new or recently interrupted; a thick, solid one means a habit you have held for a long time.
+
+## Tips
+
+- Watch the trend, not the day. One missed day frays the rope a little; a pattern of misses is what thins it.
+
+- Let the visual be the reminder. For many habits the rope is a stronger cue than a notification.
+
+- Rebuild beats restart. After a slip, a few honest check-ins visibly repair the rope.
+
+## Where to next
+
+- Check-ins and streaks — what feeds the rope.
+
+- Levels and points — the account-wide counterpart.
+
+- Analytics — the numbers behind the picture.
+
+Edit this page
+Last updated on Sep 1, 2026
+
+---
+
+# Templates
+
+Source: https://habitforge-docs.aoneahsan.com/docs/habits/templates/
+
+A template is a list of numbered days with something to tick on each. Start one and it becomes an ordinary habit on your account: one row on Today, one streak, and a page that says which day you are on and what it asks for.
+
+The first one is Arabic Language: The Complete Course , 180 days that follow the timeline Rafik Nasr of System Arabia gives to people who take the course on Udemy. The template holds the names of the days. The lessons and exercises stay in the course, which you need as well, and HabitForge has no connection to it or to its author.
+
+## Start one
+
+- Open Templates and choose one. Its page says who wrote it, where to find the original and what it covers.
+
+- Say which day you are on. Leave it at 1 if you have not begun. The days before yours are marked as done earlier and earn no points.
+
+- Press the start button. This step takes an account.
+
+It counts as one habit on your plan. Pause it, rename it or delete it like any other.
+
+## Follow it day by day
+
+Today shows the day you are on under the habit's name. Open it to see everything that day asks for.
+
+- Tick things as you do them. The ticks stay until the day is finished, even if that takes a week.
+
+- Finish the day in either place. Check the habit off on Today, or press Finish day 46 on its page. One does the other.
+
+- A missed day waits. Day 46 is still day 46 tomorrow. The streak is a separate count and follows the same rule as any habit , so a missed day does end the run.
+
+- Half a day can still count. Press Count today, finish this day later : the streak counts today, and the day stays open with its ticks.
+
+- Two days in one sitting move you on by two. The streak goes up by one.
+
+- On the wrong day? Undo the last one, or set the day you are really on.
+
+If the connection drops while the page is open, ticks and finished days are kept on your device and sent when it returns .
+
+## Send one
+
+For a course, a book or a routine that is not on the list, open Templates and press Send a template .
+
+Type the days, one line each, with ; between two things on the same day. A colon puts one thing under another. Pasting from a spreadsheet works: each row becomes a day.
+
+```
+Warm up; Warm up: ankles; Warm up: hips
+
+Walk 20 minutes
+
+Rest
+```
+
+- A template holds up to 366 days, with up to 20 things on each.
+
+- If somebody else wrote the days, give the original's title, its author and a link that starts with https:// , and confirm that they let you share the list.
+
+- You can have three waiting for us at one time.
+
+We read every template before it goes on the list. The bell tells you what we decided. If the answer is no it says why, and you can change the template and send it again. Nobody is shown who sent one. Your own copy does not have to wait: start it the moment you have sent it.
+
+## What everybody can see
+
+A template's page shows its name, who wrote it, how many days it has and the topics it covers. The full list of days opens when you start, because it belongs to whoever wrote it. If that is you and you want the page corrected or taken down, write to us from the page itself.
+
+## Where to next
+
+- Check-ins and streaks : what one day counts as.
+
+- Create a habit : for anything without numbered days.
+
+- Privacy and terms : what is stored, and what deleting your account removes.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# HabitForge reference: changes, terms, help
+
+Source: https://habitforge-docs.aoneahsan.com/docs/reference/
+
+The HabitForge changelog, a plain summary of the privacy policy and the terms of service, and where to get help when a check-in, streak or plan looks wrong.
+
+## 📄️Changelog
+
+What is new in HabitForge, latest first: templates for courses with numbered days, AI drafts and Speak, card payments, and the rebuild and history before them.
+
+## 📄️Privacy & terms
+
+Where to read HabitForge's privacy policy and terms, how sign-in and data work, and how to export or delete your account. Sign-in is Google-only.
+
+## 📄️Support
+
+How to get help with HabitForge: the in-app contact form, email the author, or open a docs issue. There is a free tier plus Pro and Family plans.
+
+---
+
+# Changelog
+
+Source: https://habitforge-docs.aoneahsan.com/docs/reference/changelog/
+
+What is new in HabitForge, latest first. These notes mirror the app's release notes, so what you read here matches what shipped.
+
+## Web — 2026-12-17 — templates: follow a course by its numbered days
+
+A habit can now follow a template: a list of numbered days with something to tick on each. The first one is
+Arabic Language: The Complete Course ,
+180 days. Start on the day you have reached, tick what it asks for, and finish it from its own page or with the usual
+check-in on Today. A missed day waits for you to come back to it. Anybody can send us a template, and we read each one
+before it goes on the list. Details: Templates .
+
+Three faults are gone with it. Enter did nothing in fields that take several lines, since 2 December. A check-in made
+after the connection dropped could be lost, and is now kept on the device until it has been sent. On a phone, the open
+tab in Settings could be off the edge of the screen. The Android app gets all of this with its next release.
+
+## Web — 2026-10-29 — card only, a clearer privacy policy, and HabitForge on Google Play
+
+Plans are paid for by card on the plans page; the other way to pay is gone. The privacy policy now names
+OpenAI, which writes the AI drafts when our Anthropic credit is used up. A keyboard shows where it is on every
+control again, the help page speaks for the HabitForge team, and the feed lists the latest releases. The
+Android app is on Google Play , and
+these pages now say so. The appearance panel lists nine choices: the pointer is the browser's own again.
+
+## Web — 2026-10-25 — page tours, and How HabitForge works
+
+Nine pages now have a short tour behind the signpost button in the header, and a new page,
+How HabitForge works , explains the whole app in six steps.
+A first visit shows one quiet line at the bottom about the Privacy Policy and the Terms of Service, which leaves by
+itself. Details: Page tours and How HabitForge works .
+
+## Web — 2026-10-13 — AI drafts, a weekly read-back, and Speak
+
+A new habit can be drafted with AI: the cue, routine, reward, craving and investment, from its name. The
+dashboard reads your last seven finished days back with one suggestion, and the community board can help word a
+post you wrote. Speak listens to what you did and what you want to start, then suggests check-ins, a new habit
+or a post for you to check. Nothing is saved until you press Save. Each plan has a monthly AI allowance, and
+the levels are Spark, Pulse and Surge. Details: AI and Speak . The Android app's
+microphone permission arrives with its next release.
+
+## Web — 2026-10-02 — pay for a plan by card
+
+Pro and Family can now be paid for by card on the plans page. The card is entered on a page run by Polar, the
+payment provider; the app never sees it. The plan starts when the payment is confirmed, usually within a
+minute, and the same page shows the subscription with its renewal date, a way to cancel or resume it, and,
+for Family, a way to change the number of seats. Paying another way still works and is still granted by hand.
+Web only: the Android app sells nothing.
+
+## Web — 2026-09-05 — bring somebody with you: the referral programme
+
+Every member now has a link. When somebody creates an account from it and verifies their email, the member
+earns points and a badge, and a plan month once enough people have joined — the numbers are set from the
+admin's own screen rather than fixed in the app. The page shows a count and a state, never who joined, and it
+produces a link and nothing else.
+
+The person who accepts an invitation is told so on the sign-up page, and is never named to the inviter.
+
+## Web — 2026-09-03 — promotions for the developer's other apps, and a share card for pricing
+
+Two small panels now show one of the developer's own other apps: on today's entry and under the community
+board. No advertising network is involved, HabitForge never promotes itself, and the words are edited from
+the admin's own screen. Sharing the pricing page now produces a card that names the plans. Web only: the
+Android build of that day was unchanged, and its store answer for ads stays "No" until a build
+carries the panels.
+
+## 1.0.0 — 2026-08-31 — the first public release
+
+About the numbering
+The versions listed below this one — 1.2.0, 1.1.0 and 1.0 — are the development history of the earlier
+app this one replaced. None of them was ever published , so no one is being asked to move backwards:
+this is the first HabitForge release to reach a store, and it starts the version line at 1.0.0.
+
+HabitForge was rebuilt from the ground up. Same idea, same rope, new foundations — a new stack, a new
+backend, and a lot of things the 1.x app could not do.
+
+- Feature — Habits gain real schedules, and pauses that keep your history while the run starts again from zero on resume.
+
+- Feature — Check-ins work offline. They queue on your device and sync when you reconnect.
+
+- Feature — Challenges are scored. Participants are ranked against the target, ties are joint wins, and
+a challenge can be bound to a habit each person chooses for themselves.
+
+- Feature — Plans, and a free tier that is genuinely generous. Free carries 30 habits, 30
+challenges a month and up to 500 friends — the things that cost nothing to run are not the things worth
+rationing. Pro and a Family household whose members inherit the plan sit above it. See
+pricing , which reads its numbers from the live plan table rather than from a
+page somebody has to remember to update.
+
+- Feature — A notification bell for what happened while you were away.
+
+- Feature — Reminders raised by your own device. A daily one at a time you choose, and a reminder
+per habit , on the days that habit is actually due. Both are scheduled on your phone rather than sent from
+a server, so they are right across a time-zone change and work with no connection at all.
+
+- Feature — A third kind of habit: Maintain , beside Build and Break — for the things you are keeping
+up rather than starting or stopping.
+
+- Feature — Your longest streak ever , on the dashboard and on the leaderboard, kept separately from
+the one you are running now so a broken streak no longer erases what you did.
+
+- Feature — A line on your dashboard about the people you know — who kept what today.
+
+- Feature — Export everything you have, or delete your account , from inside the app.
+
+- Improvement — The theme customiser grows from a handful of options to ten settings , applied before
+the first paint so there is no flash of the wrong theme.
+
+- Improvement — Every screen was rebuilt for keyboard and screen-reader use.
+
+- Improvement — The household screens. If you own a Family plan you get a roster, a seat meter, an
+invitation list and a way to hand the household over; if you are a member you get a plain account of what
+you inherit and one way out.
+
+- Improvement — Deleting your account now tells you it worked before signing you out, instead of the
+app simply disappearing.
+
+- Improvement — Every link that leaves HabitForge opens in a new tab.
+
+- Removed — Profile photos. Profiles now carry a handle and a display name.
+
+Android: the native app is built, signed and uploaded to Google Play for testing, the first
+step before the public track. The web app installs to your home screen in the meantime.
+
+## 1.2.0 — 2026-07-23
+
+- Feature — Upload a profile photo, shown on the leaderboard and community posts.
+
+- Feature — In-app contact form on the Help page, so you do not need a mail app.
+
+- Improvement — Automatic in-app updates so fixes arrive without waiting for a store update.
+
+- Improvement — Faster startup and lighter pages through code-splitting and lazy loading.
+
+- Improvement — Groundwork for more reliable error handling and analytics.
+
+- Fixes — Data, reliability, and UI polish throughout.
+
+## 1.1.0 — 2026-07-08
+
+- Feature — Share your streaks, achievements, and the app with friends.
+
+- Improvement — In-app Privacy, Terms, and Account-deletion pages.
+
+- Improvement — Android App Links and a habitforge:// deep link, so shared links open straight in the app.
+
+- Improvement — Brand and app-icon refresh.
+
+- Fixes — Stability and polish.
+
+## 1.0 — initial release
+
+- Feature — Create and track habits with the cue, routine, and reward loop.
+
+- Feature — Daily check-ins with streaks and points.
+
+- Feature — Rope-strength visualisation that grows with your consistency.
+
+- Feature — Weekly analytics and charts.
+
+- Feature — Optional community: posts, comments, challenges, friends, and a leaderboard.
+
+- Feature — Achievements with celebration moments.
+
+- Feature — Light and dark themes with a theme customiser.
+
+- Feature — Offline support so tracking works without a connection.
+
+## Where to next
+
+- The Android app — where automatic updates land.
+
+- Get started — try the latest release.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Privacy and terms
+
+Source: https://habitforge-docs.aoneahsan.com/docs/reference/privacy-and-terms/
+
+HabitForge's authoritative privacy policy and terms live in the app itself. This page summarises the essentials and links to the current, in-app versions.
+
+## The official documents
+
+- Privacy policy: habitforge.aoneahsan.com/privacy
+
+- Terms of service: habitforge.aoneahsan.com/terms
+
+- Delete your account: habitforge.aoneahsan.com/delete-account
+
+The in-app pages are the source of truth. If anything here differs from them, follow the in-app versions.
+
+## The essentials
+
+- Sign-in is Google-only. HabitForge uses your Google account to identify you; there is no password to store.
+
+- Your data is your habits. Habits, check-ins, streaks, achievements, and community activity are stored so the app can show them back to you. If a habit follows a template , so is your place in it.
+
+- Notifications are optional. Push is off until you turn it on.
+
+- The community is opt-in. Nothing about you appears in the community unless you choose to participate, and you control your visibility.
+
+## Export and deletion
+
+- Export your data from Settings.
+
+- Delete your account from Settings or the delete-account page . Deletion removes your habits, check-ins, community posts, and profile. A template you sent that we published stays, without your name. It cannot be undone.
+
+## Where to next
+
+- Support — contact the author or report an issue.
+
+- Community — report and block tools.
+
+- Manage habits — pause or delete individual habits.
+
+Edit this page
+Last updated on Dec 17, 2026
+
+---
+
+# Support
+
+Source: https://habitforge-docs.aoneahsan.com/docs/reference/support/
+
+The quickest way to get help with HabitForge is the in-app contact form on the Help page. You can also reach the author directly or file a documentation issue.
+
+## Get help
+
+- In-app contact form — open the Help page in HabitForge and send a message. No mail app needed.
+
+- Email — aoneahsan@gmail.com .
+
+- Documentation issues — spotted a mistake on this site? Open one at github.com/aoneahsan/habitforge-docs/issues .
+
+## Support the project
+
+HabitForge is built and maintained by the HabitForge team . It has a free tier that is a
+real product rather than a trial, plus Pro and Family plans that lift its limits — see
+pricing . If it helps you and you want to give back, you can contribute here:
+
+- aoneahsan.com/payment — support HabitForge
+
+A contribution is voluntary and separate from a plan; it unlocks nothing on its own.
+
+## About the team
+
+Built by the HabitForge team .
+
+- Portfolio: aoneahsan.com
+
+- GitHub: github.com/aoneahsan
+
+- LinkedIn: linkedin.com/in/aoneahsan
+
+## Where to next
+
+- Get started — open the app.
+
+- Changelog — recent releases.
+
+- Privacy and terms — data, export, and deletion.
+
+Edit this page
+Last updated on Oct 29, 2026
+
+---
+
+# White-label and licensing
+
+Source: https://habitforge-docs.aoneahsan.com/docs/white-label/
+
+A coach, a gym, a workplace or a club can run HabitForge under their own name. We host the copy, connect your domain, put your name, logo and colours on every screen, and keep it updated. Your members check in and watch their ropes thicken there, as they would on HabitForge itself.
+
+A licence is not the source code. It is a hosted copy that we deploy and run. The code changes hands only if you buy it outright .
+
+Prices and the total for the platforms you pick are on the white-label pricing page . This section explains what you get, in what order, and how to check a licence.
+
+## Two ways to pay
+
+- A licence , priced per platform: the web app, the Android and iOS app, or both. Two platforms together cost less than two bought apart. We may license HabitForge to other buyers until somebody buys it outright.
+
+- A buyout : every repository that builds HabitForge handed over, with six months of updates. After that we sell it to nobody else, and a 7% royalty on its gross revenue is paid to us quarterly for as long as it earns.
+
+Changes made only for your copy are custom work , quoted and paid separately.
+
+## In this section
+
+- What is delivered : what each platform includes, and what a buyout hands over.
+
+- Setting up your copy : the steps from payment to your copy going live.
+
+- Updates and renewals : the six months included, and renewing them.
+
+- Verify a licence : the licence file every copy serves, and how anyone can check it.
+
+- Questions : the things buyers ask first.
+
+The plain-words licence is on the main site , and the full wording is in the Terms of Service .
+
+Edit this page
+Last updated on Nov 14, 2026
+
+---
+
+# What is delivered
+
+Source: https://habitforge-docs.aoneahsan.com/docs/white-label/delivered/
+
+A licence covers the platforms you pay for, run by us under your name. HabitForge ships two platforms today: the web app and the Android app. There is no browser extension, so there is none to license.
+
+## The web app
+
+The whole of HabitForge in the browser, on the domain you choose (for example habits.yourgym.com ): habits and check-ins, the rope, analytics, achievements, the community, challenges and the leaderboard. It installs to the home screen and works offline, as the main site does.
+
+## The mobile app
+
+An Android build under your name and icon, published through a Google Play developer account in your name. iOS is part of the same platform and is delivered once you provide or fund an Apple developer account; until then your iPhone and iPad members use the web app.
+
+## What stays with us
+
+The source code, the hosting and the release process. We deploy each HabitForge release to your copy for as long as your updates run. Your domain, your Play account and any paid service you choose stay in your name, and their costs are yours.
+
+## A buyout
+
+A buyout hands over the source code of every repository that builds the platforms HabitForge ships:
+
+- The app : the web app and the Android project, which build from one repository, with their build and release setup.
+
+- The database : the Postgres schema, its row-level security rules and the server functions, as migrations you apply to a project of your own.
+
+- The help site : this documentation, ready to publish on your own domain.
+
+It comes with six months of updates. From then on HabitForge is off sale to everyone else; anyone who licensed it before you keeps their terms.
+
+A buyout also carries a royalty: you pay us 7% of the gross revenue HabitForge earns, not counting sales tax or VAT you collect, every quarter with a revenue statement. It runs for as long as HabitForge earns revenue, and it is still owed after a resale. The licence terms say the same.
+
+Edit this page
+Last updated on Nov 14, 2026
+
+---
+
+# Questions
+
+Source: https://habitforge-docs.aoneahsan.com/docs/white-label/faq/
+
+## Do I get the code with a licence?
+
+No. A licence is a hosted copy that we run. The code changes hands only with a buyout .
+
+## Can someone else license HabitForge too?
+
+Yes, until somebody buys the source. After a buyout we stop selling it, and licences sold before then keep their terms.
+
+## Is there anything to pay after a buyout?
+
+Yes, a royalty: 7% of the gross revenue HabitForge earns, not counting sales tax or VAT you collect, paid every quarter with a revenue statement for as long as it earns revenue, including after a resale.
+
+## How do I pay?
+
+By bank transfer to our Wise account. The payment page shows the details and asks for the transfer reference. Once we confirm the transfer, the licence key arrives by email.
+
+## What happens when the six months of updates end?
+
+Your copy keeps running on the last version it received. A renewal of three, six or twelve months brings the updates back.
+
+## Who pays for the domain and the store account?
+
+You do. Your domain, a Google Play developer account and any paid service you choose stay in your name.
+
+## Can you change it for us?
+
+Yes, as custom work : a points rule that follows your programme, a link to your booking system, a screen nobody else needs. It is quoted and paid separately from the licence.
+
+Edit this page
+Last updated on Nov 14, 2026
+
+---
+
+# Setting up your copy
+
+Source: https://habitforge-docs.aoneahsan.com/docs/white-label/setup/
+
+Nothing is set up until we confirm your payment. You pay by bank transfer to our Wise account and send the transfer reference from the payment page. The licence is issued once we confirm it, and its key and certificate arrive at the email you gave with your order. The page you land on after paying reads the order once; the email is what counts.
+
+## 1. Your brand
+
+We ask for what is still missing: the domain you want, your logo (an SVG if you have one), your colours and the name your members know you by. The domain can be one you already own; you add the DNS record we send you.
+
+## 2. Your copy goes live
+
+We deploy HabitForge on that domain with your name on every screen, on the emails it sends and on the app icon. The copy serves a licence file at /.well-known/habitforge-white-label-license.json and a copy of its certificate beside it.
+
+## 3. The Android app, if you licensed mobile
+
+We build the Android app under your name and icon. It is published through a Google Play developer account in your name, so the listing, the reviews and the store fees are yours.
+
+## 4. Anyone can check it
+
+From the day the licence is active, its key answers on the verify page .
+
+Edit this page
+Last updated on Nov 14, 2026
+
+---
+
+# Updates and renewals
+
+Source: https://habitforge-docs.aoneahsan.com/docs/white-label/updates/
+
+Six months of updates come with every licence and every buyout, counted from the day of payment. An update is a new HabitForge release: fixes, new screens, a change to how the rope is drawn. We deploy each one to your copy while your update period runs.
+
+## When the six months end
+
+Nothing stops working. Your copy stays on the last version it received, and your members keep checking in as before.
+
+## Renewing
+
+A renewal adds three, six or twelve months. It is counted from the later of today and the day your current updates end, so renewing early never loses time. Renew on the updates page with your licence key and the email the licence was issued to; the prices are there too.
+
+A buyer who bought the source can renew the same way.
+
+Edit this page
+Last updated on Nov 13, 2026
+
+---
+
+# Verify a licence
+
+Source: https://habitforge-docs.aoneahsan.com/docs/white-label/verify/
+
+Anyone can check whether a copy of HabitForge is licensed. Open the verify page and paste either the licence key or the domain the copy runs on. The answer comes from our licensing service, never from the copy itself.
+
+## The licence file
+
+Every licensed copy serves a small file at:
+
+```
+https:// /.well-known/habitforge-white-label-license.json
+```
+
+It names the product, the licence key, the licensee and the domain, and links straight to the verify page with the key filled in. The certificate sits beside it as a PDF.
+
+## What the check shows
+
+The licensee's name, the platforms, the domains and the dates: when it was issued and how long its updates run. It never shows an email address or a price.
+
+Answer | What it means |
+Active licence | The key is real and the licence is in force |
+Issued, not set up yet | Paid for; the copy is still being set up |
+Revoked | The licence was ended, for use outside its terms |
+A real licence, but not for this domain | The file names a valid key that does not cover that domain |
+No licence file on this domain | The domain serves no licence file |
+
+Edit this page
+Last updated on Nov 13, 2026
+
+---
+
+# Products from Zaions
+
+Source: https://habitforge-docs.aoneahsan.com/ecosystem/
+
+Everything else Ahsan Mahmood builds and runs under the Zaions name: 24 products, from phone apps to developer packages. Under each name is the one limit its own docs are plain about, so you know it before you open the product.
+
+-
+
+## Rent Party
+
+Banking is handled by the game, so no player has to act as banker.
+Visit Rent Party Rent Party docs
+
+-
+
+## LifeWell
+
+Nothing past people and moments is required; the health, mind and life-stage parts wait until you want them.
+Visit LifeWell LifeWell docs
+
+-
+
+## Native Update
+
+Flutter gets the narrowest part of it: images and config, and on Android only.
+Visit Native Update Native Update docs
+
+-
+
+## Ahsan Mahmood
+
+One developer, so each service is scoped on a call before there is a price; only small features have a stated start, $800.
+Visit Ahsan Mahmood Ahsan Mahmood docs
+
+-
+
+## LabFlow
+
+One kind of lab only, the diagnostic kind, and a draft result stays a draft until it is validated.
+Visit LabFlow LabFlow docs
+
+-
+
+## Video Controls Plus
+
+HTML5 video only, so a player built on anything else is outside its reach.
+Visit Video Controls Plus Video Controls Plus docs
+
+-
+
+## ZTools
+
+Uploads happen for some tools, and each tool states whether yours does before you use it.
+Visit ZTools ZTools docs
+
+-
+
+## windowsweep
+
+No network calls from the cleanup itself, and a dry run that removes nothing; personal files are picked row by row.
+Visit windowsweep
+
+-
+
+## AchatAI
+
+Anonymous rooms are the one part that works without an account; for everything else you sign in.
+Visit AchatAI AchatAI docs
+
+-
+
+## ClearHire
+
+Verification is only as good as the employer's reply: nothing is marked confirmed until a named company answers.
+Visit ClearHire ClearHire docs
+
+-
+
+## NetCage
+
+Selected apps lose their connection; the phone as a whole never does.
+Visit NetCage NetCage docs
+
+-
+
+## Empora
+
+Runs inside WordPress alone, so a shop on another platform cannot use it.
+Visit Empora Empora docs
+
+-
+
+## Trizlink
+
+Post publishing is not switched on yet: social posts stay drafts, while links and link-in-bio pages work today.
+Visit Trizlink Trizlink docs
+
+-
+
+## CallVault
+
+Records only what the phone's own audio source exposes, and keeps recordings on the device unless private backup is on.
+Visit CallVault CallVault docs
+
+-
+
+## PregnancyPal
+
+No doctor-visit page or PDF on the free plan: those two start at Plus.
+Visit PregnancyPal PregnancyPal docs
+
+-
+
+## Tilawah
+
+Recitation sessions are one-on-one, booked in your timezone; everything else is recorded and self-paced.
+Visit Tilawah
+
+-
+
+## macleanup
+
+Mac-only, and not every section can be undone, since some delete for good.
+Visit macleanup macleanup docs
+
+-
+
+## linux-cleanup
+
+Built for x86_64 machines alone; on another architecture neither the AppImage nor the .deb applies.
+Visit linux-cleanup linux-cleanup docs
+
+-
+
+## Waylock
+
+Testers alone can install it so far, with no public release yet; the planned control keeps a chosen stop in place while the rest move.
+Visit Waylock Waylock docs
+
+-
+
+## Capacitor Auth Manager
+
+Google is the only provider switched on in the 4.x line, so any other sign-in needs something else.
+Visit Capacitor Auth Manager Capacitor Auth Manager docs
+
+-
+
+## Eat This
+
+It will not answer every question; the medical ones it hands back to you, for a doctor.
+Visit Eat This Eat This docs
+
+-
+
+## SlackVault
+
+Syncs every 15 minutes while your browser is open, and not while it is closed; the next run picks up what it missed.
+Visit SlackVault SlackVault docs
+
+-
+
+## SMS App
+
+Ordinary Pakistani mobile numbers are the only destination it supports.
+Visit SMS App SMS App docs
+
+-
+
+## Strata Storage
+
+Keychain and encrypted preferences are phone features, so its secure storage is for iOS and Android.
+Visit Strata Storage Strata Storage docs
