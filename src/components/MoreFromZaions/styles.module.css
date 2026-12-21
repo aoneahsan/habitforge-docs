@@ -4,7 +4,7 @@
 .head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; }
 .title { margin: 0; font-size: 1.6rem; }
 .lede { margin: .35rem 0 0; color: var(--ifm-color-emphasis-700); max-width: 40rem; }
-.list { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); column-gap: 2.5rem; }
+.list { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); column-gap: 2.5rem; }
 .item { border-top: 1px solid var(--ifm-color-emphasis-200); padding: .9rem 0; }
 .name { display: inline-flex; min-height: 44px; align-items: center; font-weight: 700; }
 .line { margin: 0; font-size: .9rem; color: var(--ifm-color-emphasis-700); }
