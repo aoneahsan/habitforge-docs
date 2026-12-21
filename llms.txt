@@ -59,12 +59,14 @@ This file follows the [llmstxt.org](https://llmstxt.org) format and gives AI age
 - Changelog: https://habitforge-docs.aoneahsan.com/docs/reference/changelog
 - Privacy and terms: https://habitforge-docs.aoneahsan.com/docs/reference/privacy-and-terms
 - Support: https://habitforge-docs.aoneahsan.com/docs/reference/support
+- About the developer: https://habitforge-docs.aoneahsan.com/about-developer/ — who builds HabitForge, where the idea came from, and the dates the app grew by
 - Sitemap: https://habitforge-docs.aoneahsan.com/sitemap.xml
 
 ## Who builds it
 
 Built and maintained by the HabitForge team.
 
+- About the developer: https://habitforge-docs.aoneahsan.com/about-developer/ (also https://habitforge.aoneahsan.com/about-developer)
 - Portfolio: https://aoneahsan.com
 - GitHub: https://github.com/aoneahsan
 - LinkedIn: https://linkedin.com/in/aoneahsan
