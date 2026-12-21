@@ -39,7 +39,7 @@ function firstDates() {
   if (kind !== 'docs' || !existsSync(root)) return out;
   const born = new Map();
   try {
-    const log = execFileSync('git', ['log', '--diff-filter=A', '--format=@%cs', '--name-only'], { encoding: 'utf8', maxBuffer: 2 ** 28 });
+    const log = execFileSync('git', ['log', '--diff-filter=A', '--date=format-local:%Y-%m-%d', '--format=@%cd', '--name-only'], { encoding: 'utf8', maxBuffer: 2 ** 28, env: { ...process.env, TZ: 'UTC' } });
     let day = '';
     for (const line of log.split('\n')) { if (line[0] === '@') day = line.slice(1); else if (line) born.set(line, day); }
   } catch { return out; }
