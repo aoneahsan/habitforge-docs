@@ -5,7 +5,7 @@ description: 'What is new in HabitForge, latest first: templates for courses wit
 sidebar_label: Changelog
 sidebar_position: 1
 last_update:
-  date: 2026-12-17
+  date: 2026-12-22
   author: Ahsan Mahmood
 topics:
   - changelog
@@ -19,6 +19,21 @@ keywords:
 # Changelog
 
 **What is new in HabitForge, latest first.** These notes mirror the app's release notes, so what you read here matches what shipped.
+
+## Web — 2026-12-22 — Speak records again on the web, and pages open where you left them
+
+Speak could not reach the microphone in a browser: a rule our own site sent refused it before you were asked. It works
+again. Opening Today or any other signed-in page from a bookmark showed our home page for a few seconds first; it now
+goes straight to the page.
+
+New notifications arrive within a second or so, and a payment shows on the plans page as soon as it is confirmed. If you
+pinned a time zone, Today and your check-ins follow it even when your phone is somewhere else. Leaving the leaderboard
+takes effect at once. With no connection, a page you have not opened yet says so inside the app, and opens by itself when
+you are back online.
+
+Charts keep their labels readable on a phone, small links are easier to press, and each
+[comparison page](https://habitforge.aoneahsan.com/compare) now leads to the next. The Android app gets all of this with
+its next release.
 
 ## Web — 2026-12-17 — templates: follow a course by its numbered days
 
