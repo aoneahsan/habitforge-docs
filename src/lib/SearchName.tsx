@@ -10,7 +10,7 @@ export function SearchName({ children }: { readonly children: ReactNode }): Reac
   const box = useRef<HTMLDivElement>(null);
   const name = translate({ id: 'theme.SearchBar.label', message: 'Search' });
   useEffect(() => {
-    box.current?.querySelector('input')?.setAttribute('aria-label', name);
+    for (const field of box.current?.querySelectorAll('input') ?? []) field.setAttribute('aria-label', name);
   }, [name]);
   return (
     <div ref={box} style={{ display: 'contents' }}>

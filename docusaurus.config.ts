@@ -318,7 +318,7 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
-        language: [LOCALE_META[LOCALE].search],
+        language: [...LOCALE_META[LOCALE].search],
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
         indexBlog: HAS_POSTS,
