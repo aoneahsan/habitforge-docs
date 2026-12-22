@@ -177,7 +177,7 @@
 /* A link in the middle of a sentence is underlined: its colour alone sits too close to the words around it. */
 main dd a,
 main p a:not(.button),
-.markdown li > a:not([class]),
+.markdown li a:not(.button),
 main ol li a:not([class]) {
   text-decoration: underline;
 }
