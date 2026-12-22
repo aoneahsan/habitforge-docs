@@ -179,7 +179,7 @@ html[dir='rtl'] .navbar [class*='searchHintContainer'] {
   left: 10px;
   direction: ltr;
 }
-html[dir='rtl'] .navbar [class*='searchClearButton'] {
+html[dir='rtl'] .navbar [class*='searchBarContainer'] [class*='searchClearButton'] {
   right: auto;
   left: 0.8rem;
 }

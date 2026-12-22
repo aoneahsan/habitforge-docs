@@ -11,6 +11,12 @@
   "theme.NavBar.navAriaLabel": {
     "message": "القائمة الرئيسية"
   },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "لا صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "البحث في التوثيق"
+  },
   "theme.admonition.warning": {
     "message": "تحذير"
   },

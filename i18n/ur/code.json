@@ -1,8 +1,32 @@
 {
+  "theme.SearchBar.label": {
+    "message": "تلاش کریں"
+  },
   "theme.SearchBar.noResultsText": {
     "message": "کچھ نہیں ملا"
   },
+  "theme.SearchBar.searchInContext": {
+    "message": "“{context}” کے تمام نتائج دیکھیں"
+  },
   "theme.SearchBar.seeAll": {
     "message": "تمام نتائج دیکھیں"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "“{context}” سے باہر کے تمام نتائج دیکھیں"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} صفحہ ملا|{count} صفحے ملے"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "دستاویزات میں تلاش کریں"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}” کے نتائج"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "ایسا کوئی صفحہ نہیں ملا"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "تمام دستاویزات"
   }
 }

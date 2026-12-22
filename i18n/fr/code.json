@@ -5,11 +5,35 @@
   "theme.NavBar.navAriaLabel": {
     "message": "Navigation principale"
   },
+  "theme.SearchBar.label": {
+    "message": "Rechercher"
+  },
   "theme.SearchBar.noResultsText": {
     "message": "Aucun résultat"
   },
+  "theme.SearchBar.searchInContext": {
+    "message": "Voir tous les résultats dans « {context} »"
+  },
   "theme.SearchBar.seeAll": {
     "message": "Voir tous les résultats"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Voir tous les résultats hors de « {context} »"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} page trouvée|{count} pages trouvées|{count} pages trouvées"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Rechercher dans la documentation"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Résultats pour « {query} »"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Aucune page n’en parle"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Toute la documentation"
   },
   "theme.admonition.danger": {
     "message": "danger"

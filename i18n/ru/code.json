@@ -11,11 +11,35 @@
   "theme.NavBar.navAriaLabel": {
     "message": "Основное меню"
   },
+  "theme.SearchBar.label": {
+    "message": "Поиск"
+  },
   "theme.SearchBar.noResultsText": {
     "message": "Ничего не найдено"
   },
+  "theme.SearchBar.searchInContext": {
+    "message": "Все результаты в разделе «{context}»"
+  },
   "theme.SearchBar.seeAll": {
     "message": "Показать все результаты"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Все результаты вне раздела «{context}»"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Найдена {count} страница|Найдено {count} страницы|Найдено {count} страниц|Найдено {count} страницы"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Поиск по документации"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Результаты по запросу «{query}»"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Таких страниц нет"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Вся документация"
   },
   "theme.admonition.warning": {
     "message": "предупреждение"

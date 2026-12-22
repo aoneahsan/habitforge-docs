@@ -23,11 +23,35 @@
   "theme.NavBar.navAriaLabel": {
     "message": "मुख्य मेन्यू"
   },
+  "theme.SearchBar.label": {
+    "message": "खोजें"
+  },
   "theme.SearchBar.noResultsText": {
     "message": "कुछ नहीं मिला"
   },
+  "theme.SearchBar.searchInContext": {
+    "message": "“{context}” के सारे नतीजे देखें"
+  },
   "theme.SearchBar.seeAll": {
     "message": "सारे नतीजे देखें"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "“{context}” के बाहर के सारे नतीजे देखें"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} पेज मिला|{count} पेज मिले"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "दस्तावेज़ में खोजें"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}” के नतीजे"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "ऐसा कोई पेज नहीं मिला"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "पूरे दस्तावेज़"
   },
   "theme.admonition.caution": {
     "message": "सावधानी"
