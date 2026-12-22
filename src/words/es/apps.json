@@ -1,0 +1,19 @@
+{
+  "apps.title": "Obtener HabitForge",
+  "apps.head.title": "Obtener HabitForge: app web, Android y documentación",
+  "apps.head.description": "Todos los lugares donde está HabitForge: la app web en cualquier navegador, la app para Android en Google Play y esta documentación, con un enlace a cada uno.",
+  "apps.lead": "Tus hábitos y tus rachas en la web y en el celular, con estas guías a una pestaña de distancia.",
+  "apps.here": "La estás leyendo",
+  "apps.web.name": "App web de HabitForge",
+  "apps.web.title": "En tu navegador",
+  "apps.web.text": "Registra lo de hoy, mira tus rachas y planea la semana en cualquier computadora.",
+  "apps.web.cta": "Abrir HabitForge",
+  "apps.android.name": "Google Play",
+  "apps.android.title": "En tu celular Android",
+  "apps.android.text": "Marca un hábito en cuanto lo haces, con recordatorios que llegan a tiempo.",
+  "apps.android.cta": "Disponible en Google Play",
+  "apps.docs.name": "Documentación",
+  "apps.docs.title": "Esta documentación",
+  "apps.docs.text": "Cómo funcionan los hábitos, las rachas, los recordatorios y la comunidad, una página para cada tema.",
+  "apps.docs.cta": "Leer la documentación"
+}

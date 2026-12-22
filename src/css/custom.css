@@ -132,3 +132,8 @@
     margin-inline-start: 0.5rem;
   }
 }
+
+/* The label clips what falls below its line, and at Infima's 1.25 that is the foot of a "g". */
+.menu__link {
+  line-height: 1.5;
+}

@@ -50,6 +50,7 @@ const sidebars: SidebarsConfig = {
         'features/analytics',
         'features/achievements',
         'features/community',
+        'features/ai-and-speak',
         'features/themes',
         'features/reminders-and-notifications',
         'features/tours-and-walkthrough',

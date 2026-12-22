@@ -2,6 +2,7 @@
 id: intro
 title: HabitForge 文档：从这里开始了解
 description: 'HabitForge 官方文档。HabitForge 是一款把你的坚持画成绳子的习惯追踪器：你坚持的日子它会变粗，你停下的地方它会起毛，而已经完成的部分始终保留。'
+sidebar_label: HabitForge 文档
 sidebar_position: 1
 slug: /
 last_update:
