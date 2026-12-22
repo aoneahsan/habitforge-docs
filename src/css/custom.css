@@ -162,6 +162,7 @@
     min-height: 44px;
     align-items: center;
   }
+  .navbar [class*='colorModeToggle'],
   .navbar button[class*='toggleButton'] {
     width: 44px;
     height: 44px;
