@@ -18,7 +18,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "build": "node plugins/build-locales.mts && node seo/finish.mjs build docs && yarn seo:contract",
+    "build": "node plugins/build-locales.mts && node seo/finish.mjs build docs && node plugins/content-policy.mts build && yarn seo:contract",
     "seo:contract": "node plugins/seo-contract.mts",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
