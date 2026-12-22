@@ -35,7 +35,7 @@ keywords:
 | **Motion** | Animation, including turning it off. Your system's "reduce motion" setting is respected on its own. |
 | **Sound** | Short cues on a few actions, off by default. |
 
-Selections use visual card previews rather than dropdowns, so you can see each option before you choose it. A **Reset to defaults** option restores the original look.
+Selections use visual card previews rather than dropdowns, so you can see each option before you choose it. **Reset** restores the original look.
 
 ## Where your choices are saved {#where-your-choices-are-saved}
 

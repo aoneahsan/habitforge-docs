@@ -18,7 +18,7 @@ to open your habits, your keys or your connected apps.
 
 ## How do you turn it on? {#how-do-you-turn-it-on}
 
-1. Open **Settings → Security** and choose **Set up two-step sign-in**.
+1. Open **Settings → Security** and choose **Turn on two-step sign-in**.
 2. Scan the code with an authenticator app (Google Authenticator, 1Password, Authy or any TOTP app), or type the
    key it shows.
 3. Enter the six digits it gives you.
@@ -27,7 +27,7 @@ to open your habits, your keys or your connected apps.
 ## What are recovery codes for? {#what-are-recovery-codes-for}
 
 Each one signs you in once without your phone. HabitForge shows them when you turn two-step on and never again;
-**New codes** replaces the whole set. Keep them somewhere that is not the phone, such as a password manager. Using
+**Make new recovery codes** replaces the whole set. Keep them somewhere that is not the phone, such as a password manager. Using
 one emails you, so you know if it was not you.
 
 ## What does "Remember this browser" do? {#what-does-remember-this-browser-do}

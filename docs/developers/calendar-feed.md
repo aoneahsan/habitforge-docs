@@ -18,7 +18,7 @@ itself and can only be read.
 
 ## How do you subscribe? {#how-do-you-subscribe}
 
-1. Open **Settings → Other apps → Calendar feed** and choose **Make a calendar feed**.
+1. Open **Settings → Other apps → Calendar feed** and choose **Make a feed**.
 2. Copy its address.
 3. In Google Calendar choose **Other calendars → From URL**; in Outlook **Add calendar → Subscribe from web**; on
    Apple Calendar **File → New Calendar Subscription**. Paste the address.

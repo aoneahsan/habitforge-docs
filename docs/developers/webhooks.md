@@ -85,6 +85,6 @@ days of failing** without one delivery getting through. HabitForge emails you th
 
 ## How do you test, replay and pause? {#how-do-you-test-replay-and-pause}
 
-**Send a test event** posts `webhook.test` now. The **delivery log** lists every attempt with its status, the
+**Send a test event** posts `webhook.test` now. **Deliveries** lists every attempt with its status, the
 response code and when the next retry is due. **Send again** repeats a delivery with the same `webhook-id`.
 **Pause** stops sending until you resume.
