@@ -4,7 +4,7 @@ title: 从 Productive 搬到 HabitForge
 description: "从 Productive 搬到 HabitForge：模板和基于地点的提醒会留在原处。自己写下习惯，或让 AI 草拟；原来暂停的习惯在这里也可以继续暂停，历史照样保留。"
 sidebar_label: 从 Productive 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge
@@ -18,7 +18,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 # 从 Productive 搬到 HabitForge
 
-**Productive 提供习惯模板库、有引导的挑战，以及到达某个地点时触发的提醒。HabitForge 给你一条每日提醒，时间由你选择，习惯由你自己来写。**
+**Productive 提供习惯模板库、有引导的挑战，以及到达某个地点时触发的提醒。HabitForge 在你选择的时间提醒你，习惯由你自己来写。**
 
 ## 用模板，还是用自己的话 {#templates-or-your-own-words}
 
@@ -32,7 +32,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 2. **[用 Google 登录](../getting-started.md)。**
 3. **从名称开始写每个习惯。** 如果怀念模板，可以在新习惯中按下**用 AI 草拟**。它会根据名称填写回路；在你按下“保存”之前什么都不会保存，而且[每个字都可以更改](../features/ai-and-speak.md)。见[创建习惯](../habits/create.md)。
 4. **原来暂停的，继续暂停。** 你在 Productive 中暂停的习惯，在这里也可以暂停，并保留历史。见[管理习惯](../habits/manage.md)。
-5. **设定一个提醒时间。** 没有地点触发，所以选择你通常在那个地方的时刻。
+5. **给这个习惯设定提醒时间。** 没有地点触发，所以选择你通常在那个地方的时刻。
 6. **把有引导的挑战重新建成社区挑战。** 由你或好友在[社区](../features/community.md)中创建，没有人引导。
 7. **看绳子，而不是链条。** 每根绳子都[从一根细线开始](../habits/rope-strength.md)，坚持下去就会变粗。
 

@@ -4,7 +4,7 @@ title: Moving from Habitify to HabitForge
 description: "Moving from Habitify to HabitForge: watch, Mac and stacked reminders stay behind. Turn each stacked reminder into a written cue and Off mode into pause."
 sidebar_label: From Habitify
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: Ahsan Mahmood
 topics:
   - moving to habitforge
@@ -18,7 +18,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 # Moving from Habitify to HabitForge
 
-**Habitify runs on watch, phone, Mac and web, with reminders stacked on other habits, location reminders, Apple Health and Zapier. HabitForge runs on the web and Android, with one daily reminder.**
+**Habitify runs on watch, phone, Mac and web, with reminders stacked on other habits, location reminders, Apple Health and Zapier. HabitForge runs on the web and Android, with a daily reminder and one for each habit.**
 
 ## Every device, or two {#every-device-or-two}
 
@@ -33,7 +33,7 @@ Come over if three free habits is too few (the free plan here holds 30), or you 
 3. **Turn each stack into a cue.** “After I brush my teeth” goes in the **cue** field. It is a sentence you read; nothing fires when you get there. [Create a habit](../habits/create.md).
 4. **Use pause where you used Off mode.** [Manage habits](../habits/manage.md).
 5. **Move friend challenges and leaderboards to the [community](../features/community.md).** Your friends need their own accounts.
-6. **Pick one reminder time for the day,** since there is one.
+6. **Set a reminder on each habit that needs one,** at its own time.
 7. **Keep Habitify for a week.** Your rope [starts as a thread](../habits/rope-strength.md).
 
 Habitify’s pages also do not say whether a habit carries its cue, routine and reward, shows more than a streak number, or keeps the days before a miss, or whether it tracks habits you want to stop or has offline check-ins, AI help, a household plan, widgets or open source code, so those rows are left out of the table along with the export.
