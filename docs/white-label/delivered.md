@@ -20,7 +20,7 @@ keywords:
 
 ## The web app {#the-web-app}
 
-The whole of HabitForge in the browser, on the domain you choose (for example `habits.yourgym.com`): habits and check-ins, the rope, analytics, achievements, the community, challenges and the leaderboard. It installs to the home screen and works offline, as the main site does.
+The whole of HabitForge in the browser, on the domain you choose (for example `habits.yourgym.com`): habits and check-ins, the rope, analytics, achievements, the community, challenges and the leaderboard. It installs to the home screen. As on the main site, it needs a connection to open, and check-ins made while the connection is down are kept and sent when it returns.
 
 ## The mobile app {#the-mobile-app}
 
