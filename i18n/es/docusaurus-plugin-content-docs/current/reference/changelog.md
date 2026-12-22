@@ -5,7 +5,7 @@ description: "Lo nuevo en HabitForge, lo más reciente primero: plantillas con d
 sidebar_label: Registro de cambios
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-23
   author: Ahsan Mahmood
 topics:
   - registro de cambios
@@ -19,6 +19,12 @@ keywords:
 # Registro de cambios
 
 **Lo nuevo en HabitForge, lo más reciente primero.** Estas notas siguen las notas de versión de la app, así que lo que lees aquí coincide con lo que salió.
+
+## Web, 2026-12-23: Deshacer funciona con el panel de Speak abierto {#web--2026-12-23--undo-in-speak-works-again}
+
+Al guardar lo que sugirió Speak, aparece Deshacer durante diez segundos. Con el panel abierto, pulsarlo no hacía nada. Ahora quita esos registros y vuelve a abrir las tarjetas, para que las cambies y guardes otra vez. La app de Android lo tendrá en su próxima versión.
+
+Las repeticiones de visitas, que nos muestran dónde confunde una página, ahora solo se graban cuando no hay una sesión iniciada. Se detienen cuando inicias sesión.
 
 ## Web, 2026-12-22: HabitForge en diez idiomas {#web--2026-12-22--ten-languages}
 

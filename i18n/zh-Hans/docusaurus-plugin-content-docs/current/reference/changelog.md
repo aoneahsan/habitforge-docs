@@ -5,7 +5,7 @@ description: 'HabitForge 的新内容，最新的在前：按编号日子跟随�
 sidebar_label: 更新日志
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-23
   author: Ahsan Mahmood
 topics:
   - 更新日志
@@ -19,6 +19,12 @@ keywords:
 # 更新日志
 
 **HabitForge 的新内容，最新的在前。** 这些说明与应用的发布说明一致，所以你在这里读到的就是已经发布的内容。
+
+## 网页，2026-12-23：Speak 面板打开时，撤销可以用了 {#web--2026-12-23--undo-in-speak-works-again}
+
+保存 Speak 的建议后，会有十秒钟可以撤销。以前面板开着的时候，点它没有反应。现在它会移除那些记录，并重新打开卡片，你可以修改后再保存。Android 应用将在下一个版本中获得这项修复。
+
+访问回放能让我们看出页面在哪里让人困惑，现在只在未登录时记录，登录后就会停止。
 
 ## 网页，2026-12-22：HabitForge 有了十种语言 {#web--2026-12-22--ten-languages}
 

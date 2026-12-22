@@ -5,7 +5,7 @@ description: "Novidades do HabitForge, da mais recente para a mais antiga: model
 sidebar_label: Registro de mudanças
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-23
   author: Ahsan Mahmood
 topics:
   - registro de mudanças
@@ -19,6 +19,12 @@ keywords:
 # Registro de mudanças
 
 **O que há de novo no HabitForge, do mais recente para o mais antigo.** Estas notas repetem as notas de lançamento do app, então o que você lê aqui corresponde ao que foi lançado.
+
+## Web, 2026-12-23: Desfazer funciona com o painel do Speak aberto {#web--2026-12-23--undo-in-speak-works-again}
+
+Ao salvar o que o Speak sugeriu, a opção Desfazer aparece por dez segundos. Com o painel aberto, tocar nela não fazia nada. Agora ela remove esses registros e abre os cartões de novo, para você mudar e salvar outra vez. O app Android recebe isso na próxima versão.
+
+As reproduções de visitas, que nos mostram onde uma página confunde as pessoas, agora só são gravadas sem uma conta conectada. Elas param quando você entra.
 
 ## Web, 2026-12-22: HabitForge em dez idiomas {#web--2026-12-22--ten-languages}
 

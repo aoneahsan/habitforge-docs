@@ -5,7 +5,7 @@ description: 'What is new in HabitForge, latest first: templates for courses wit
 sidebar_label: Changelog
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-23
   author: Ahsan Mahmood
 topics:
   - changelog
@@ -19,6 +19,12 @@ keywords:
 # Changelog
 
 **What is new in HabitForge, latest first.** These notes mirror the app's release notes, so what you read here matches what shipped.
+
+## Web — 2026-12-23 — Undo works while the Speak sheet is open {#web--2026-12-23--undo-in-speak-works-again}
+
+Saving what Speak suggested shows an Undo for ten seconds. While the sheet was open, pressing it did nothing. It now takes those records back, and the cards open again so you can change them and save once more. The Android app gets this with its next release.
+
+Replays of visits, which show us where a page confuses people, are now recorded only when nobody is signed in. They stop when you sign in.
 
 ## Web — 2026-12-22 — HabitForge in ten languages {#web--2026-12-22--ten-languages}
 

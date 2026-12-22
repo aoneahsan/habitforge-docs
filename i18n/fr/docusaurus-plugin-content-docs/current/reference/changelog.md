@@ -5,7 +5,7 @@ description: "Les nouveautés de HabitForge, de la plus récente à la plus anci
 sidebar_label: "Journal des modifications"
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-23
   author: Ahsan Mahmood
 topics:
   - journal des modifications
@@ -19,6 +19,12 @@ keywords:
 # Journal des modifications
 
 **Les nouveautés de HabitForge, de la plus récente à la plus ancienne.** Ces notes reprennent les notes de version de l’application : ce que vous lisez ici correspond donc à ce qui est sorti.
+
+## Web, 2026-12-23 : Annuler fonctionne quand le panneau de Speak est ouvert {#web--2026-12-23--undo-in-speak-works-again}
+
+Quand vous enregistrez les suggestions de Speak, Annuler s’affiche pendant dix secondes. Tant que le panneau était ouvert, le bouton ne faisait rien. Il retire maintenant ces éléments et rouvre les cartes, pour que vous puissiez les modifier et enregistrer de nouveau. L’application Android aura cette correction dans sa prochaine version.
+
+Le déroulé des visites, qui nous montre où une page déroute, n’est maintenant enregistré que sans connexion à un compte. Il s’arrête quand vous vous connectez.
 
 ## Web, 2026-12-22 : HabitForge en dix langues {#web--2026-12-22--ten-languages}
 
