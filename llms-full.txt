@@ -2007,7 +2007,8 @@ too — there is no second place to look.
 ## Email
 
 HabitForge sends very little email: a welcome message, the occasional achievement, and a weekly digest
-carrying your own week. There are no marketing emails.
+carrying your own week. There are no marketing emails. The Weekly email switch in Settings controls the last
+two; emails about your account’s security and access keys always arrive.
 
 ## Turning it all off
 
@@ -2153,7 +2154,7 @@ HabitForge uses Google sign-in only. On the web this is a Google popup; on Andro
 
 - You land on the dashboard, ready to add a habit.
 
-Your habits, streaks and settings sync to that Google account, so signing in on another device restores everything, down to the ten appearance settings you chose.
+Your habits, streaks and settings sync to that Google account, so signing in on another device restores everything, down to the nine appearance settings you chose.
 
 ## Create your first habit
 
@@ -2354,7 +2355,7 @@ Early tiers come quickly so progress feels real in the first week; later tiers w
 
 - A level tile on the dashboard shows your points, current tier, and progress to the next.
 
-- A level badge appears on your profile and, if you join the community , on leaderboard rows.
+- A level badge appears on your profile and on your leaderboard row, unless you take yourself off it.
 
 ## Tips
 
@@ -2777,7 +2778,7 @@ The in-app pages are the source of truth. If anything here differs from them, fo
 
 - Notifications are optional. Push is off until you turn it on.
 
-- The community is opt-in. Nothing about you appears in the community unless you choose to participate, and you control your visibility.
+- A new profile starts visible. Anyone signed in can see it, and it is ranked on the leaderboard, until you change that in Settings → Privacy. You post, comment and join only if you choose to.
 
 ## Export and deletion
 
