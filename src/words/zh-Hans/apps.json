@@ -1,0 +1,19 @@
+{
+  "apps.title": "获取 HabitForge",
+  "apps.head.title": "获取 HabitForge：网页应用、Android、文档",
+  "apps.head.description": "HabitForge 发布的所有地方：任何浏览器中的网页应用、Google Play 上的 Android 应用和这份文档，说明各自的用途，并各附一个链接。",
+  "apps.lead": "你的习惯和连续天数在网页和手机上，这些指南就在旁边的标签页里。",
+  "apps.here": "你正在这里阅读",
+  "apps.web.name": "HabitForge 网页应用",
+  "apps.web.title": "在浏览器中",
+  "apps.web.text": "在任何电脑上勾选今天的习惯，查看连续天数，并计划这一周。",
+  "apps.web.cta": "打开 HabitForge",
+  "apps.android.name": "Google Play",
+  "apps.android.title": "在 Android 手机上",
+  "apps.android.text": "习惯一做完就勾选，提醒也会准时到达。",
+  "apps.android.cta": "从 Google Play 获取",
+  "apps.docs.name": "文档",
+  "apps.docs.title": "这份文档",
+  "apps.docs.text": "习惯、连续天数、提醒和社区怎样运作，各有一页说明。",
+  "apps.docs.cta": "阅读文档"
+}
