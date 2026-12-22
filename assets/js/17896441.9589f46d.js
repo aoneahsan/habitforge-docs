@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkhabitforge_docs)?globalThis.webpackChunkhabitforge_docs:globalThis.webpackChunkhabitforge_docs=[]).push([[8401],{7575(s,a,h){h.d(a,{A:()=>i});var r=h(1383),e=h(973);const c="pathname://";function i(s){const{href:a,children:h}=s;return a?.startsWith(c)?(0,e.jsx)("a",{href:a.slice(11),children:h}):(0,e.jsx)(r.A,{...s})}}}]);
