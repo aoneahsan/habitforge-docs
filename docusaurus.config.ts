@@ -87,7 +87,16 @@ const config: Config = {
     defaultLocale: 'en',
     locales: [...WRITTEN],
     localeConfigs: Object.fromEntries(
-      WRITTEN.map((locale) => [locale, { label: LOCALE_META[locale].label, direction: LOCALE_META[locale].dir, htmlLang: locale }]),
+      WRITTEN.map((locale) => [
+        locale,
+        {
+          label: LOCALE_META[locale].label,
+          direction: LOCALE_META[locale].dir,
+          htmlLang: locale,
+          // Stated, because a build of one language alone otherwise writes to the root and over English.
+          baseUrl: locale === 'en' ? BASE_URL : `${BASE_URL}${locale}/`,
+        },
+      ]),
     ),
   },
 
