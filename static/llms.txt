@@ -19,7 +19,7 @@ This file follows the [llmstxt.org](https://llmstxt.org) format and gives AI age
 - A ten-tier forge level (Spark → Forge Master) driven by points
 - Weekly analytics and charts
 - Achievements with a celebration moment and bonus points
-- An optional, opt-in community: feed, comments, challenges, friends, and a leaderboard, with report and block moderation
+- An optional community: feed, comments, challenges, friends, and a leaderboard, with report and block moderation. A new profile is visible to anyone signed in, and ranked, until its owner changes that in Settings
 - Light and dark themes plus a full theme customizer
 - Templates: follow a course or a routine by its numbered days, with items to tick on each; the first is a 180-day Arabic course
 - Installs as a Progressive Web App; it needs a connection to open, and check-ins made after the connection drops wait on the device and are sent when it returns

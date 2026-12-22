@@ -34,7 +34,7 @@ There is no iOS app yet. On an iPhone or iPad, use the web app in Safari and [ad
 2. Pick the Google account you want to use.
 3. You land on the dashboard, ready to add a habit.
 
-Your habits, streaks and settings sync to that Google account, so signing in on another device restores everything, down to the ten appearance settings you chose.
+Your habits, streaks and settings sync to that Google account, so signing in on another device restores everything, down to the nine appearance settings you chose.
 
 ## Create your first habit
 
