@@ -9,7 +9,7 @@
  * - `withLastmod` dates every sitemap URL from the docs' own `last_update.date` front matter (never git, never the
  *   build day). A page that lists others takes the newest date of what it lists, and an undated URL fails the build.
  */
-import { readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, realpathSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
@@ -331,7 +331,7 @@ export default function sitePages(context: LoadContext): Plugin {
           '@words': wordsDir(currentLocale()),
           '@script': join(context.siteDir, 'src', 'css', 'scripts', currentLocale()),
           // Hindi's search would carry a Thai dictionary: see the file.
-          [`${join(context.siteDir, 'node_modules', 'lunr-languages', 'wordcut.js')}$`]: join(context.siteDir, 'src', 'lib', 'noWordcut.ts'),
+          [`${realpathSync(join(context.siteDir, 'node_modules', 'lunr-languages', 'wordcut.js'))}$`]: join(context.siteDir, 'src', 'lib', 'noWordcut.ts'),
         },
       },
     }),
