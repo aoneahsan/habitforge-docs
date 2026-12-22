@@ -19,7 +19,7 @@ keywords:
 
 # Recordatorios y notificaciones
 
-**HabitForge tiene dos cosas distintas que te avisan: una campana dentro de la app, y recordatorios que lanza tu propio dispositivo.** Tú decides sobre las dos.
+**HabitForge tiene dos cosas distintas que te avisan: una campana dentro de la app, y recordatorios que lanza tu propio dispositivo.** Puedes desactivar cualquier recordatorio.
 
 ## La campana {#the-bell}
 

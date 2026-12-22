@@ -19,7 +19,7 @@ keywords:
 
 # Rappels et notifications
 
-**HabitForge a deux façons distinctes de vous prévenir : une cloche dans l’application, et des rappels que votre appareil affiche de lui-même.** Les deux ne tiennent qu’à vous.
+**HabitForge a deux façons distinctes de vous prévenir : une cloche dans l’application, et des rappels que votre appareil affiche de lui-même.** Tout rappel peut être désactivé.
 
 ## La cloche {#the-bell}
 

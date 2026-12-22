@@ -19,7 +19,7 @@ keywords:
 
 # Lembretes e notificações
 
-**O HabitForge tem duas coisas separadas que avisam você: um sino dentro do app e lembretes que o seu aparelho dispara por conta própria.** Quem decide sobre as duas é você.
+**O HabitForge tem duas coisas separadas que avisam você: um sino dentro do app e lembretes que o seu aparelho dispara por conta própria.** Qualquer lembrete pode ser desativado.
 
 ## O sino {#the-bell}
 

@@ -1,0 +1,19 @@
+{
+  "apps.title": "HabitForgeを使う",
+  "apps.head.title": "HabitForgeを使う：Web、Android",
+  "apps.head.description": "HabitForgeを使えるすべての場所です。ブラウザで開くWebアプリ、Google PlayのAndroidアプリ、このドキュメント。それぞれの用途とリンクを載せています。",
+  "apps.lead": "習慣と連続記録を、Webでもスマホでも。このガイドは、すぐ隣のタブに。",
+  "apps.here": "今読んでいます",
+  "apps.web.name": "HabitForge Webアプリ",
+  "apps.web.title": "ブラウザで",
+  "apps.web.text": "今日の分に印を付け、連続記録を確かめ、1週間の予定を立てる。どのパソコンでもできます。",
+  "apps.web.cta": "HabitForgeを開く",
+  "apps.android.name": "Google Play",
+  "apps.android.title": "Androidスマホで",
+  "apps.android.text": "終えたその場でチェックイン。リマインダーも時間どおりに届きます。",
+  "apps.android.cta": "Google Playで入手",
+  "apps.docs.name": "ドキュメント",
+  "apps.docs.title": "このドキュメント",
+  "apps.docs.text": "習慣、連続記録、リマインダー、コミュニティのしくみを、1ページずつ。",
+  "apps.docs.cta": "ドキュメントを読む"
+}

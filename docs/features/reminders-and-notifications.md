@@ -19,7 +19,7 @@ keywords:
 
 # Reminders and notifications
 
-**HabitForge has two separate things that tell you something: a bell inside the app, and reminders your device raises on its own.** Both are yours to turn off.
+**HabitForge has two separate things that tell you something: a bell inside the app, and reminders your device raises on its own.** Any reminder can be turned off.
 
 ## The bell {#the-bell}
 
