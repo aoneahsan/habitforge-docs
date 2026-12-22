@@ -123,3 +123,12 @@
   background: rgba(224, 217, 216, 0.05);
   border-inline-start-color: rgba(224, 217, 216, 0.42);
 }
+
+/* Below the full bar the theme lifts the search button out of the row and pins it to the end, over whatever stands
+   there. In the row, it stands after the globe. */
+@media (max-width: 996px) {
+  .navbar [class*='navbarSearchContainer'] {
+    position: static;
+    margin-inline-start: 0.5rem;
+  }
+}
