@@ -21,7 +21,7 @@ keywords:
 
 **HabitForge is a Progressive Web App (PWA), so you can install it to your home screen from the browser.** It needs a connection to open. If the connection drops while it is open, you can still check in.
 
-## Install from the browser
+## Install from the browser {#install-from-the-browser}
 
 - **Desktop (Chrome, Edge):** use the install icon in the address bar, or the browser menu's "Install HabitForge".
 - **Android:** the browser offers "Add to Home screen". The [native app](./android.md) is on [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge) as well.
@@ -29,7 +29,7 @@ keywords:
 
 Once installed, HabitForge opens in its own window like any other app.
 
-## When the connection drops
+## When the connection drops {#when-the-connection-drops}
 
 HabitForge covers the page with a short message, which counts any check-ins still waiting. Press **Carry on offline** to go back to what you were doing:
 
@@ -37,13 +37,13 @@ HabitForge covers the page with a short message, which counts any check-ins stil
 - **Everything else waits.** Friends, the community, the leaderboard, your export and your account need a connection, and so does a page you have not opened yet.
 - **The message leaves by itself** once you are back online.
 
-## Tips
+## Tips {#tips}
 
 - **Install it** so a home-screen tap is all it takes to check in.
 - **Open the page you will need while you still have a signal.**
 - **On iOS, add to home screen** for a full-window, app-like experience.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [The Android app](./android.md) — what the native app adds.
 - [Get started](../getting-started.md) — open the app and sign in.

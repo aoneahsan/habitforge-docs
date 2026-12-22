@@ -20,7 +20,7 @@ keywords:
 
 **HabitForge has twelve achievements, and each one adds a fixed number of points the moment it unlocks.** Four are about streak length, three about how many check-ins you have made in total, two about other people and three about how you keep your habits. Together they are worth 3,005 points. Forge Master, the top [level](../habits/levels-and-points.md), starts at 11,000, so achievements carry you a little over a quarter of the way there and check-ins do the rest.
 
-## All twelve
+## All twelve {#all-twelve}
 
 | Achievement | What unlocks it | Points | Rarity |
 |---|---|---|---|
@@ -39,7 +39,7 @@ keywords:
 
 The streak achievements look at your longest current streak on any one habit, so a single habit kept for a week unlocks Week Warrior even if others lapsed. A paused habit's streak does not count while it is paused. A streak that breaks later does not take an achievement back.
 
-## How they unlock
+## How they unlock {#how-they-unlock}
 
 1. You check in, and HabitForge checks your records against the twelve.
 2. When one is reached, it unlocks with a short celebration that names the points it added.
@@ -48,13 +48,13 @@ The streak achievements look at your longest current streak on any one habit, so
 
 There is nothing to switch on. Early Bird reads the clock on your own device at the moment you checked in. Check-ins from before HabitForge started recording that time do not count towards it either way.
 
-## What they do not do
+## What they do not do {#what-they-do-not-do}
 
 - **No achievement for a single day.** The smallest is ten check-ins, and the first streak one needs a full week.
 - **Nothing is hidden.** The twelve above are the whole list; there are no secret ones.
 - **Two need other people.** Social Butterfly and Challenge Accepted come from the [community](./community.md), which is optional. If you never add a friend, those two stay locked and nothing else changes.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [Levels and points](../habits/levels-and-points.md) — where the bonus points go.
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md) — how the streak behind four of the twelve is counted.

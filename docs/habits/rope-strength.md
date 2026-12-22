@@ -21,7 +21,7 @@ keywords:
 
 **The rope is HabitForge's way of showing how strong a habit is.** A brand-new habit is a thin thread; as you keep checking in, it thickens towards a chain. Slip, and it starts to fray. The rope is drawn with D3 and updates as you check in.
 
-## What it measures
+## What it measures {#what-it-measures}
 
 The rope's strength is a **deterministic, client-side calculation** — not a machine-learning model and not a prediction. It combines three things:
 
@@ -31,17 +31,17 @@ The rope's strength is a **deterministic, client-side calculation** — not a ma
 
 Because it is deterministic, the same inputs always produce the same rope. There is no hidden scoring and nothing is guessed about you.
 
-## Reading the rope
+## Reading the rope {#reading-the-rope}
 
 The rope moves through stages as it strengthens — roughly thread → string → rope → cable → chain. A thin, frayed strand means a habit that is new or recently interrupted; a thick, solid one means a habit you have held for a long time.
 
-## Tips
+## Tips {#tips}
 
 - **Watch the trend, not the day.** One missed day frays the rope a little; a pattern of misses is what thins it.
 - **Let the visual be the reminder.** For many habits the rope is a stronger cue than a notification.
 - **Rebuild beats restart.** After a slip, a few honest check-ins visibly repair the rope.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [Check-ins and streaks](./check-ins-and-streaks.md) — what feeds the rope.
 - [Levels and points](./levels-and-points.md) — the account-wide counterpart.

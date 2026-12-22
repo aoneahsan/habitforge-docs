@@ -1,17 +1,15 @@
 import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import { useQueryString } from '@docusaurus/theme-common';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import W from '@words/ecosystem.json';
 
 import { ProductLinks, ProductMark } from '@site/src/components/MoreFromZaions/ProductLinks';
-import { ECOSYSTEM, ECOSYSTEM_WORDS, productPath } from '@site/src/data/ecosystem';
-import { PERSON_ID } from '@site/src/data/publisherGraph';
+import { ECOSYSTEM } from '@site/src/data/ecosystem';
+import { PERSON_ID } from '@site/src/data/publisherIds';
+import { fill, useLocale } from '@site/src/i18n/words';
 import styles from './ecosystem.module.css';
-
-const TITLE = 'Products from Zaions, with one limit each';
-const DESCRIPTION =
-  `${ECOSYSTEM.length} other products by Ahsan Mahmood under the Zaions name, from Android apps to developer packages, each with its one plain limit and what to have ready.`;
-const SITE = 'https://habitforge-docs.aoneahsan.com';
 
 const VIEWS = ['grid', 'list', 'table'] as const;
 type View = (typeof VIEWS)[number];
@@ -20,13 +18,13 @@ const isView = (value: string): value is View => VIEWS.some((view) => view === v
 function Shown({ view }: { readonly view: View }): ReactNode {
   if (view === 'table') {
     return (
-      <div className={styles.scroller} tabIndex={0} role="region" aria-label={TITLE}>
+      <div className={styles.scroller} tabIndex={0} role="region" aria-label={W['eco.head.title']}>
         <table className={styles.table}>
           <thead>
             <tr>
-              <th scope="col">{ECOSYSTEM_WORDS.product}</th>
-              <th scope="col">{ECOSYSTEM_WORDS.limit}</th>
-              <th scope="col">{ECOSYSTEM_WORDS.links}</th>
+              <th scope="col">{W['eco.product']}</th>
+              <th scope="col">{W['eco.limit']}</th>
+              <th scope="col">{W['eco.links']}</th>
             </tr>
           </thead>
           <tbody>
@@ -63,38 +61,39 @@ export default function Ecosystem(): ReactNode {
   /* Empty in the built page, which is the cards. */
   const [asked, setAsked] = useQueryString('view');
   const view: View = isView(asked) ? asked : 'grid';
+  const locale = useLocale();
+  const { siteConfig } = useDocusaurusContext();
+  const title = W['eco.head.title'];
+  const description = fill(W['eco.head.description'], { count: ECOSYSTEM.length }, locale);
   const itemList = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: TITLE,
-    description: DESCRIPTION,
+    name: title,
+    description,
+    inLanguage: locale,
     author: { '@id': PERSON_ID },
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: ECOSYSTEM.map((product, index) => ({
         '@type': 'ListItem',
         position: index + 1,
-        url: `${SITE}${productPath(product.id)}`,
+        url: `${siteConfig.url}${siteConfig.baseUrl}ecosystem/${product.id}/`,
         name: product.name,
       })),
     },
   };
   return (
-    <Layout title={TITLE} description={DESCRIPTION}>
+    <Layout title={title} description={description}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(itemList)}</script>
       </Head>
       <main className="container margin-vert--xl">
-        <h1>Products from Zaions</h1>
-        <p className={styles.lead}>
-          Everything else Ahsan Mahmood builds and runs under the Zaions name: {ECOSYSTEM.length} products, from phone
-          apps to developer packages. Under each name is the one limit its own docs are plain about, so you know it
-          before you open the product.
-        </p>
-        <div role="group" aria-label={ECOSYSTEM_WORDS.views} className={styles.views}>
+        <h1>{W['eco.heading']}</h1>
+        <p className={styles.lead}>{fill(W['eco.lead'], { count: ECOSYSTEM.length }, locale)}</p>
+        <div role="group" aria-label={W['eco.views']} className={styles.views}>
           {VIEWS.map((name) => (
             <button key={name} type="button" aria-pressed={view === name} className={styles.view} onClick={() => setAsked(name === 'grid' ? '' : name)}>
-              {ECOSYSTEM_WORDS[name]}
+              {W[`eco.${name}`]}
             </button>
           ))}
         </div>

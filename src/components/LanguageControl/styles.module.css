@@ -1,0 +1,87 @@
+.bar,
+.foot {
+  position: relative;
+  display: inline-flex;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.foot .button {
+  padding-inline: 0.75rem;
+}
+
+.button:hover {
+  color: var(--ifm-color-primary);
+}
+.foot .button:hover {
+  color: #fff;
+}
+
+.button:focus-visible,
+.list a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
+/* Two columns of five, so the list is short enough to show whole on a phone lying on its side. */
+.list {
+  position: absolute;
+  z-index: var(--ifm-z-index-dropdown);
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  background: var(--ifm-background-surface-color, var(--ifm-background-color));
+  box-shadow: var(--ifm-global-shadow-md);
+}
+
+.list[hidden] {
+  display: none;
+}
+
+.bar .list {
+  inset-block-start: calc(100% + 0.35rem);
+  inset-inline-end: 0;
+}
+
+.foot .list {
+  inset-block-end: calc(100% + 0.35rem);
+  inset-inline-start: 0;
+}
+
+.list a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0.75rem;
+  border-radius: 7px;
+  color: var(--ifm-font-color-base);
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.list a:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.list a[aria-current] {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}

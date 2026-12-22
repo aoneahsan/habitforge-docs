@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **everyday shows a board of chains on the web, on your phone and in every new browser tab. HabitForge shows a rope per habit, on the web and Android, with no browser extension.**
 
-## The board in every tab
+## The board in every tab {#the-board-in-every-tab}
 
 If seeing your board each time you open a tab is what keeps you honest, or you want email reminders, stay. HabitForge has neither.
 
 If three free habits is not enough, the free plan here holds 30. You also get the cue and reward written next to each habit, a rope that frays where a chain breaks, and people in the room with you. The things we lack are in [what HabitForge does not do](./index.md#what-habitforge-does-not-do).
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **Write down what is on your board.** The pages we read do not mention an export.
 2. **[Sign in with Google](../getting-started.md).**
@@ -39,7 +39,7 @@ everyday’s pages also do not say whether a habit carries its cue, routine and 
 
 <Facts slug="everyday" hideNotStated />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [everyday beside HabitForge](https://habitforge.aoneahsan.com/compare/everyday).

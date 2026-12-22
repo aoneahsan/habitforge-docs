@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Habitify runs on watch, phone, Mac and web, with reminders stacked on other habits, location reminders, Apple Health and Zapier. HabitForge runs on the web and Android, with one daily reminder.**
 
-## Every device, or two
+## Every device, or two {#every-device-or-two}
 
 If you live on an Apple Watch, or you depend on Zapier or location reminders, stay.
 
 Come over if three free habits is too few (the free plan here holds 30), or you want cue, routine and reward on the habit itself, a rope that shows strength rather than a tick, and AI that drafts a habit or a weekly reflection when you ask. The gaps are listed in [what HabitForge does not do](./index.md#what-habitforge-does-not-do).
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **List your habits, and beside each, the habit its reminder is stacked on.** The pages we read do not mention an export.
 2. **[Sign in with Google](../getting-started.md).**
@@ -40,7 +40,7 @@ Habitify’s pages also do not say whether a habit carries its cue, routine and 
 
 <Facts slug="habitify" hideNotStated />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [Habitify beside HabitForge](https://habitforge.aoneahsan.com/compare/habitify).

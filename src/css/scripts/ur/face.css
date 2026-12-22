@@ -1,0 +1,18 @@
+@import '@fontsource-variable/noto-nastaliq-urdu/index.css';
+
+:root:lang(ur) {
+  --ifm-font-family-base: 'Inter', 'Noto Nastaliq Urdu Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Letters here join, or stand on their own: spacing them apart breaks the word. */
+:root:lang(ur) * {
+  letter-spacing: 0;
+}
+
+/* Nastaliq slopes down along the word, so its lines need the room. */
+:root:lang(ur) :is(body, p, li, dd, dt, td, th, a, button, summary) {
+  line-height: 2.1;
+}
+:root:lang(ur) :is(h1, h2, h3, h4) {
+  line-height: 1.9;
+}

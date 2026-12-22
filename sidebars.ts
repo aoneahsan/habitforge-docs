@@ -1,5 +1,9 @@
 import type { SidebarsConfig } from '@docusaurus/plugin-content-docs';
 
+import { currentLocale, nodeWords } from './src/i18n/node-words';
+
+const say = nodeWords(currentLocale());
+
 /**
  * Sidebar layout for the HabitForge docs.
  *
@@ -16,14 +20,13 @@ const sidebars: SidebarsConfig = {
     'getting-started',
     {
       type: 'category',
-      label: 'Habits',
+      label: say('nav.habits'),
       collapsed: false,
       link: {
         type: 'generated-index',
         slug: '/habits',
-        title: 'Habits: create, check in, read the rope',
-        description:
-          'Create a habit or start one from a template, check in, and read what the rope says: streaks, strength, points and levels, and how to pause or delete one.',
+        title: say('side.habits.title'),
+        description: say('side.habits.description'),
       },
       items: [
         'habits/create',
@@ -36,13 +39,12 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'Features',
+      label: say('foot.features'),
       link: {
         type: 'generated-index',
         slug: '/features',
-        title: 'HabitForge features beyond the check-in',
-        description:
-          'What HabitForge does beyond the daily check-in: analytics, achievements, the community, themes, reminders, AI and Speak, and the page tours.',
+        title: say('side.features.title'),
+        description: say('side.features.description'),
       },
       items: [
         'features/analytics',
@@ -55,12 +57,11 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'Apps & offline',
+      label: say('foot.apps'),
       link: {
         type: 'generated-index',
         slug: '/apps',
-        description:
-          'Run HabitForge as a web app that installs to your home screen and keeps check-ins when the connection drops, or as the Android app on Google Play.',
+        description: say('side.apps.description'),
       },
       items: [
         'apps/install-and-offline',
@@ -69,7 +70,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'Moving to HabitForge',
+      label: say('side.moving'),
       link: { type: 'doc', id: 'compare/index' },
       items: [
         'compare/habitica',
@@ -88,7 +89,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'White-label & licensing',
+      label: say('side.licensing'),
       link: { type: 'doc', id: 'white-label/index' },
       items: [
         'white-label/delivered',
@@ -100,7 +101,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'Developers',
+      label: say('side.developers'),
       link: { type: 'doc', id: 'developers/index' },
       items: [
         'developers/authentication',
@@ -114,13 +115,12 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'Reference',
+      label: say('side.reference'),
       link: {
         type: 'generated-index',
         slug: '/reference',
-        title: 'HabitForge reference: changes, terms, help',
-        description:
-          'The HabitForge changelog, a plain summary of the privacy policy and the terms of service, and where to get help when a check-in, streak or plan looks wrong.',
+        title: say('side.reference.title'),
+        description: say('side.reference.description'),
       },
       items: [
         'reference/changelog',

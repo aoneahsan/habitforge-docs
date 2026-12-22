@@ -18,19 +18,19 @@ keywords:
 
 **A licence covers the platforms you pay for, run by us under your name.** HabitForge ships two platforms today: the web app and the Android app. There is no browser extension, so there is none to license.
 
-## The web app
+## The web app {#the-web-app}
 
 The whole of HabitForge in the browser, on the domain you choose (for example `habits.yourgym.com`): habits and check-ins, the rope, analytics, achievements, the community, challenges and the leaderboard. It installs to the home screen and works offline, as the main site does.
 
-## The mobile app
+## The mobile app {#the-mobile-app}
 
 An Android build under your name and icon, published through a Google Play developer account in your name. iOS is part of the same platform and is delivered once you provide or fund an Apple developer account; until then your iPhone and iPad members use the web app.
 
-## What stays with us
+## What stays with us {#what-stays-with-us}
 
 The source code, the hosting and the release process. We deploy each HabitForge release to your copy for as long as your [updates](./updates.md) run. Your domain, your Play account and any paid service you choose stay in your name, and their costs are yours.
 
-## A buyout
+## A buyout {#a-buyout}
 
 A buyout hands over the source code of every repository that builds the platforms HabitForge ships:
 

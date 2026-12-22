@@ -1,15 +1,8 @@
 import type { ReactNode } from 'react';
-import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
+import W from '@words/home.json';
 import styles from './styles.module.css';
-
-type FeatureItem = {
-  title: string;
-  description: ReactNode;
-  href: string;
-  icon: ReactNode;
-};
 
 /**
  * 🔴 Every icon paints with `currentColor`. The colour comes from
@@ -87,97 +80,28 @@ const DevicesIcon = (
   </svg>
 );
 
-const FEATURES: FeatureItem[] = [
-  {
-    title: 'Your consistency, drawn as a rope',
-    icon: RopeIcon,
-    href: '/docs/habits/rope-strength',
-    description: (
-      <>
-        Each habit is drawn as a rope that thickens from a thin thread towards a
-        chain as you keep showing up, and frays where you stopped. A deterministic
-        picture, not a prediction.
-      </>
-    ),
-  },
-  {
-    title: 'Check in, build a streak',
-    icon: CheckDayIcon,
-    href: '/docs/habits/check-ins-and-streaks',
-    description: (
-      <>
-        Mark a habit done on each day it is due. Consecutive check-ins build a streak
-        and earn points, around the cue → routine → reward loop.
-      </>
-    ),
-  },
-  {
-    title: 'Points, levels and achievements',
-    icon: MedalIcon,
-    href: '/docs/habits/levels-and-points',
-    description: (
-      <>
-        Showing up earns points, and points earn ten levels from Spark to Forge
-        Master. Milestones unlock achievements, and each one is worth points.
-      </>
-    ),
-  },
-  {
-    title: 'Read your week',
-    icon: ChartIcon,
-    href: '/docs/features/analytics',
-    description: (
-      <>
-        Weekly analytics turn your check-in history into charts, so you can see which
-        habits are holding and where consistency is slipping.
-      </>
-    ),
-  },
-  {
-    title: 'The community, and who sees you',
-    icon: PeopleIcon,
-    href: '/docs/features/community',
-    description: (
-      <>
-        Post to a board, add friends, and join challenges scored against a target. A
-        new profile is public and on the leaderboard until you change one switch and
-        one separate choice. Neither is opt-in.
-      </>
-    ),
-  },
-  {
-    title: 'On the web and on Android',
-    icon: DevicesIcon,
-    href: '/docs/apps/android',
-    description: (
-      <>
-        Use it in any browser, or add the web app to your home screen. If the
-        connection drops, check-ins wait on your device and go up when it
-        returns. The Android app is on Google Play.
-      </>
-    ),
-  },
-];
-
-function Feature({ title, description, icon, href }: FeatureItem): ReactNode {
-  return (
-    <div className={clsx('col col--4')}>
-      <Link to={href} className={styles.featureCard}>
-        <div>{icon}</div>
-        <Heading as="h2">{title}</Heading>
-        <p>{description}</p>
-      </Link>
-    </div>
-  );
-}
+const FEATURES = [
+  { id: 'rope', icon: RopeIcon, href: '/docs/habits/rope-strength' },
+  { id: 'streak', icon: CheckDayIcon, href: '/docs/habits/check-ins-and-streaks' },
+  { id: 'levels', icon: MedalIcon, href: '/docs/habits/levels-and-points' },
+  { id: 'week', icon: ChartIcon, href: '/docs/features/analytics' },
+  { id: 'community', icon: PeopleIcon, href: '/docs/features/community' },
+  { id: 'devices', icon: DevicesIcon, href: '/docs/apps/android' },
+] as const;
 
 export default function HomepageFeatures(): ReactNode {
   return (
     <section className={styles.features}>
       <div className="container">
         <div className="row">
-          {FEATURES.map((f) => (
-            <Feature key={f.title} {...f} />
+          {FEATURES.map(({ id, icon, href }) => (
+            <div key={id} className="col col--4">
+              <Link to={href} className={styles.featureCard}>
+                <div>{icon}</div>
+                <Heading as="h2">{W[`home.feature.${id}.title`]}</Heading>
+                <p>{W[`home.feature.${id}.body`]}</p>
+              </Link>
+            </div>
           ))}
         </div>
       </div>

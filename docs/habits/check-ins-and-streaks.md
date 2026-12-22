@@ -21,7 +21,7 @@ keywords:
 
 **A check-in is how you tell HabitForge you did a habit.** Each day a habit is due, you mark it done from the dashboard. Consecutive check-ins build a **streak**, and every check-in adds **points**.
 
-## How it works
+## How it works {#how-it-works}
 
 1. Open the dashboard. Habits due today sit at the top with a check button.
 2. Tap the button to check in for that habit.
@@ -30,7 +30,7 @@ keywords:
 
 Streaks count consecutive on-schedule days, so a habit scheduled for weekdays is not broken by skipping a weekend it was not due.
 
-## Your longest streak is kept
+## Your longest streak is kept {#your-longest-streak-is-kept}
 
 A broken streak resets the one you are running. It does **not** erase the longest one you have ever reached —
 that is kept separately and shown on your dashboard and on the leaderboard.
@@ -38,17 +38,17 @@ that is kept separately and shown on your dashboard and on the leaderboard.
 It only ever goes up. Missing a day costs you the current run and nothing else, which is the point: the
 number that says what you are capable of should not be deleted by one bad week.
 
-## Points and level
+## Points and level {#points-and-level}
 
 Check-ins earn points that accumulate across all your habits. Points raise your forge **level** through ten tiers — see [Levels and points](./levels-and-points.md).
 
-## Tips
+## Tips {#tips}
 
 - **Check in at the same time each day.** A fixed moment (right after your cue) makes the check-in itself a habit.
 - **Do not backfill dishonestly.** The rope is only useful when it reflects what really happened.
 - **A reset is not a failure.** Streaks are meant to restart; the level and total points you have earned stay with you.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [Rope strength](./rope-strength.md) — the picture behind the streak.
 - [Levels and points](./levels-and-points.md) — how points become a level.

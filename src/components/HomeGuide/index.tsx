@@ -1,23 +1,35 @@
 import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
-import Link from '@docusaurus/Link';
+import W from '@words/home.json';
 
-import { FAQ, GUIDE_UPDATED, INTRO, POPULAR, START_HERE, plain } from './content';
+import { longDate, plain, Rich, useLocale } from '@site/src/i18n/words';
 import ReferenceSections from './ReferenceSections';
-import { Runs } from './Runs';
 import styles from './styles.module.css';
 
-const UPDATED_TEXT = new Date(`${GUIDE_UPDATED}T00:00:00Z`).toLocaleDateString('en-GB', {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-  timeZone: 'UTC',
-});
+/** The day this page's words last changed. */
+const GUIDE_UPDATED = '2026-12-21';
+
+const FAQ = ([1, 2, 3, 4, 5] as const).map((n) => ({ question: W[`home.faq.${n}.question`], answer: W[`home.faq.${n}`] }));
+const START = ['getting-started', 'create', 'check-ins-and-streaks', 'rope-strength'] as const;
+const POPULAR = ['levels-and-points', 'achievements', 'manage', 'templates', 'analytics', 'community', 'reminders-and-notifications', 'ai-and-speak', 'themes', 'install-and-offline', 'android', 'developers'] as const;
+
+/** "Last updated 21 December 2026 · Written by …", its date in a `<time>`. */
+function Updated(): ReactNode {
+  const locale = useLocale();
+  const [before = '', after = ''] = W['home.updated'].split('{date}');
+  return (
+    <p className={styles.updated}>
+      <Rich>{before}</Rich>
+      <time dateTime={GUIDE_UPDATED}>{longDate(GUIDE_UPDATED, locale)}</time>
+      <Rich>{after}</Rich>
+    </p>
+  );
+}
 
 /**
  * The docs home below the feature cards: what these pages explain, where to start, the guides people open most, the
  * long reference half (`ReferenceSections.tsx`), and the questions about the docs themselves, with FAQPage data built
- * from the same answers.
+ * from the same answers. Every word is in `src/words/<locale>/home.json`.
  */
 export default function HomeGuide(): ReactNode {
   const faqPage = {
@@ -35,44 +47,41 @@ export default function HomeGuide(): ReactNode {
         <script type="application/ld+json">{JSON.stringify(faqPage)}</script>
       </Head>
       <section className={`${styles.section} ${styles.intro}`}>
-        <h2 id="what-these-pages-explain">What these pages explain</h2>
+        <h2 id="what-these-pages-explain">{W['home.explain.heading']}</h2>
         <div className={styles.measure}>
-          {INTRO.map((runs, index) => (
-            <p key={String(index)}><Runs runs={runs} /></p>
+          {([1, 2, 3] as const).map((n) => (
+            <p key={n}><Rich>{W[`home.explain.${n}`]}</Rich></p>
           ))}
         </div>
       </section>
       <section className={styles.section}>
-        <h2 id="start-here">Start here</h2>
+        <h2 id="start-here">{W['home.start.heading']}</h2>
         <ol className={`${styles.steps} ${styles.measure}`}>
-          {START_HERE.map((step) => (
-            <li key={step.to}><Link to={step.to}>{step.label}</Link>: {step.line}</li>
+          {START.map((page) => (
+            <li key={page}><Rich>{W[`home.start.${page}`]}</Rich></li>
           ))}
         </ol>
       </section>
       <section className={styles.section}>
-        <h2 id="popular-guides">Popular guides</h2>
+        <h2 id="popular-guides">{W['home.popular.heading']}</h2>
         <ul className={styles.guides}>
-          {POPULAR.map((guide) => (
-            <li key={guide.to}><Link to={guide.to}>{guide.label}</Link>: {guide.line}</li>
+          {POPULAR.map((page) => (
+            <li key={page}><Rich>{W[`home.popular.${page}`]}</Rich></li>
           ))}
         </ul>
       </section>
       <ReferenceSections />
       <section className={styles.section}>
-        <h2 id="faq">Questions about these docs</h2>
+        <h2 id="faq">{W['home.faq.heading']}</h2>
         <div className={styles.faq}>
           {FAQ.map(({ question, answer }) => (
             <div key={question}>
               <h3>{question}</h3>
-              <p><Runs runs={answer} /></p>
+              <p><Rich>{answer}</Rich></p>
             </div>
           ))}
         </div>
-        <p className={styles.updated}>
-          Last updated <time dateTime={GUIDE_UPDATED}>{UPDATED_TEXT}</time> · Written by{' '}
-          <Link href="https://aoneahsan.com/">Ahsan Mahmood</Link> under the Zaions name
-        </p>
+        <Updated />
       </section>
     </div>
   );

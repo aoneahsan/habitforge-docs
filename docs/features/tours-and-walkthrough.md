@@ -20,7 +20,7 @@ keywords:
 
 **HabitForge shows you around in two ways: a short tour of the page you are on, and one page that explains the whole app in six steps.** Both are there whenever you want them, and neither starts by itself.
 
-## The page tour
+## The page tour {#the-page-tour}
 
 Nine pages have a tour: the landing page, Today, Habits, New habit, Analytics, Achievements, Community, Settings and Plans.
 
@@ -31,7 +31,7 @@ Nine pages have a tour: the landing page, Today, Habits, New habit, Analytics, A
 
 On a phone the step card sits at the bottom of the screen, and the part of the page it explains is scrolled into view.
 
-## How HabitForge works
+## How HabitForge works {#how-habitforge-works}
 
 [How HabitForge works](https://habitforge.aoneahsan.com/how-habitforge-works) is the whole app in six steps, one real screen each:
 

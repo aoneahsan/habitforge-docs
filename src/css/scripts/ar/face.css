@@ -1,0 +1,15 @@
+@import '@fontsource-variable/noto-sans-arabic/index.css';
+
+:root:lang(ar) {
+  --ifm-font-family-base: 'Inter', 'Noto Sans Arabic Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Letters here join, or stand on their own: spacing them apart breaks the word. */
+:root:lang(ar) * {
+  letter-spacing: 0;
+}
+
+/* Room for the marks above and below the line. */
+:root:lang(ar) :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+}

@@ -24,14 +24,14 @@ A licence is not the source code. It is a hosted copy that we deploy and run. Th
 
 Prices and the total for the platforms you pick are on [the white-label pricing page](https://habitforge.aoneahsan.com/white-label/pricing). This section explains what you get, in what order, and how to check a licence.
 
-## Two ways to pay
+## Two ways to pay {#two-ways-to-pay}
 
 - **A licence**, priced per platform: the web app, the Android and iOS app, or both. Two platforms together cost less than two bought apart. We may license HabitForge to other buyers until somebody buys it outright.
 - **A buyout**: every repository that builds HabitForge handed over, with six months of updates. After that we sell it to nobody else, and a 7% royalty on its gross revenue is paid to us quarterly for as long as it earns.
 
 Changes made only for your copy are [custom work](https://habitforge.aoneahsan.com/white-label/custom-work), quoted and paid separately.
 
-## In this section
+## In this section {#in-this-section}
 
 - [What is delivered](./delivered.md): what each platform includes, and what a buyout hands over.
 - [Setting up your copy](./setup.md): the steps from payment to your copy going live.

@@ -113,7 +113,7 @@
 .hf-not-this {
   border: 1px solid rgba(18, 12, 10, 0.16);
   background: rgba(18, 12, 10, 0.04);
-  border-left: 3px solid rgba(18, 12, 10, 0.38);
+  border-inline-start: 3px solid rgba(18, 12, 10, 0.38);
   padding: 0.85rem 1rem;
   border-radius: 10px;
   margin: 1rem 0;
@@ -121,5 +121,5 @@
 [data-theme='dark'] .hf-not-this {
   border-color: rgba(224, 217, 216, 0.18);
   background: rgba(224, 217, 216, 0.05);
-  border-left-color: rgba(224, 217, 216, 0.42);
+  border-inline-start-color: rgba(224, 217, 216, 0.42);
 }

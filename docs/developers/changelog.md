@@ -17,7 +17,7 @@ Every change to the API, the MCP connection, webhooks and the calendar feed, new
 part of its address, `/v1`; the [OpenAPI file](./api.md#where-is-the-full-reference) always describes the version
 it sits under.
 
-## 20 November 2026
+## 20 November 2026 {#20-november-2026}
 
 - Access keys under Settings → Other apps, the `/v1` API with its OpenAPI file, the MCP connection for AI
   assistants, webhooks for habits, check-ins, pauses and achievements, the calendar feed of habit days and

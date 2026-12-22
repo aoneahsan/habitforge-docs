@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Productive gives you a library of habit templates, guided challenges and reminders that fire when you reach a place. HabitForge gives you one daily reminder at a time you choose, and you write the habits yourself.**
 
-## Templates or your own words
+## Templates or your own words {#templates-or-your-own-words}
 
 If you rely on templates, or on a reminder that goes off when you arrive at the gym, stay. HabitForge has neither.
 
 Come over if the week-long trial left you wanting a plan that stays free, a web app, and a rope that keeps what you kept where a chain counts from the last miss. [What HabitForge does not do](./index.md#what-habitforge-does-not-do) has the rest.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **Write down the habits you still do.** Productive’s pages do not mention an export.
 2. **[Sign in with Google](../getting-started.md).**
@@ -40,7 +40,7 @@ Productive’s pages also do not say whether a habit carries its cue, routine an
 
 <Facts slug="productive" hideNotStated />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [Productive beside HabitForge](https://habitforge.aoneahsan.com/compare/productive).

@@ -21,13 +21,13 @@ topics:
 
 It runs as a web app and as an [Android app on Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge). There is no iOS build and no browser extension.
 
-## Where to start
+## Where to start {#where-to-start}
 
 - **New here?** [Get started](./getting-started.md) covers opening the app and signing in.
 - **Building your first habit?** [Create a habit](./habits/create.md) walks through the form, then [check-ins and streaks](./habits/check-ins-and-streaks.md).
 - **Curious about the rope?** [Rope strength](./habits/rope-strength.md) explains the meter.
 
-## What HabitForge does
+## What HabitForge does {#what-habitforge-does}
 
 - **Track habits** you want to build, break or maintain, around the [cue → routine → reward](./habits/create.md) loop.
 - **Check in daily** for streaks and points, and climb ten [levels](./habits/levels-and-points.md) from Spark to Forge Master.
@@ -37,7 +37,7 @@ It runs as a web app and as an [Android app on Google Play](https://play.google.
 - **Follow a course** day by day with a [template](./habits/templates.md), from day 1 or from wherever you have reached.
 - **Keep checking in when the connection drops** — check-ins wait on your device and go up when it returns.
 
-## About this site
+## About this site {#about-this-site}
 
 - **Open the app:** [habitforge.aoneahsan.com](https://habitforge.aoneahsan.com)
 - **Docs source:** [github.com/aoneahsan/habitforge-docs](https://github.com/aoneahsan/habitforge-docs)

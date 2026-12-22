@@ -16,7 +16,7 @@ topics:
 **A calendar feed puts your habit days and challenge dates in the calendar you already look at.** It updates by
 itself and can only be read.
 
-## How do you subscribe?
+## How do you subscribe? {#how-do-you-subscribe}
 
 1. Open **Settings → Other apps → Calendar feed** and choose **Make a calendar feed**.
 2. Copy its address.
@@ -25,17 +25,17 @@ itself and can only be read.
 
 Calendar apps fetch a feed on their own schedule, often every few hours, so a change can take a while to appear.
 
-## What is in it?
+## What is in it? {#what-is-in-it}
 
 Each active habit on the days it is due, from a week back to eight weeks ahead, at its reminder time, and the
 first and last day of each challenge you have joined. Paused habits drop out while the pause is open.
 
-## Is the address a secret?
+## Is the address a secret? {#is-the-address-a-secret}
 
 Yes. Anyone with it can read the feed, so treat it like a key: it carries its own `hf_cal_` token, which only reads
 this one feed. You can see the address again under the [ten-minute rule](./authentication.md#can-you-see-a-key-again).
 
-## How do you stop a feed?
+## How do you stop a feed? {#how-do-you-stop-a-feed}
 
 **Remove** it under Settings → Other apps. The address stops working at once and your calendar app shows the
 calendar as empty or unreachable.

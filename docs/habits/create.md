@@ -20,7 +20,7 @@ keywords:
 
 **A habit in HabitForge is something you want to build, break, or maintain, tracked on a schedule you choose.** Creating one is a single form: give it a name and a schedule, and optionally describe the behaviour using the habit-loop fields.
 
-## The basics
+## The basics {#the-basics}
 
 - **Name** — what the habit is, in plain words. "Drink water after waking" is clearer than "Be healthy".
 - **Category** — used to group and colour your habits.
@@ -31,7 +31,7 @@ That is enough to save. The habit appears on your dashboard, ready for its first
 
 Following a course, a book or a routine that says what to do on each day? [Start from a template](./templates.md) and the habit brings its numbered days with it.
 
-## The habit loop
+## The habit loop {#the-habit-loop}
 
 HabitForge is built around the cue → routine → reward loop from Charles Duhigg's *The Power of Habit*, extended with two more fields:
 
@@ -43,13 +43,13 @@ HabitForge is built around the cue → routine → reward loop from Charles Duhi
 
 These fields are optional, but filling in a concrete **cue** and **reward** tends to keep a habit alive longer than the name alone.
 
-## Tips
+## Tips {#tips}
 
 - **Start small.** Two habits done daily beat ten done once.
 - **Write the cue as an "after".** Anchoring a habit to an existing routine gives it a reliable trigger.
 - **Phrase the reward as identity.** "I am someone who finishes what they start" is more durable than "get fit".
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [Check-ins and streaks](./check-ins-and-streaks.md) — how showing up builds a streak.
 - [Rope strength](./rope-strength.md) — what the strength meter shows.

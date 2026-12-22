@@ -92,6 +92,9 @@ export function visibleParts(html: string): Visible {
   return out;
 }
 
+/** One language's words by key, with the language's code. */
+export type PageWords = ((key: string) => string) & {readonly locale: string};
+
 type Node = Record<string, unknown>;
 const isNode = (value: unknown): value is Node => typeof value === 'object' && value !== null && !Array.isArray(value);
 const nodeList = (value: unknown): Node[] => (Array.isArray(value) ? value.filter(isNode) : []);
@@ -108,9 +111,10 @@ const textOf = (value: unknown): string => (typeof value === 'string' ? value : 
  * @param html - the page
  * @param file - its path relative to the output folder (`index.html`, `ecosystem/index.html` …)
  * @param pricingMd - `static/pricing.md`, whose plan prices every offer must carry
+ * @param words - the page's language, from `src/words/<locale>`
  * @returns the problems found
  */
-export function bodyProblems(html: string, file: string, pricingMd: string): string[] {
+export function bodyProblems(html: string, file: string, pricingMd: string, words: PageWords): string[] {
   const problems: string[] = [];
   const blocks: unknown[] = [];
   for (const [, json] of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
@@ -133,30 +137,34 @@ export function bodyProblems(html: string, file: string, pricingMd: string): str
   if (JSON.stringify(blocks).includes('SearchAction')) problems.push('declares a SearchAction');
 
   const visible = visibleParts(html);
-  const band = visible.headings.some((heading) => heading.level === 2 && heading.text === 'More from Zaions');
+  const [before = '', after = ''] = words('eco.visit').split('{name}');
+  const isVisit = (text: string): boolean => text.startsWith(before) && text.endsWith(after);
+  const band = visible.headings.some((heading) => heading.level === 2 && heading.text === words('eco.title'));
   if (file === 'ecosystem/index.html') {
     if (band) problems.push('the band repeats on its own list page');
-    if (visible.links.filter((link) => link.text.startsWith('Visit ')).length < 20) problems.push('lists fewer than every showcase product');
-    if (visible.links.some((link) => link.href.includes('habitforge.aoneahsan.com') && link.text.startsWith('Visit '))) problems.push('lists HabitForge itself');
+    if (visible.links.filter((link) => isVisit(link.text)).length < 20) problems.push('lists fewer than every showcase product');
+    if (visible.links.some((link) => link.href.includes('habitforge.aoneahsan.com') && isVisit(link.text))) problems.push('lists HabitForge itself');
   } else if (!band) problems.push('no visible "More from Zaions" band above the footer');
   const at = html.lastIndexOf('<footer');
   const footer = visibleParts(at < 0 ? '' : html.slice(at, html.lastIndexOf('</footer>') + 9));
   if (!footer.links.some((link) => link.href === PROJECT_PAGE && link.text !== '')) problems.push(`footer has no visible link to ${PROJECT_PAGE}`);
   if (/<a[^>]+href="https:\/\/(?:[\w-]+\.)*(?:aoneahsan|zaions)\.com[^>]+nofollow/.test(html)) problems.push('one of our own links is nofollow');
-  if (file === 'index.html') problems.push(...homeProblems(html, visible, nodes));
+  if (file === 'index.html') problems.push(...homeProblems(html, visible, nodes, words));
   return problems.map((problem) => `${file}: ${problem}`);
 }
 
-function homeProblems(html: string, visible: Visible, nodes: Node[]): string[] {
+function homeProblems(html: string, visible: Visible, nodes: Node[], words: PageWords): string[] {
   const problems: string[] = [];
   const main = visibleParts(html.slice(html.indexOf('<main'), html.lastIndexOf('</main>')));
-  const words = main.text.split(' ').filter((word) => /[A-Za-z0-9]/.test(word)).length;
-  if (words < 500) problems.push(`home has ${words} visible words in <main>, under 500`);
+  /* Chinese and Japanese put no spaces between words, so words are counted the way each language splits them. */
+  const total = [...new Intl.Segmenter(words.locale, {granularity: 'word'}).segment(main.text)].filter((part) => part.isWordLike).length;
+  if (total < 500) problems.push(`home has ${total} visible words in <main>, under 500`);
+  const [start, popular] = [words('home.start.heading'), words('home.popular.heading')];
   const count = (heading: string): number => main.items.filter((item) => item.section === heading).length;
-  if (count('Start here') < 3 || count('Start here') > 5) problems.push(`home "Start here" has ${count('Start here')} steps, not 3 to 5`);
-  if (count('Popular guides') < 8 || count('Popular guides') > 12) problems.push(`home "Popular guides" has ${count('Popular guides')} entries, not 8 to 12`);
+  if (count(start) < 3 || count(start) > 5) problems.push(`home "Start here" has ${count(start)} steps, not 3 to 5`);
+  if (count(popular) < 8 || count(popular) > 12) problems.push(`home "Popular guides" has ${count(popular)} entries, not 8 to 12`);
   if (!main.times.some((value) => /^\d{4}-\d{2}-\d{2}$/.test(value))) problems.push('home has no visible <time datetime>');
-  if (!visible.links.some((link) => link.href === 'https://habitforge.aoneahsan.com/pricing')) problems.push('home has no visible link to the app\'s /pricing');
+  if (!visible.links.some((link) => link.href === `https://habitforge.aoneahsan.com${words.locale === 'en' ? '' : `/${words.locale}`}/pricing`)) problems.push('home has no visible link to the app\'s /pricing');
   if (!visible.links.some((link) => link.href.startsWith('https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge'))) problems.push('home has no visible download link');
   if (!visible.links.some((link) => /^https:\/\/aoneahsan\.com\/?$/.test(link.href) && link.text === 'Ahsan Mahmood')) problems.push('home has no visible "Ahsan Mahmood" link to aoneahsan.com');
   const faq = nodes.find((node) => node['@type'] === 'FAQPage');

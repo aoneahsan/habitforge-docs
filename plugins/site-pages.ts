@@ -15,7 +15,10 @@ import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-do
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 import { blogFeedItems, isBlogContent, isDocsContent, siteFeedItems } from '../src/plugins/discoveryFeed';
 import { ABOUT_UPDATED } from '../src/data/aboutDeveloper';
-import { ECOSYSTEM_PAGES, ECOSYSTEM_PAGES_CHECKED } from '../src/data/ecosystemPages';
+import roster from '../src/data/ecosystem.json';
+import { ECOSYSTEM_PAGES_CHECKED } from '../src/data/ecosystemPages';
+import { LOCALES } from '../src/i18n/locales';
+import { currentLocale, nodeWords, WRITTEN, wordsDir } from '../src/i18n/node-words';
 import { APPS_LASTMOD } from '../src/data/platforms';
 
 /**
@@ -69,6 +72,9 @@ type DocsVersion = DocsContent['loadedVersions'][number];
 type DocMetadata = DocsVersion['docs'][number];
 type SidebarItem = DocsVersion['sidebars'][string][number];
 type SidebarCategory = Extract<SidebarItem, { type: 'category' }>;
+
+/** Every product with a page here. */
+const PRODUCTS: readonly string[] = roster.products.map((product) => product.id);
 
 const DOCS_PLUGIN = 'docusaurus-plugin-content-docs';
 
@@ -168,25 +174,26 @@ function blogGroup(allContent: AllContent): SiteGroup[] {
   if (!isBlogContent(blog)) throw new Error('site-pages: blog plugin returned invalid content');
   const index: SitePage = { permalink: `${siteBase}/blog`, title: blog.blogTitle, description: blog.blogDescription, tags: [] };
   const pages = posts.map((post) => ({ permalink: post.permalink, title: post.title, description: post.description, tags: [] }));
-  return [{ kind: 'category', key: index.permalink, label: 'Blog', pages: [index, ...pages] }];
+  return [{ kind: 'category', key: index.permalink, label: nodeWords(currentLocale())('nav.blog'), pages: [index, ...pages] }];
 }
 
 /** The products from the same developer: the list, then one page each. */
 function ecosystemGroup(): SiteGroup {
+  const say = nodeWords(currentLocale());
   const key = `${siteBase}/ecosystem/`;
   const list: SitePage = {
     permalink: key,
-    title: 'Products from Zaions',
-    description: 'Every other product by the person who builds HabitForge, each with its one limit.',
+    title: say('eco.heading'),
+    description: say('eco.sitemap'),
     tags: [],
   };
-  const pages = Object.entries(ECOSYSTEM_PAGES).map(([id, copy]) => ({
+  const pages = PRODUCTS.map((id) => ({
     permalink: `${key}${id}/`,
-    title: copy.title,
-    description: copy.intro,
+    title: say(`${id}.title`),
+    description: say(`${id}.intro`),
     tags: [],
   }));
-  return { kind: 'category', key, label: 'More from Zaions', pages: [list, ...pages] };
+  return { kind: 'category', key, label: say('eco.title'), pages: [list, ...pages] };
 }
 
 /**
@@ -282,6 +289,31 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
   });
 }
 
+/** The language an address is written in, and the address without it. */
+function localeOf(pathname: string): { readonly locale: string; readonly route: string } {
+  const locale = LOCALES.find((code) => code !== 'en' && pathname.startsWith(`/${code}/`));
+  return locale === undefined ? { locale: 'en', route: pathname } : { locale, route: pathname.slice(locale.length + 1) };
+}
+
+/** The same page's address in another language. */
+function addressIn(locale: string, url: string): string {
+  const { origin, pathname } = new URL(url);
+  return `${origin}${locale === 'en' ? '' : `/${locale}`}${localeOf(pathname).route}`;
+}
+
+/**
+ * The one `sitemap.xml`, written by the English build: every page in every language, each naming its other languages.
+ *
+ * @param items - the English pages
+ * @returns one entry per page and language
+ */
+export function inEveryLanguage<Item extends { readonly url: string }>(items: readonly Item[]): (Item & { links: { lang: string; url: string }[] })[] {
+  return items.flatMap((item) => {
+    const links = [...WRITTEN.map((locale) => ({ lang: locale as string, url: addressIn(locale, item.url) })), { lang: 'x-default', url: addressIn('en', item.url) }];
+    return WRITTEN.map((locale) => ({ ...item, url: addressIn(locale, item.url), links }));
+  });
+}
+
 /**
  * The plugin: adds `/sitemap`, `/feed` and `/ecosystem/<id>/`, and records each doc's date for {@link withLastmod}.
  *
@@ -292,6 +324,9 @@ export default function sitePages(context: LoadContext): Plugin {
   siteBase = context.baseUrl.replace(/\/$/, '');
   return {
     name: 'site-pages',
+    // The page's words are the folder of the language being built, so no page carries another language.
+    configureWebpack: () => ({ resolve: { alias: { '@words': wordsDir(currentLocale()), '@script': join(context.siteDir, 'src', 'css', 'scripts', currentLocale()) } } }),
+    getPathsToWatch: () => [`${wordsDir(currentLocale())}/*.json`],
     async allContentLoaded({ allContent, actions }) {
       const data = collect(allContent, context);
       datedPages.clear();
@@ -309,7 +344,7 @@ export default function sitePages(context: LoadContext): Plugin {
         exact: true,
         modules: { site },
       });
-      for (const id of Object.keys(ECOSYSTEM_PAGES)) {
+      for (const id of PRODUCTS) {
         const entry = generatedModule(context.generatedFilesDir, await actions.createData(`ecosystem-${id}.json`, JSON.stringify({ id })));
         actions.addRoute({
           path: `${siteBase}/ecosystem/${id}/`,

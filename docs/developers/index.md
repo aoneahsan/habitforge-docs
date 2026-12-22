@@ -17,7 +17,7 @@ topics:
 Claude can check you in when you tell it you went for a run, and your own server can hear the moment a streak
 ends. Everything here works on every plan, Free included, and every door opens only as far as you tick.
 
-## Which one do you need?
+## Which one do you need? {#which-one-do-you-need}
 
 | You want | Use |
 |---|---|
@@ -27,7 +27,7 @@ ends. Everything here works on every plan, Free included, and every door opens o
 | Your habit days and challenge dates in Google Calendar, Outlook or Apple Calendar | A [calendar feed](./calendar-feed.md) |
 | Your account kept safe while all of this is switched on | [Two-step sign-in](./two-step-sign-in.md) |
 
-## What can it reach?
+## What can it reach? {#what-can-it-reach}
 
 - **Yours, in full:** habits, their schedules and pauses, check-ins, settings and notifications. Points and
   achievements can be read; they are earned, never written.
@@ -35,7 +35,7 @@ ends. Everything here works on every plan, Free included, and every door opens o
   challenges you have joined. Nothing outside HabitForge posts, comments, likes, invites, joins or leaves.
 - **Never:** anyone else's habits, anything an admin sees, and your payments.
 
-## What holds whichever way you use?
+## What holds whichever way you use? {#what-holds-whichever-way-you-use}
 
 - A key or an assistant acts as you and no further. The database checks every row against your account, so a
   connection cannot reach what your own screen cannot.
