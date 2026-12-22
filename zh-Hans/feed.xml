@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HabitForge 文档</title>
+    <link>https://habitforge-docs.aoneahsan.com/zh-Hans/</link>
+    <description><![CDATA[一款习惯追踪器，把你的坚持画成一根看着它变粗的绳子，身边还有其他人在编自己的那一根。]]></description>
+    <language>zh-Hans</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://habitforge-docs.aoneahsan.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>从 Habitify 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitify</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Habitify 搬到 HabitForge：手表、Mac 和叠加提醒会留在原处。把每条叠加提醒写成提示，把 Off mode 换成暂停，再为一天选定一个提醒时间。]]></description>
+    </item>
+    <item>
+      <title>从 Productive 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/productive</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/productive</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Productive 搬到 HabitForge：模板和基于地点的提醒会留在原处。自己写下习惯，或让 AI 草拟；原来暂停的习惯在这里也可以继续暂停，历史照样保留。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 更新日志，最新的在前</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 的新内容，最新的在前：按编号日子跟随课程的模板、AI 草稿和 Speak、银行卡付款、页面导览，以及在这些之前的全新重建和早期版本的历史。]]></description>
+    </item>
+    <item>
+      <title>从其他习惯追踪器搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从其他习惯追踪器搬到 HabitForge 的分步指南，每款应用一篇，各附一份注明日期的价格和功能表格，以及每条内容的来源。没有导入功能，指南会说明哪些带不过来。]]></description>
+    </item>
+    <item>
+      <title>从 Do Habits 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/do-habits</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/do-habits</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Do Habits 搬到 HabitForge：保留 CSV 文件，把一天多次的目标变成每天一次打卡，原来使用度假模式的地方改用暂停，历史会保留，连续天数重新开始。]]></description>
+    </item>
+    <item>
+      <title>从 everyday 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/everyday</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/everyday</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 everyday 搬到 HabitForge：这里没有新标签页面板，也没有邮件提醒。写下面板上的习惯，重新添加它们，并准备好看到漏掉一天时绳子起毛的样子。]]></description>
+    </item>
+    <item>
+      <title>从 Fabulous 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/fabulous</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/fabulous</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Fabulous 搬到 HabitForge：这里没有教练。把那些没人提醒你也仍在做的日常步骤变成习惯；只有在你要求时，AI 才会草拟文字，保存与否由你决定。]]></description>
+    </item>
+    <item>
+      <title>从 Habitica 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitica</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitica</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Habitica 搬到 HabitForge：队伍、装备和任务都会留在原处。该带走哪些习惯，怎样把它们分成养成、戒除和保持三类，以及两款应用各自页面上写明的事实。]]></description>
+    </item>
+    <item>
+      <title>从 HabitKit 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitkit</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitkit</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 HabitKit 搬到 HabitForge：从没有账户、没有人看着，变成 Google 登录和一份可以关闭的公开个人资料。登录之后，请先设置可见范围，再添加习惯。]]></description>
+    </item>
+    <item>
+      <title>从 HabitNow 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitnow</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitnow</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 HabitNow 搬到 HabitForge：只有习惯能搬过来，待办、日历和计时器需要另找地方。先做好备份，跳过一次性的待办，再把其余的习惯一个一个重新添加。]]></description>
+    </item>
+    <item>
+      <title>从 Loop Habit Tracker 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/loop-habit-tracker</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/loop-habit-tracker</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Loop Habit Tracker 搬到 HabitForge：不需要账户的应用换成 Google 登录。保留 CSV 文件，重新添加习惯，并把绳子与 Loop 的习惯分数作比较。]]></description>
+    </item>
+    <item>
+      <title>从 Streaks 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/streaks</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Streaks 搬到 HabitForge：在 iPhone 上你会失去小组件和 Apple 健康，改用网页应用。哪些人不应该搬，以及怎样把最多 24 项任务一一带过来。]]></description>
+    </item>
+    <item>
+      <title>从 Strides 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/strides</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/strides</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Strides 搬到 HabitForge：带日期的目标会留在原处。带走每天和每周的习惯，把坏习惯标为戒除，再用一个挑战代替原来与你互相督促的伙伴。]]></description>
+    </item>
+    <item>
+      <title>从 Way of Life 搬到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/way-of-life</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/way-of-life</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从 Way of Life 搬到 HabitForge：在 Android 上导出 CSV 或 JSON，把标红的习惯变成戒除类习惯，并把日记里最有用的那句话写进习惯的提示栏。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的十二项成就</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/achievements</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/achievements</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 的全部十二项成就，各自怎样解锁，以及增加多少积分：合计 3,005 积分，约为升到锻坊之主所需的四分之一多一点。没有隐藏的成就，也不会收回。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的主题和自定义</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/themes</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/themes</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 提供浅色和深色主题，以及九项外观设置，包括颜色、圆角、密度、文字大小、字体和动效。登录后，你的选择会跟随账户，在其他设备上也保持一致。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 文档：从这里开始了解</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 官方文档。HabitForge 是一款把你的坚持画成绳子的习惯追踪器：你坚持的日子它会变粗，你停下的地方它会起毛，而已经完成的部分始终保留。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的 Android 应用</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/apps/android</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/apps/android</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 的 Android 应用是原生应用，可以在后台自行更新，所以修复不用等待商店发布就能送达。从 Google Play 安装，并用 Google 登录，数据与网页保持同步。]]></description>
+    </item>
+    <item>
+      <title>安装 HabitForge，以及离线时的使用</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/apps/install-and-offline</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/apps/install-and-offline</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从任何浏览器将 HabitForge 安装到主屏幕。打开应用需要联网；如果使用期间断网，打卡会连同时间保存在你的设备上，恢复联网后自动发送，不会丢失。]]></description>
+    </item>
+    <item>
+      <title>开始使用 HabitForge：打开应用并登录</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/getting-started</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/getting-started</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[在任何浏览器中打开 HabitForge，用 Google 登录，然后创建你的第一个习惯。只支持 Google 登录，没有密码需要记住；Android 应用可以在 Google Play 上安装。]]></description>
+    </item>
+    <item>
+      <title>在 HabitForge 中创建习惯</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/create</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/create</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[创建习惯时填写名称、类别、类型和安排，还可以补充提示、惯常行为、奖赏、渴望和投入，这些栏目来自《习惯的力量》一书。除名称和安排外，其余都是可选的。]]></description>
+    </item>
+    <item>
+      <title>管理习惯：编辑、暂停或删除</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/manage</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/manage</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[编辑习惯的内容，离开期间将它暂停，或永久删除它。暂停会保留历史和积分，恢复后连续天数从零重新开始；删除则会永久移除习惯和它的全部记录，无法撤销。]]></description>
+    </item>
+    <item>
+      <title>按天编号的习惯模板</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/templates</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[按编号的日子跟随一门课程或日常安排。选择模板，说明你在第几天，勾选每天要做的内容，也可以把自己的模板提交给我们。已完成的日子和勾选都会保留在你的账户中。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的隐私与条款摘要</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/privacy-and-terms</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/privacy-and-terms</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[在哪里阅读 HabitForge 的隐私政策和服务条款，登录和数据怎样处理，以及怎样导出数据或删除账户。只支持 Google 登录；新的个人资料默认可见，可在“设置”中更改。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 开发者：API、MCP 和 Webhook</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从脚本、AI 助手、其他应用或日历中使用 HabitForge：一个 API、一种助手连接方式、带签名的 Webhook、日历订阅，以及两步登录。所有方案都可以使用，包括免费版。]]></description>
+    </item>
+    <item>
+      <title>HabitForge API：基础地址和 OpenAPI</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/api</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/api</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge REST API：它的基础地址，列出每条路由和每个字段的 OpenAPI 3.1 文件，有哪些资源，怎样用游标分页，以及所有路由共用的上限和错误格式。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 访问密钥：权限范围和上限</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/authentication</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/authentication</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[创建 HabitForge 访问密钥，选择它可以读取、更改或删除什么，在登录后十分钟内再次查看，并了解请求频率上限、更换密钥的方法，以及错误响应的格式。]]></description>
+    </item>
+    <item>
+      <title>在任何日历应用中查看 HabitForge 习惯</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/calendar-feed</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/calendar-feed</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[通过只读的日历订阅，在 Google 日历、Outlook 或 Apple 日历中查看 HabitForge 的习惯日和挑战日期。订阅会自行更新，地址要像密钥一样保管，随时可以停止。]]></description>
+    </item>
+    <item>
+      <title>开发者更新日志：API、MCP 和 Webhook</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/changelog</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge API、MCP 连接、Webhook、日历订阅和两步登录的每一项更改，最新的在前，让上个月还能运行的脚本继续运行。API 的版本是地址的一部分。]]></description>
+    </item>
+    <item>
+      <title>将 AI 助手连接到 HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/mcp</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/mcp</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[通过 MCP 将 AI 助手连接到 HabitForge：连接地址，Claude、ChatGPT、Claude Code 和 Cursor 的步骤，批准页面会询问什么，以及删除为什么总要由你确认。]]></description>
+    </item>
+    <item>
+      <title>为 HabitForge 开启两步登录</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[用身份验证器应用为 HabitForge 开启两步登录：恢复码的用途，怎样让一个浏览器记住七天，还有哪些操作会要求验证码，以及手机丢失时应该怎样做。]]></description>
+    </item>
+    <item>
+      <title>HabitForge Webhook：事件和签名</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/webhooks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/webhooks</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[当习惯、打卡、暂停或成就发生变化时，让 HabitForge 通知你的服务器：有哪些事件，怎样按 Standard Webhooks 核对签名，失败后何时重试，以及怎样测试。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的白标与授权</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[以你自己的名称运行 HabitForge。我们在你的域名上托管它，使用你的名称、标志和配色，支持网页和 Android，并持续更新；也可以直接买断源代码。]]></description>
+    </item>
+    <item>
+      <title>白标授权会交付什么</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/delivered</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/delivered</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 白标授权的网页平台和移动平台各包含什么，哪些仍由我们负责，以及买断源代码会直接移交给你什么：应用、数据库和帮助网站，并附六个月的更新。]]></description>
+    </item>
+    <item>
+      <title>关于白标授权的常见问题</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/faq</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/faq</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[以自己的名称获得 HabitForge 授权之前，买家最先问的问题：是否包含源代码、是否独家、怎样付款、更新到期后会怎样，以及域名和应用商店账户由谁付费。]]></description>
+    </item>
+    <item>
+      <title>设置你的 HabitForge 白标副本</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/setup</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/setup</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[从为 HabitForge 白标授权付款，到副本在你自己的域名上线的各个步骤：确认转账、提供品牌资料、部署副本、发布 Android 应用，以及让任何人都能查证授权。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 授权的更新和续期</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/updates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/updates</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[什么算作更新，每份 HabitForge 授权和每次买断都包含的六个月更新，以及到期后怎样用授权密钥续期。更新期结束后什么都不会停止工作，副本保持在最后一个版本。]]></description>
+    </item>
+    <item>
+      <title>查证 HabitForge 授权</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/verify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/white-label/verify</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[每份获得授权的 HabitForge 副本都提供授权文件。可以用密钥或副本所在的域名查证授权，并了解查证结果会显示什么；它绝不显示邮箱地址或价格。]]></description>
+    </item>
+    <item>
+      <title>AI 和 Speak：草稿、回顾和录音</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/ai-and-speak</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/ai-and-speak</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 可以草拟习惯回路，回顾你的一周，帮你调整帖子措辞，并把录音变成打卡、习惯和帖子的建议。在你按下“保存”或“发布”之前，什么都不会保存。]]></description>
+    </item>
+    <item>
+      <title>获取 HabitForge 的帮助和支持</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/support</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/support</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[怎样获取 HabitForge 的帮助：使用应用内的联系表单，给作者发送邮件，或为文档提交 issue。有免费版，另有 Pro 和家庭版；自愿支持项目与方案是两回事。]]></description>
+    </item>
+    <item>
+      <title>页面导览和 HabitForge 使用方法</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/tours-and-walkthrough</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/tours-and-walkthrough</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 的每个主要页面都有简短的导览，点击页面顶部的路标按钮即可打开；使用方法页面则用六个步骤说明整个应用。两者都不会自行开始，随时可以使用。]]></description>
+    </item>
+    <item>
+      <title>数据分析：习惯的每周图表</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/analytics</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/analytics</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 的数据分析把你的打卡历史变成每周图表，让你看到哪些习惯保持得住，哪里正在松动。图表直接来自你自己的打卡数据，不作估计，也不作推测。]]></description>
+    </item>
+    <item>
+      <title>社区：帖子、挑战和好友</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/community</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/community</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 的社区有帖子、挑战、好友和排行榜，也有举报和屏蔽功能。新的个人资料默认对已登录的人可见，并参与排名；你可以随时在“设置”中更改这两项。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的提醒和通知</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/reminders-and-notifications</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/features/reminders-and-notifications</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[应用内的通知铃铛告诉你离开期间发生了什么，提醒则由你自己的设备发出：每天一条，每个习惯在有安排的日子各一条。两种提醒默认关闭，由同一个开关控制。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的打卡和连续天数</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/check-ins-and-streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/check-ins-and-streaks</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[打卡告诉 HabitForge 你今天做了某个习惯。连续打卡会累积连续天数并获得积分；即使当前的连续天数中断，你达到过的最长连续天数也会保留。]]></description>
+    </item>
+    <item>
+      <title>HabitForge 的等级和积分</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/levels-and-points</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/levels-and-points</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[积分来自所有习惯的打卡和成就，积累到一定数量，就会提升你的等级。一共十级，从火花到锻坊之主；等级始终由你的积分总数算出，积分也无法用钱购买。]]></description>
+    </item>
+    <item>
+      <title>绳子强度：HabitForge 怎样衡量习惯</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/rope-strength</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/rope-strength</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 用绳子衡量习惯的强度。你一直坚持，它就从细线慢慢变粗，直到成为链条；你停下的地方，它会起毛。强度是按固定规则计算的，不是预测。]]></description>
+    </item>
+  </channel>
+</rss>

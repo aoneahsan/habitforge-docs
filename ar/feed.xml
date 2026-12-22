@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>توثيق HabitForge</title>
+    <link>https://habitforge-docs.aoneahsan.com/ar/</link>
+    <description><![CDATA[تطبيق لتتبّع العادات يرسم التزامك حبلًا تراه يغلظ، ومعك آخرون يفتلون حبالهم بجانبك.]]></description>
+    <language>ar</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://habitforge-docs.aoneahsan.com/ar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>الانتقال من Habitify إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitify</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Habitify إلى HabitForge: تبقى الساعة وMac والتذكيرات المرتبطة بالعادات هناك. يصبح التذكير إشارة تكتبها، ووضع Off إيقافًا مؤقتًا.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Productive إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/productive</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/productive</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Productive إلى HabitForge: تبقى مكتبة العادات الجاهزة والتذكيرات المرتبطة بالمكان هناك. اكتب عاداتك بنفسك أو بمسودة ذكاء اصطناعي.]]></description>
+    </item>
+    <item>
+      <title>سجل التغييرات في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ما الجديد في HabitForge، الأحدث أولًا: قوالب للدورات بأيامها المرقّمة، ومسودات الذكاء الاصطناعي وSpeak، والدفع بالبطاقة، وإعادة البناء، وما سبقها.]]></description>
+    </item>
+    <item>
+      <title>أدلة الانتقال إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[أدلة خطوة بخطوة للانتقال إلى HabitForge من تطبيقات العادات الأخرى: في كل منها جدول بالأسعار والميزات مع تاريخ التحقق وروابط إلى مصادرها كلها.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Do Habits إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/do-habits</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/do-habits</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Do Habits إلى HabitForge: احفظ ملف CSV، وحوّل الأهداف المتعددة في اليوم إلى تسجيل واحد، واستخدم الإيقاف المؤقت بدل وضع الإجازة.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من everyday إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/everyday</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/everyday</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من everyday إلى HabitForge: لا لوحة في كل تبويب جديد ولا تذكير بالبريد. اكتب قائمة عاداتك وأضفها من جديد، وتوقع أن الفوات ينسّل الحبل.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Fabulous إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/fabulous</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/fabulous</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Fabulous إلى HabitForge: لا مدرّب هنا. حوّل ما تفعله دون توجيه إلى عادات، ويصوغ الذكاء الاصطناعي الكلمات حين تطلب ذلك منه فقط.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Habitica إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitica</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitica</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Habitica إلى HabitForge: يبقى الفريق والعتاد والمهام هناك. أي العادات تأخذها، وكيف توزعها بين بناء وترك ومحافظة، وما الذي قرأناه.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من HabitKit إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitkit</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitkit</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من HabitKit إلى HabitForge: من تطبيق بلا حساب ولا مشاهدين إلى تسجيل دخول باستخدام Google وملف شخصي مفتوح. يمكنك إغلاقه، فابدأ بذلك.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من HabitNow إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitnow</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitnow</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من HabitNow إلى HabitForge: العادات وحدها تنتقل، وتحتاج المهام والتقويم والمؤقتات إلى مكان آخر. خذ نسخة احتياطية ثم أضف عاداتك من جديد.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Loop Habit Tracker إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/loop-habit-tracker</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/loop-habit-tracker</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Loop Habit Tracker إلى HabitForge: من تطبيق بلا حساب إلى تسجيل دخول باستخدام Google. احفظ ملف CSV، وأضف عاداتك، وقارن الحبل بالدرجة.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Streaks إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/streaks</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Streaks إلى HabitForge: على iPhone تخسر الأدوات وApple Health وتستخدم تطبيق الويب. لمن لا يناسبه الانتقال، وكيف تنقل حتى 24 مهمة.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Strides إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/strides</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/strides</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Strides إلى HabitForge: تبقى الأهداف ذات المواعيد هناك. خذ العادات اليومية والأسبوعية، وبدل شريك المتابعة أنشئ هنا تحديًا مشتركًا.]]></description>
+    </item>
+    <item>
+      <title>الانتقال من Way of Life إلى HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/way-of-life</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/way-of-life</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الانتقال من Way of Life إلى HabitForge: على Android صدّر CSV أو JSON، وتصبح العادات الحمراء عادات تتركها، وتصبح ملاحظات اليوميات إشارات لعاداتك.]]></description>
+    </item>
+    <item>
+      <title>إنجازات HabitForge الاثنا عشر</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/features/achievements</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/features/achievements</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[إنجازات HabitForge الاثنا عشر كلها، وما الذي يفتح كلًا منها وكم نقطة يضيف: 3,005 نقاط مجتمعة، أي أكثر قليلًا من ربع الطريق إلى سيّد الورشة.]]></description>
+    </item>
+    <item>
+      <title>السمات وإعدادات المظهر في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/features/themes</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/features/themes</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[في HabitForge مظهر فاتح وداكن ولوحة واحدة لكل إعدادات المظهر: اللون والزوايا والكثافة وحجم النص والخط والحركة والصوت. واختيارك يتبع حسابك.]]></description>
+    </item>
+    <item>
+      <title>توثيق HabitForge الرسمي</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[التوثيق الرسمي لتطبيق HabitForge، وهو تطبيق لتتبّع العادات يرسم التزامك على شكل حبل: يغلظ بما تحافظ عليه ويتنسّل حيث توقفت، ولكل ميزة فيه صفحة.]]></description>
+    </item>
+    <item>
+      <title>تطبيق HabitForge لنظام Android</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/apps/android</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/apps/android</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[تطبيق HabitForge على Android تطبيق أصلي يتحدّث عن بُعد، فتصلك الإصلاحات دون إصدار جديد في المتجر. ثبّته من Google Play وسجّل الدخول باستخدام Google.]]></description>
+    </item>
+    <item>
+      <title>تثبيت HabitForge والعمل دون اتصال</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/apps/install-and-offline</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/apps/install-and-offline</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ثبّت HabitForge على شاشتك الرئيسية من أي متصفح. وإذا انقطع الاتصال وهو مفتوح، تُحفظ تسجيلاتك على جهازك وتُرسل حين يعود الاتصال من جديد.]]></description>
+    </item>
+    <item>
+      <title>كيف تبدأ استخدام HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/getting-started</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/getting-started</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[افتح HabitForge في أي متصفح، وسجّل الدخول باستخدام Google، وأنشئ عادتك الأولى. تسجيل الدخول عبر Google وحده، وتطبيق Android متاح على Google Play.]]></description>
+    </item>
+    <item>
+      <title>كيف تنشئ عادة في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/create</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/create</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[أنشئ عادة باسم وفئة ونوع وجدول، ومعها خانات اختيارية من كتاب The Power of Habit: الإشارة والروتين والمكافأة، ثم الرغبة والجهد المبذول.]]></description>
+    </item>
+    <item>
+      <title>تعديل العادات وإيقافها وحذفها</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/manage</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/manage</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[عدّل تفاصيل عادة، أو أوقفها مؤقتًا في غيابك، أو احذفها نهائيًا. الإيقاف المؤقت يحفظ سجلك، والحذف يزيل العادة وسجلها إلى الأبد ولا رجعة فيه.]]></description>
+    </item>
+    <item>
+      <title>قوالب العادات بأيام مرقّمة</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/templates</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[اتبع دورة أو برنامجًا بأيامه المرقّمة. اختر قالبًا، وحدد اليوم الذي أنت فيه، وأنجز ما في كل يوم، أو أرسل إلينا قالبًا كتبته أنت لنقرأه وننشره.]]></description>
+    </item>
+    <item>
+      <title>الخصوصية والشروط في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/reference/privacy-and-terms</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/reference/privacy-and-terms</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[أين تقرأ سياسة الخصوصية وشروط HabitForge، وكيف يعمل تسجيل الدخول وبياناتك، وكيف تصدّرها أو تحذف حسابك. تسجيل الدخول باستخدام Google وحده.]]></description>
+    </item>
+    <item>
+      <title>للمطوّرين: API وMCP وwebhooks والدخول بخطوتين</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[استخدم HabitForge من برنامجك أو مساعد ذكي أو تطبيق آخر أو تقويمك: واجهة API واحدة، وربط واحد للمساعدات الذكية، وwebhooks، وتسجيل الدخول بخطوتين.]]></description>
+    </item>
+    <item>
+      <title>واجهة HabitForge: العنوان الأساسي وOpenAPI</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/api</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/api</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[واجهة REST في HabitForge: العنوان الأساسي، وملف OpenAPI 3.1 بكل المسارات والحقول، والموارد، والقراءة صفحة بعد صفحة بالمؤشر، والحدود، وشكل الأخطاء.]]></description>
+    </item>
+    <item>
+      <title>مفاتيح الوصول: الصلاحيات والحدود</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/authentication</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/authentication</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[أنشئ مفتاح وصول في HabitForge، وقرر ما يقرؤه ويغيّره ويحذفه، واعرضه مرة أخرى خلال عشر دقائق من تسجيل الدخول، وابقَ ضمن حدود الطلبات المسموح بها.]]></description>
+    </item>
+    <item>
+      <title>عادات HabitForge في أي تقويم</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/calendar-feed</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/calendar-feed</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[أضف أيام عاداتك ومواعيد تحدياتك في HabitForge إلى Google Calendar أو Outlook أو Apple Calendar. الاشتراك للقراءة فقط، ويمكنك إيقافه متى شئت.]]></description>
+    </item>
+    <item>
+      <title>تغييرات المطوّرين: API وMCP وwebhooks</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/changelog</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[كل تغيير في واجهة HabitForge وربط MCP وwebhooks واشتراك التقويم وتسجيل الدخول بخطوتين، الأحدث أولًا، كي تظل برامجك تعمل كما تتوقع منها.]]></description>
+    </item>
+    <item>
+      <title>كيف تربط مساعدًا ذكيًا مع HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/mcp</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/mcp</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[اربط مساعدًا ذكيًا مع HabitForge عبر MCP: العنوان، والخطوات في Claude وChatGPT وClaude Code وCursor، وصفحة الموافقة، وحذف لا يتم إلا بتأكيدك.]]></description>
+    </item>
+    <item>
+      <title>تسجيل الدخول بخطوتين في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[فعّل تسجيل الدخول بخطوتين في HabitForge بتطبيق مصادقة: رموز الاسترداد، والمتصفح المحفوظ سبعة أيام، وما الذي تفعله إذا فقدت هاتفك ورموزك معًا.]]></description>
+    </item>
+    <item>
+      <title>رسائل webhooks: الأحداث والتوقيعات</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/webhooks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/webhooks</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[يخبر HabitForge خادمك حين تتغيّر عادة أو تسجيل أو إيقاف مؤقت أو إنجاز: الأحداث، والتوقيع بمعيار Standard Webhooks، وإعادة المحاولة، وتجربة الإرسال.]]></description>
+    </item>
+    <item>
+      <title>العلامة البيضاء وترخيص HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/white-label</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/white-label</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge باسمك أنت: نستضيفه على نطاقك، باسمك وألوانك، على الويب وعلى Android؛ ويمكن أيضًا شراء الشفرة المصدرية كاملة وتشغيلها بنفسك.]]></description>
+    </item>
+    <item>
+      <title>ما الذي يشمله ترخيص العلامة البيضاء</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/white-label/delivered</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/white-label/delivered</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ما الذي تشمله منصة الويب ومنصة الهاتف في ترخيص العلامة البيضاء من HabitForge، وما الذي يبقى لدينا، وما الذي ينتقل إليك عند شراء الشفرة المصدرية.]]></description>
+    </item>
+    <item>
+      <title>أسئلة المشترين عن العلامة البيضاء</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/white-label/faq</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/white-label/faq</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ما الذي يسأل عنه مشترو ترخيص HabitForge باسمهم أولًا: الشفرة المصدرية، والحصرية، والدفع، والنطاقات، وحسابات المتاجر، والتغييرات المخصصة لهم.]]></description>
+    </item>
+    <item>
+      <title>كيف تُعدّ نسختك من HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/white-label/setup</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/white-label/setup</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[الخطوات من دفع ثمن ترخيص العلامة البيضاء من HabitForge إلى انطلاق نسختك على نطاقك الخاص، باسمك وشعارك وألوانك على كل شاشة من شاشاته كلها.]]></description>
+    </item>
+    <item>
+      <title>تحديثات ترخيص HabitForge وتجديده</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/white-label/updates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/white-label/updates</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ما الذي يُعد تحديثًا، وما الأشهر الستة المشمولة في كل ترخيص وكل شراء كامل من HabitForge، وكيف تجدد التحديثات بعدها باستخدام مفتاح الترخيص.]]></description>
+    </item>
+    <item>
+      <title>كيف تتحقق من ترخيص HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/white-label/verify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/white-label/verify</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[تقدّم كل نسخة مرخّصة من HabitForge ملف ترخيص. تحقق من الترخيص بمفتاحه أو بالنطاق الذي تعمل عليه النسخة، واقرأ ما تعنيه كل نتيجة تظهر لك.]]></description>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي وSpeak في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/features/ai-and-speak</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/features/ai-and-speak</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[يصوغ HabitForge حلقة العادة، ويقرأ لك أسبوعك، ويساعدك في صياغة منشور، ويحوّل كلامك إلى اقتراحات لا يُحفظ شيء منها إلا حين تضغط زر الحفظ.]]></description>
+    </item>
+    <item>
+      <title>المساعدة والدعم في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/reference/support</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/reference/support</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[كيف تحصل على مساعدة في HabitForge: النموذج داخل التطبيق، أو البريد، أو بلاغ عن التوثيق. توجد خطة مجانية، ومعها خطتان مدفوعتان هما Pro والعائلية.]]></description>
+    </item>
+    <item>
+      <title>جولات الصفحات وكيف يعمل HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/features/tours-and-walkthrough</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/features/tours-and-walkthrough</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[لكل صفحة مهمة في HabitForge جولة قصيرة خلف زر المؤشر في أعلاها، وصفحة «كيف يعمل HabitForge» تشرح التطبيق كله في ست خطوات. ولا تبدأ أي منهما وحدها.]]></description>
+    </item>
+    <item>
+      <title>التحليلات: رسوم أسبوعية لعاداتك</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/features/analytics</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/features/analytics</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[تحوّل تحليلات HabitForge سجل إنجازك إلى رسوم بيانية أسبوعية، فترى أي العادات ثابتة وأين يتراجع التزامك، قبل أن يظهر ذلك على الحبل نفسه.]]></description>
+    </item>
+    <item>
+      <title>المجتمع: المنشورات والتحديات والأصدقاء</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/features/community</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/features/community</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[في مجتمع HabitForge منشورات وتحديات وأصدقاء ولوحة صدارة، مع الإبلاغ والحظر. الملف الشخصي الجديد ظاهر في البداية، ويمكنك تغيير ذلك متى شئت.]]></description>
+    </item>
+    <item>
+      <title>التذكيرات والإشعارات في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/features/reminders-and-notifications</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/features/reminders-and-notifications</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[يخبرك الجرس داخل التطبيق بما حدث في غيابك، أما التذكيرات فيطلقها جهازك نفسه: تذكير واحد في اليوم، وتذكير لكل عادة في الأيام التي تستحق فيها.]]></description>
+    </item>
+    <item>
+      <title>تسجيل الإنجاز وسلاسل الأيام</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/check-ins-and-streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/check-ins-and-streaks</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[بتسجيل الإنجاز تخبر HabitForge أنك أديت عادة اليوم. التسجيلات المتتالية تبني سلسلة أيام وتكسبك نقاطًا، وأطول سلسلة لك محفوظة حتى لو انقطعت الحالية.]]></description>
+    </item>
+    <item>
+      <title>المستويات والنقاط في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/levels-and-points</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/levels-and-points</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[تأتي النقاط من التسجيلات والإنجازات في عاداتك كلها، وما يكفي منها يرفع مستواك عبر عشر درجات في الورشة، من شرارة إلى سيّد الورشة. وهذا بيانها.]]></description>
+    </item>
+    <item>
+      <title>متانة الحبل: كيف تُقاس العادة</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/rope-strength</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/rope-strength</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[مقياس متانة العادة في HabitForge. يغلظ الحبل من خيط حتى يصير سلسلة كلما واصلت، ويتنسّل حيث توقفت. نتيجة تُحسب من سجلك وليست توقعًا لما سيأتي.]]></description>
+    </item>
+  </channel>
+</rss>

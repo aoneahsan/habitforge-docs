@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkhabitforge_docs)?globalThis.webpackChunkhabitforge_docs:globalThis.webpackChunkhabitforge_docs=[]).push([[2976],{2697(a){a.exports={id:"waylock"}}}]);

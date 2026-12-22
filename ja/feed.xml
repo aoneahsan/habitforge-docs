@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HabitForgeのドキュメント</title>
+    <link>https://habitforge-docs.aoneahsan.com/ja/</link>
+    <description><![CDATA[続ける力を、太くなっていくロープとして描く習慣トラッカー。隣では、ほかの人も自分のロープを育てています。]]></description>
+    <language>ja</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://habitforge-docs.aoneahsan.com/ja/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitifyからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitify</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitifyからHabitForgeへ移る手順です。ウォッチ、Mac、積み重ねたリマインダーは移せません。リマインダーは書いたきっかけに、Offモードは一時停止に置き換えます。]]></description>
+    </item>
+    <item>
+      <title>ProductiveからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/productive</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/productive</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ProductiveからHabitForgeへ移る手順です。習慣のテンプレートと場所のリマインダーは移せません。自分で書くかAIに下書きを頼み、休んでいる習慣は一時停止にします。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeの変更履歴（新しい順）</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeの変更を新しい順に載せています。番号付きの日があるテンプレート、AIの下書きとSpeak、カードでの支払い、その前の作り直しとそれまでの歩み。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeへの乗り換えガイド</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ほかの習慣トラッカーからHabitForgeへ移る手順を、アプリごとに説明します。どのガイドにも、日付の付いた料金と機能の表と、その出典を載せています。]]></description>
+    </item>
+    <item>
+      <title>Do HabitsからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/do-habits</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/do-habits</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Do HabitsからHabitForgeへ移る手順です。CSVを保管し、1日に何度も記録する目標を1日1回のチェックインにまとめ、休暇モードの代わりに一時停止を使います。]]></description>
+    </item>
+    <item>
+      <title>everydayからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/everyday</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/everyday</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[everydayからHabitForgeへ移る手順です。新しいタブのボードもメールのリマインダーもありません。習慣を書き出して登録し直します。休んだ日はロープがほつれます。]]></description>
+    </item>
+    <item>
+      <title>FabulousからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/fabulous</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/fabulous</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[FabulousからHabitForgeへ移る手順です。コーチはいません。言われなくても続いている部分を習慣にします。AIが文章を下書きするのは、頼んだときだけです。]]></description>
+    </item>
+    <item>
+      <title>HabiticaからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitica</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitica</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabiticaからHabitForgeへ移る手順です。パーティー、装備、クエストは移せません。どの習慣を連れていくか、「身につける」「やめる」「続ける」への分け方を説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitKitからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitkit</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitkit</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitKitからHabitForgeへ移る手順です。アカウントなし、見る人なしから、Googleログインと公開プロフィールへ変わります。まず公開範囲を決めてください。]]></description>
+    </item>
+    <item>
+      <title>HabitNowからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitnow</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitnow</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitNowからHabitForgeへ移る手順です。移せるのは習慣だけで、タスク、カレンダー、タイマーには別の置き場所が要ります。バックアップを作り、習慣を登録し直します。]]></description>
+    </item>
+    <item>
+      <title>Loop Habit Trackerから乗り換える</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/loop-habit-tracker</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/loop-habit-tracker</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Loop Habit Trackerから移る手順です。アカウント不要から、Googleログインに変わります。CSVを保管して習慣を登録し直し、ロープとスコアを比べます。]]></description>
+    </item>
+    <item>
+      <title>StreaksからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/streaks</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[StreaksからHabitForgeへ移る手順です。iPhoneではWebアプリになり、ウィジェットとヘルスケア連携はなくなります。24件のタスクの移し方も説明します。]]></description>
+    </item>
+    <item>
+      <title>StridesからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/strides</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/strides</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[StridesからHabitForgeへ移る手順です。期日のある目標は移せません。毎日と毎週の習慣を移し、悪い習慣は「やめる」にして、見守り役の代わりにチャレンジを使います。]]></description>
+    </item>
+    <item>
+      <title>Way of LifeからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/way-of-life</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/way-of-life</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Way of LifeからHabitForgeへ移る手順です。AndroidでCSVかJSONを書き出し、赤い習慣は「やめる」の習慣に、日記のメモは習慣のきっかけに移します。]]></description>
+    </item>
+    <item>
+      <title>実績：12個すべての条件とポイント</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/achievements</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/achievements</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeの実績12個すべてについて、解除の条件と加わるポイントを載せています。合計は3,005ポイントで、鍛冶場の主までの道のりの4分の1を少し超えます。]]></description>
+    </item>
+    <item>
+      <title>テーマと外観：見た目を決める9つの設定</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/themes</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/themes</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ライトとダークのテーマに加え、色、角、間隔、文字サイズ、書体、動き、音など9つの外観設定があります。選んだ内容はアカウントに保存され、どの端末でも同じです。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeの公式ドキュメント</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeの公式ドキュメントです。続ける力をロープとして描く習慣トラッカーで、続けた分だけ太くなり、止まったところがほつれます。使い方を1ページずつ説明します。]]></description>
+    </item>
+    <item>
+      <title>Androidアプリのインストールと更新</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/apps/android</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/apps/android</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのAndroid版は、ストアでのリリースを待たずに修正が届くネイティブアプリです。Google Playからインストールして、Googleでログインします。]]></description>
+    </item>
+    <item>
+      <title>インストールとオフラインでの使い方</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/apps/install-and-offline</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/apps/install-and-offline</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[どのブラウザからでも、HabitForgeをホーム画面に追加できます。開いている間に接続が切れても、チェックインは端末に残り、接続が戻ると送信されます。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeの始め方とログイン</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/getting-started</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/getting-started</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[どのブラウザでもHabitForgeを開き、Googleでログインして、最初の習慣を作るまでの手順です。AndroidアプリはGoogle Playにあります。]]></description>
+    </item>
+    <item>
+      <title>習慣を作る：名前、予定、習慣ループ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/create</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/create</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[習慣を作るときの入力欄を説明します。名前、カテゴリー、種類、予定と、The Power of Habitにもとづく任意の欄（きっかけ、ルーティン、ごほうび、欲求、投資）です。]]></description>
+    </item>
+    <item>
+      <title>習慣を管理する：編集、一時停止、削除</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/manage</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/manage</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[習慣の内容を編集する、離れている間は一時停止する、完全に削除する、の3つを説明します。一時停止なら履歴は残り、削除すると習慣は元に戻せません。]]></description>
+    </item>
+    <item>
+      <title>番号付きの日がある習慣テンプレート</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[コースやルーティンを、番号付きの日に沿って進めます。テンプレートを選び、今が何日目かを伝え、その日の分にチェックを付けます。自分のものを送ることもできます。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeのプライバシーと規約の要点</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/privacy-and-terms</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/privacy-and-terms</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのプライバシーポリシーと利用規約がある場所、ログインとデータの扱い、書き出しとアカウントの削除の方法です。ログイン方法はGoogleだけです。]]></description>
+    </item>
+    <item>
+      <title>開発者向け：API、MCP、Webhook</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[スクリプト、AIアシスタント、ほかのアプリ、カレンダーからHabitForgeを使う方法です。API、アシスタントの接続、署名付きのWebhook、2段階ログインを説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitForge API：アドレスとOpenAPI</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/api</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/api</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのREST APIについて。ベースアドレス、全ルートを載せたOpenAPI 3.1のファイル、リソース、ページ送り、上限、エラーの形を説明します。]]></description>
+    </item>
+    <item>
+      <title>アクセスキー：スコープとリクエスト上限</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/authentication</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/authentication</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのアクセスキーを作り、読み取り、変更、削除の範囲を選ぶ方法です。ログインから10分以内にもう一度表示するしくみと、リクエストの上限も説明します。]]></description>
+    </item>
+    <item>
+      <title>習慣の予定をカレンダーアプリで見る</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/calendar-feed</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/calendar-feed</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Google Calendar、Outlook、Apple Calendarで、習慣の日とチャレンジの日付を購読できます。読み取り専用で、いつでも止められます。]]></description>
+    </item>
+    <item>
+      <title>開発者向けの変更履歴：APIとMCP</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/changelog</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのAPI、MCPの接続、Webhook、カレンダー購読、2段階ログインのすべての変更を、新しい順に載せています。先月動いたスクリプトを、今月も動かすために。]]></description>
+    </item>
+    <item>
+      <title>AIアシスタントをHabitForgeにつなぐ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/mcp</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/mcp</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[AIアシスタントをMCPでHabitForgeにつなぐ方法です。Claude、ChatGPT、Claude Code、Cursorでの手順と、承認のページを説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeの2段階ログイン</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[認証アプリを使ってHabitForgeの2段階ログインをオンにする方法です。リカバリーコード、7日間のブラウザの記憶、スマホをなくしたときの手続きも説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeのWebhook：イベントと署名</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/webhooks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/webhooks</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[習慣やチェックインが変わると、HabitForgeが自分のサーバーへ知らせます。イベント、Standard Webhooksの署名、再送、テストの方法を説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeのホワイトラベルとライセンス</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/white-label</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/white-label</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeを自分の名前で運営できます。名前と色を入れ、あなたのドメインで、WebとAndroid向けに私たちがホスティングします。ソースコードの買い取りもできます。]]></description>
+    </item>
+    <item>
+      <title>ホワイトラベルライセンスでお渡しするもの</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/white-label/delivered</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/white-label/delivered</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのホワイトラベルライセンスに含まれるWebとモバイルの内容、私たちの側に残るもの、ソースコードの買い取りでお渡しするものを、順に説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeのホワイトラベル：よくある質問</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/white-label/faq</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/white-label/faq</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeを自分の名前で運営するライセンスについて、購入前によく聞かれることです。ソースコード、独占、支払い方法、ドメイン、ストアのアカウントに答えます。]]></description>
+    </item>
+    <item>
+      <title>ホワイトラベル：あなたの版ができるまで</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/white-label/setup</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/white-label/setup</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのホワイトラベルライセンスの支払いから、自分のドメインで、自分の名前、ロゴ、色の入った版が公開されるまでの手順です。Androidアプリの公開も説明します。]]></description>
+    </item>
+    <item>
+      <title>ライセンスのアップデートと更新</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/white-label/updates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/white-label/updates</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[アップデートに含まれるもの、HabitForgeのすべてのライセンスと買い取りに付く6か月、その期間が終わったあとにライセンスキーで更新する方法を説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeのライセンスを確かめる</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/white-label/verify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/white-label/verify</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ライセンスを受けたHabitForgeは、どれもライセンスファイルを公開しています。キーかドメインでライセンスを確かめる方法と、表示される結果の意味を説明します。]]></description>
+    </item>
+    <item>
+      <title>AIとSpeak：下書きと声での記録</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/ai-and-speak</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/ai-and-speak</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのAIは、習慣のループの下書き、週のふり返り、投稿の言い換え、話した内容からの記録の提案をします。「保存」を押すまで何も保存されません。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeのサポートと問い合わせ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/support</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/support</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeで困ったときの問い合わせ先です。アプリの中のフォーム、作者へのメール、ドキュメントのIssueの3つを紹介します。プロジェクトの支援方法も載せています。]]></description>
+    </item>
+    <item>
+      <title>ページ案内とHabitForgeのしくみ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/tours-and-walkthrough</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/tours-and-walkthrough</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeの主なページには、画面上部の道しるべのボタンで始まる短い案内があります。「HabitForgeのしくみ」では、アプリ全体を6つの手順で説明します。]]></description>
+    </item>
+    <item>
+      <title>分析：習慣を週ごとのグラフで見る</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/analytics</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/analytics</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeの分析は、チェックインの履歴を週ごとのグラフにします。続いている習慣と、緩んできた習慣がわかります。数字の元は、あなた自身の記録だけです。]]></description>
+    </item>
+    <item>
+      <title>コミュニティ：掲示板、チャレンジ、友だち</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/community</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/community</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[掲示板、チャレンジ、友だち、ランキングと、通報やブロックの方法を説明します。新しいプロフィールは初めから公開されていますが、設定でいつでも変えられます。]]></description>
+    </item>
+    <item>
+      <title>リマインダーと通知：ベルと端末のお知らせ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/reminders-and-notifications</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/reminders-and-notifications</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[離れている間のことはアプリ内のベルが、リマインダーはお使いの端末が知らせます。リマインダーには、1日1回のものと、予定の日に届く習慣ごとのものがあります。]]></description>
+    </item>
+    <item>
+      <title>チェックインと連続記録のしくみ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/check-ins-and-streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/check-ins-and-streaks</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[チェックインは、今日その習慣を達成したと伝えることです。続けると連続記録が伸び、ポイントが付きます。途切れても、最長の連続記録は消えずに残ります。]]></description>
+    </item>
+    <item>
+      <title>レベルとポイント：鍛冶場の10段階</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/levels-and-points</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/levels-and-points</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ポイントは、すべての習慣のチェックインと実績で付きます。貯まるとレベルが上がり、火花から鍛冶場の主まで10段階あります。表示される場所も説明します。]]></description>
+    </item>
+    <item>
+      <title>ロープの強さ：習慣の強さの測り方と見方</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/rope-strength</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/rope-strength</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[習慣の強さを示すHabitForgeのロープについて。続けると糸から鎖へと太くなり、止まったところがほつれます。予測ではなく、記録からの計算です。]]></description>
+    </item>
+  </channel>
+</rss>

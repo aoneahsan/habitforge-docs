@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkhabitforge_docs)?globalThis.webpackChunkhabitforge_docs:globalThis.webpackChunkhabitforge_docs=[]).push([[8541],{1801(a){a.exports={id:"empora"}}}]);

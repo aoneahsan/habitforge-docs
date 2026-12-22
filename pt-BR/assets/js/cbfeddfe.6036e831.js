@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkhabitforge_docs)?globalThis.webpackChunkhabitforge_docs:globalThis.webpackChunkhabitforge_docs=[]).push([[7388],{3372(a){a.exports={id:"trizlink"}}}]);

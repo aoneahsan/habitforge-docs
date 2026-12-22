@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Документация HabitForge</title>
+    <link>https://habitforge-docs.aoneahsan.com/ru/</link>
+    <description><![CDATA[Трекер привычек, который рисует ваше постоянство верёвкой: она толстеет у вас на глазах, а рядом другие люди вьют свои.]]></description>
+    <language>ru</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://habitforge-docs.aoneahsan.com/ru/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Переезд из Habitify в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitify</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Habitify в HabitForge: часы, Mac и напоминания, привязанные к привычкам, останутся там. Напоминание станет сигналом, а режим Off — обычной паузой.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Productive в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/productive</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/productive</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Productive в HabitForge: библиотека шаблонов и напоминания по месту останутся там. Напишите привычки сами или с черновиком ИИ, а паузы сохраните.]]></description>
+    </item>
+    <item>
+      <title>Журнал изменений трекера HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/reference/changelog</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Что нового в HabitForge, сначала свежее: шаблоны для курсов с пронумерованными днями, черновики ИИ и Speak, оплата картой, пересборка и то, что было раньше.]]></description>
+    </item>
+    <item>
+      <title>Как переехать в HabitForge: руководства</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Пошаговые руководства по переезду в HabitForge из других трекеров привычек: в каждом таблица цен и возможностей с датой проверки и ссылками на источники.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Do Habits в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/do-habits</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/do-habits</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Do Habits в HabitForge: сохраните CSV, превратите цели на несколько раз в день в одну отметку, а вместо режима отпуска ставьте привычки на паузу.]]></description>
+    </item>
+    <item>
+      <title>Переезд из everyday в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/everyday</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/everyday</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из everyday в HabitForge: доски в новой вкладке и писем-напоминаний здесь нет. Выпишите привычки, добавьте их заново и ждите, что пропуск треплет.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Fabulous в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/fabulous</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/fabulous</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Fabulous в HabitForge: наставника здесь нет. Превратите в привычки то, что вы и так делаете без подсказки; ИИ набросает слова, только если попросить.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Habitica в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitica</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitica</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Habitica в HabitForge: отряд, снаряжение и квесты останутся там. Какие привычки взять, как разложить их на завести, бросить, сохранить, и факты.]]></description>
+    </item>
+    <item>
+      <title>Переезд из HabitKit в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitkit</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitkit</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из HabitKit в HabitForge: вместо приложения без аккаунта и зрителей — вход через Google и открытый профиль. Его можно закрыть, с этого и начните.]]></description>
+    </item>
+    <item>
+      <title>Переезд из HabitNow в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitnow</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/habitnow</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из HabitNow в HabitForge: переезжают только привычки, а делам, календарю и таймерам нужно другое место. Сделайте копию, а привычки добавьте заново.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Loop Habit Tracker в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/loop-habit-tracker</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/loop-habit-tracker</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Loop Habit Tracker в HabitForge: вместо приложения без аккаунта — вход через Google. Сохраните CSV, привычки добавьте и сравните верёвку с оценкой.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Streaks в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/streaks</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Streaks в HabitForge: на iPhone вы потеряете виджеты и Apple Health и перейдёте в веб-приложение. Кому не стоит и как перенести до 24 задач.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Strides в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/strides</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/strides</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Strides в HabitForge: цели с датой останутся там. Возьмите ежедневные и еженедельные привычки, а вместо напарника создайте здесь общий челлендж.]]></description>
+    </item>
+    <item>
+      <title>Переезд из Way of Life в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/compare/way-of-life</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/compare/way-of-life</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Переезд из Way of Life в HabitForge: на Android выгрузите CSV или JSON, красные привычки станут теми, что вы бросаете, а заметки из дневника — сигналами.]]></description>
+    </item>
+    <item>
+      <title>Все двенадцать достижений HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/features/achievements</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/features/achievements</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Все двенадцать достижений HabitForge, что открывает каждое и сколько очков даёт: вместе 3 005, чуть больше четверти пути к последнему уровню, Хозяину кузницы.]]></description>
+    </item>
+    <item>
+      <title>Темы и панель оформления HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/features/themes</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/features/themes</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[В HabitForge есть светлая и тёмная темы и панель оформления: цвет, углы, плотность, размер текста, шрифт, движение и звук. Выбор следует за вашим аккаунтом.]]></description>
+    </item>
+    <item>
+      <title>Документация трекера HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Официальная документация HabitForge, трекера привычек, который рисует ваше постоянство верёвкой: она толстеет от сделанного и треплется там, где вы встали.]]></description>
+    </item>
+    <item>
+      <title>Приложение HabitForge для Android</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/apps/android</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/apps/android</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge для Android — нативное приложение, которое обновляется по воздуху: исправления приходят без магазина. Установка из Google Play, вход через Google.]]></description>
+    </item>
+    <item>
+      <title>Установка HabitForge и работа без сети</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/apps/install-and-offline</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/apps/install-and-offline</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Установите HabitForge на главный экран из любого браузера. Если связь пропадёт, пока он открыт, отметки сохранятся на устройстве и уйдут, когда она вернётся.]]></description>
+    </item>
+    <item>
+      <title>Начало работы с трекером HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/getting-started</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/getting-started</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Откройте HabitForge в любом браузере, войдите через Google и создайте первую привычку. Вход только через Google, а приложение для Android есть в Google Play.]]></description>
+    </item>
+    <item>
+      <title>Как создать привычку в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/create</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/create</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Создайте привычку: название, категория, вид и расписание, а по желанию — сигнал, действие, награда, желание и вложение, поля из книги «Сила привычки».]]></description>
+    </item>
+    <item>
+      <title>Изменить, приостановить, удалить привычку</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/manage</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/manage</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Измените привычку, приостановите её на время отъезда или удалите насовсем. Пауза сохраняет историю, а удаление убирает привычку без возможности вернуть.]]></description>
+    </item>
+    <item>
+      <title>Шаблоны привычек с пронумерованными днями</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/templates</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Идите по курсу или распорядку по пронумерованным дням. Выберите шаблон, укажите, какой у вас день, отмечайте его пункты или пришлите нам свой собственный.]]></description>
+    </item>
+    <item>
+      <title>Приватность и условия HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/reference/privacy-and-terms</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/reference/privacy-and-terms</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Где прочесть политику конфиденциальности и условия HabitForge, как устроены вход и данные, как выгрузить их или удалить аккаунт. Вход только через Google.]]></description>
+    </item>
+    <item>
+      <title>Разработчикам: API, MCP, вебхуки, вход в два шага</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Работайте с HabitForge из скрипта, ИИ-ассистента, другого приложения или календаря: один API, одно подключение ассистентов, вебхуки и двухэтапный вход.]]></description>
+    </item>
+    <item>
+      <title>API HabitForge: базовый адрес и OpenAPI</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/api</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/api</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[REST API HabitForge: базовый адрес, файл OpenAPI 3.1 со всеми маршрутами и полями, ресурсы, постраничное чтение по курсору, лимиты и вид ошибок в ответе.]]></description>
+    </item>
+    <item>
+      <title>Ключи доступа HabitForge: права и лимиты</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/authentication</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/authentication</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Создайте ключ доступа HabitForge, решите, что он может читать, менять и удалять, увидьте его снова в течение десяти минут после входа и уложитесь в лимиты.]]></description>
+    </item>
+    <item>
+      <title>Привычки HabitForge в любом календаре</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/calendar-feed</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/calendar-feed</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Подпишите Google Calendar, Outlook или Apple Calendar на дни привычек и даты челленджей HabitForge. Подписка только для чтения, остановить её можно всегда.]]></description>
+    </item>
+    <item>
+      <title>Изменения для разработчиков: API, MCP, вебхуки</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/changelog</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Все изменения API HabitForge, подключения MCP, вебхуков, подписки на календарь и двухэтапного входа, сначала новые, чтобы ваши скрипты продолжали работать.]]></description>
+    </item>
+    <item>
+      <title>Как подключить ИИ-ассистента к HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/mcp</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/mcp</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Подключите ИИ-ассистента к HabitForge через MCP: адрес, шаги для Claude, ChatGPT, Claude Code и Cursor, страница согласия и удаление с подтверждением.]]></description>
+    </item>
+    <item>
+      <title>Как включить двухэтапный вход в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/two-step-sign-in</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Включите двухэтапный вход в HabitForge через приложение-аутентификатор: коды восстановления, браузер, запомненный на семь дней, и что делать без телефона.]]></description>
+    </item>
+    <item>
+      <title>Вебхуки HabitForge: события и подписи</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/webhooks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/webhooks</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge сообщит вашему серверу об изменении привычки, отметки, паузы или достижения: события, подпись Standard Webhooks, повторы и проверка отправки.]]></description>
+    </item>
+    <item>
+      <title>White-label и лицензии HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/white-label</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/white-label</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge под вашим именем: мы размещаем его на вашем домене, с вашим названием и цветами, в вебе и на Android; исходный код тоже можно выкупить целиком.]]></description>
+    </item>
+    <item>
+      <title>Что входит в лицензию white-label</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/white-label/delivered</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/white-label/delivered</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Что входит в веб-платформу и мобильную платформу лицензии white-label HabitForge, что остаётся у нас и что именно переходит к вам при выкупе исходного кода.]]></description>
+    </item>
+    <item>
+      <title>White-label: вопросы покупателей</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/white-label/faq</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/white-label/faq</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[О чём покупатели лицензии на HabitForge под своим именем спрашивают прежде всего: исходный код, исключительность, домены, магазины и данные участников.]]></description>
+    </item>
+    <item>
+      <title>Как настраивается ваша копия white-label</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/white-label/setup</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/white-label/setup</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Шаги от оплаты лицензии white-label на HabitForge до запуска вашей копии на собственном домене, с вашим названием, логотипом и цветами на каждом экране.]]></description>
+    </item>
+    <item>
+      <title>Обновления и продление лицензии HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/white-label/updates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/white-label/updates</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Что считается обновлением, какие шесть месяцев входят в каждую лицензию и каждый выкуп HabitForge и как после них продлить обновления по ключу лицензии.]]></description>
+    </item>
+    <item>
+      <title>Как проверить лицензию HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/white-label/verify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/white-label/verify</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Каждая лицензированная копия HabitForge отдаёт файл лицензии. Проверьте лицензию по ключу или по домену, на котором копия работает, и прочтите результат.]]></description>
+    </item>
+    <item>
+      <title>ИИ и Speak: черновики, обзоры, голос</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/features/ai-and-speak</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/features/ai-and-speak</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge набрасывает петлю привычки, пересказывает неделю, помогает с записью и превращает речь в отметки, привычки и записи. Сохраняете всё только вы.]]></description>
+    </item>
+    <item>
+      <title>Где получить помощь с HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/reference/support</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/reference/support</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Как получить помощь с HabitForge: форма в приложении, письмо автору или обращение о документации. Есть бесплатный тариф, а также тарифы Pro и Семейный.]]></description>
+    </item>
+    <item>
+      <title>Экскурсии по страницам и «Как работает HabitForge»</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/features/tours-and-walkthrough</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/features/tours-and-walkthrough</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[У главных страниц HabitForge есть короткая экскурсия за кнопкой с указателем в шапке, а страница «Как работает HabitForge» объясняет всё за шесть шагов.]]></description>
+    </item>
+    <item>
+      <title>Аналитика: привычки в графиках по неделям</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/features/analytics</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/features/analytics</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Аналитика HabitForge превращает историю отметок в еженедельные графики: на них видно, какие привычки держатся, а у каких постоянство понемногу ускользает.]]></description>
+    </item>
+    <item>
+      <title>Сообщество: доска, челленджи и друзья</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/features/community</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/features/community</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[В сообществе HabitForge есть доска, челленджи, друзья и рейтинг, а также жалобы и блокировка. Новый профиль сначала виден всем; изменить это можно всегда.]]></description>
+    </item>
+    <item>
+      <title>Напоминания и уведомления HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/features/reminders-and-notifications</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/features/reminders-and-notifications</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Колокольчик в приложении расскажет, что случилось без вас, а напоминания показывает само устройство: одно в день и по одному на привычку в те дни, когда нужно.]]></description>
+    </item>
+    <item>
+      <title>Отметки и серии: как они считаются</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/check-ins-and-streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/check-ins-and-streaks</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Отметка говорит HabitForge, что привычка сегодня сделана. Отметки подряд складываются в серию и дают очки, а самая длинная серия хранится и после обрыва.]]></description>
+    </item>
+    <item>
+      <title>Уровни и очки: лестница кузницы</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/levels-and-points</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/levels-and-points</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Очки дают отметки и достижения по всем привычкам, и когда их набирается достаточно, растёт уровень: десять ступеней кузницы, от Искры до Хозяина кузницы.]]></description>
+    </item>
+    <item>
+      <title>Прочность верёвки в HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/rope-strength</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/rope-strength</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Так HabitForge измеряет прочность привычки: верёвка толстеет от нити к цепи, пока вы продолжаете, и треплется там, где вы встали. Это расчёт, а не прогноз.]]></description>
+    </item>
+  </channel>
+</rss>

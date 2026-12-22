@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkhabitforge_docs)?globalThis.webpackChunkhabitforge_docs:globalThis.webpackChunkhabitforge_docs=[]).push([[9572],{1438(a){a.exports=JSON.parse('{"id":"native-update"}')}}]);

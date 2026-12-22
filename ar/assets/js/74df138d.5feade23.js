@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkhabitforge_docs)?globalThis.webpackChunkhabitforge_docs:globalThis.webpackChunkhabitforge_docs=[]).push([[4972],{4636(a){a.exports=JSON.parse('{"id":"capacitor-auth-manager"}')}}]);

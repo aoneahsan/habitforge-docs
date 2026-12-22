@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Documentação do HabitForge</title>
+    <link>https://habitforge-docs.aoneahsan.com/pt-BR/</link>
+    <description><![CDATA[Um app de hábitos que desenha a sua constância como uma corda que você vê engrossar, com outras pessoas fazendo a delas ao seu lado.]]></description>
+    <language>pt-BR</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://habitforge-docs.aoneahsan.com/pt-BR/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mudar do Habitify para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitify</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Habitify para o HabitForge: relógio, Mac e lembretes encadeados ficam para trás. Cada um deles vira um gatilho escrito, e o Off mode vira pausa.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Productive para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/productive</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/productive</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Productive para o HabitForge: modelos prontos e lembretes por local ficam para trás. Escreva os seus hábitos ou deixe a IA fazer um rascunho.]]></description>
+    </item>
+    <item>
+      <title>Registro de mudanças do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Novidades do HabitForge, da mais recente para a mais antiga: modelos com dias numerados, rascunhos de IA e Speak, pagamento com cartão e o que veio antes disso.]]></description>
+    </item>
+    <item>
+      <title>Mudar para o HabitForge: os guias</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Guias passo a passo para mudar de outros apps de hábitos para o HabitForge, cada um com uma tabela datada de preços e recursos e as fontes por trás dela.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Do Habits para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/do-habits</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/do-habits</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Do Habits para o HabitForge: guarde o CSV, junte as metas de várias vezes ao dia em um check-in diário e use a pausa no lugar do modo férias.]]></description>
+    </item>
+    <item>
+      <title>Mudar do everyday para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/everyday</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/everyday</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do everyday para o HabitForge: aqui não há quadro em nova aba nem lembretes por e-mail. Anote os hábitos do seu quadro e adicione-os aqui de novo.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Fabulous para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/fabulous</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/fabulous</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Fabulous para o HabitForge: aqui não há coach. Transforme em hábitos a rotina que você já mantém; a IA rascunha o texto só quando você pede.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Habitica para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitica</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitica</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Habitica para o HabitForge: o grupo, os equipamentos e as missões ficam para trás. Que hábitos trazer, como dividi-los em três tipos e os fatos.]]></description>
+    </item>
+    <item>
+      <title>Mudar do HabitKit para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitkit</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitkit</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do HabitKit para o HabitForge: de um app sem conta e sem plateia para um login com o Google e um perfil público, que você pode desligar logo no início.]]></description>
+    </item>
+    <item>
+      <title>Mudar do HabitNow para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitnow</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitnow</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do HabitNow para o HabitForge: só vêm os hábitos; tarefas, calendário e cronômetros precisam de outra casa. Faça o backup e adicione o resto de novo.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Loop Habit Tracker para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/loop-habit-tracker</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/loop-habit-tracker</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Loop Habit Tracker para o HabitForge: o login com o Google substitui um app sem conta. Guarde o CSV, adicione os hábitos e compare a corda.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Streaks para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/streaks</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Streaks para o HabitForge: no iPhone você perde os widgets e o Apple Health e usa o app web. Quem não deve mudar, e como trazer as 24 tarefas.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Strides para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/strides</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/strides</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Strides para o HabitForge: as metas com data ficam para trás. Traga os hábitos diários e semanais, marque os ruins como largar e use um desafio.]]></description>
+    </item>
+    <item>
+      <title>Mudar do Way of Life para o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/way-of-life</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/way-of-life</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Mudar do Way of Life para o HabitForge: exporte CSV ou JSON no Android, passe os hábitos vermelhos para largar e leve a nota do diário para o gatilho.]]></description>
+    </item>
+    <item>
+      <title>As doze conquistas do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/achievements</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/achievements</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[As doze conquistas do HabitForge, o que desbloqueia cada uma e os pontos que soma: 3.005 no total, pouco mais de um quarto do caminho até Mestre da forja.]]></description>
+    </item>
+    <item>
+      <title>Temas e aparência do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/themes</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/themes</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[O HabitForge tem tema claro e escuro e um painel para cor, cantos, densidade, fonte e tamanho do texto. As suas escolhas acompanham a sua conta em todo lugar.]]></description>
+    </item>
+    <item>
+      <title>Documentação do HabitForge, página por página</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Documentação oficial do HabitForge, um app de hábitos que desenha a sua constância como uma corda: ela engrossa com o que você mantém e desfia onde você parou.]]></description>
+    </item>
+    <item>
+      <title>O app Android do HabitForge na loja</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/apps/android</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/apps/android</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[No Android, o HabitForge é um app nativo com atualizações remotas: as correções chegam sem lançamento na loja. Instale pelo Google Play e entre com o Google.]]></description>
+    </item>
+    <item>
+      <title>Instalar o HabitForge e usar offline</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/apps/install-and-offline</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/apps/install-and-offline</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Instale o HabitForge na tela inicial por qualquer navegador. Se a conexão cair com ele aberto, os check-ins ficam no seu aparelho e são enviados depois.]]></description>
+    </item>
+    <item>
+      <title>Primeiros passos no HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/getting-started</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/getting-started</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Abra o HabitForge em qualquer navegador, entre com o Google e crie seu primeiro hábito. O login é só com o Google, e o app para Android está no Google Play.]]></description>
+    </item>
+    <item>
+      <title>Criar um hábito e escrever o ciclo dele</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/create</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/create</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Crie um hábito com nome, categoria, tipo e agenda, e, se quiser, com gatilho, rotina, recompensa, desejo e investimento, na linha de The Power of Habit.]]></description>
+    </item>
+    <item>
+      <title>Administrar hábitos: editar, pausar, excluir</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/manage</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/manage</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Edite os detalhes de um hábito, pause enquanto estiver fora ou exclua de vez. Pausar mantém o seu histórico; excluir remove o hábito de forma permanente.]]></description>
+    </item>
+    <item>
+      <title>Modelos de hábito com dias numerados</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/templates</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Siga um curso ou uma rotina pelos dias numerados. Escolha um modelo, diga em que dia está, marque o que cada dia pede ou envie um modelo seu para a lista.]]></description>
+    </item>
+    <item>
+      <title>Privacidade e termos do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/privacy-and-terms</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/privacy-and-terms</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Onde ler a política de privacidade e os termos do HabitForge, como funcionam o login e os dados, e como exportar ou excluir a sua conta. Login só com o Google.]]></description>
+    </item>
+    <item>
+      <title>Desenvolvedores: API, MCP e webhooks</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Use o HabitForge em um script, um assistente de IA, outro app ou no seu calendário: uma API, uma conexão MCP, webhooks assinados e login em duas etapas.]]></description>
+    </item>
+    <item>
+      <title>API do HabitForge: endereço e OpenAPI</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/api</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/api</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[A API REST do HabitForge: o endereço base, o arquivo OpenAPI 3.1 com todas as rotas e campos, os recursos, a paginação por cursor, os limites e os erros.]]></description>
+    </item>
+    <item>
+      <title>Chaves de acesso: escopos e limites</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/authentication</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/authentication</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Crie uma chave de acesso do HabitForge, escolha o que ela pode ler, mudar ou excluir, veja-a de novo até dez minutos depois de entrar e respeite os limites.]]></description>
+    </item>
+    <item>
+      <title>Seus hábitos em qualquer app de calendário</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/calendar-feed</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/calendar-feed</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Assine no Google Calendar, Outlook ou Apple Calendar os dias dos seus hábitos e as datas dos desafios, em um feed só de leitura que você encerra quando quiser.]]></description>
+    </item>
+    <item>
+      <title>Mudanças para desenvolvedores: API e MCP</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/changelog</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Cada mudança na API do HabitForge, na conexão MCP, nos webhooks, no feed de calendário e no login em duas etapas, da mais recente para a mais antiga de todas.]]></description>
+    </item>
+    <item>
+      <title>Conectar um assistente de IA ao HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/mcp</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/mcp</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Conecte um assistente de IA ao HabitForge por MCP: o endereço, os passos para Claude, ChatGPT, Claude Code e Cursor, a aprovação e as exclusões confirmadas.]]></description>
+    </item>
+    <item>
+      <title>Login em duas etapas no HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/two-step-sign-in</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Ligue o login em duas etapas do HabitForge com um app autenticador: códigos de recuperação, navegador lembrado por sete dias e o que fazer sem o celular.]]></description>
+    </item>
+    <item>
+      <title>Webhooks do HabitForge: eventos e assinatura</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/webhooks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/webhooks</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Receba do HabitForge um aviso no seu servidor quando um hábito, check-in, pausa ou conquista muda: eventos, assinatura Standard Webhooks, tentativas e testes.]]></description>
+    </item>
+    <item>
+      <title>White-label e licenciamento do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Tenha o HabitForge com o seu próprio nome. Hospedamos no seu domínio, com nome e cores seus, na web e no Android; o código-fonte também pode ser comprado.]]></description>
+    </item>
+    <item>
+      <title>O que uma licença white-label entrega</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/delivered</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/delivered</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[O que as plataformas web e mobile de uma licença white-label do HabitForge incluem, o que fica conosco e o que a compra do código-fonte entrega a você.]]></description>
+    </item>
+    <item>
+      <title>Perguntas sobre o white-label do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/faq</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/faq</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[O que os compradores perguntam primeiro sobre licenciar o HabitForge com o próprio nome: código-fonte, exclusividade, domínios, contas de loja e pagamento.]]></description>
+    </item>
+    <item>
+      <title>Como a sua cópia white-label é configurada</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/setup</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/setup</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Os passos entre pagar por uma licença white-label do HabitForge e a sua cópia entrar no ar no seu domínio, com o seu nome, o seu logotipo e as suas cores.]]></description>
+    </item>
+    <item>
+      <title>Atualizações e renovações da licença</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/updates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/updates</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[O que conta como atualização, os seis meses incluídos em cada licença e em cada compra do código-fonte, e como renovar pela chave de licença depois disso.]]></description>
+    </item>
+    <item>
+      <title>Verificar uma licença do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/verify</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/white-label/verify</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Toda cópia licenciada do HabitForge publica um arquivo de licença. Verifique pela chave ou pelo domínio em que a cópia funciona e entenda cada resposta.]]></description>
+    </item>
+    <item>
+      <title>IA e Speak: o que fazem no HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/ai-and-speak</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/ai-and-speak</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[O HabitForge rascunha o ciclo de um hábito, relê a sua semana, ajuda com um post e transforma fala em sugestões. Nada é salvo até você apertar Salvar.]]></description>
+    </item>
+    <item>
+      <title>Suporte: buscar ajuda com o HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/support</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/support</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Como buscar ajuda com o HabitForge: o formulário de contato no app, um e-mail ao autor ou uma issue da documentação. Há plano grátis e os planos Pro e Família.]]></description>
+    </item>
+    <item>
+      <title>Tours das páginas e Como funciona</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/tours-and-walkthrough</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/tours-and-walkthrough</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Cada página principal do HabitForge tem um tour curto no botão de placa do cabeçalho, e a página Como o HabitForge funciona explica o app em seis passos.]]></description>
+    </item>
+    <item>
+      <title>Análises: gráficos semanais dos hábitos</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/analytics</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/analytics</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[As análises do HabitForge transformam o seu histórico de check-ins em gráficos semanais, para você ver quais hábitos estão firmes e quais estão escapando.]]></description>
+    </item>
+    <item>
+      <title>Comunidade: mural, desafios e amizades</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/community</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/community</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[A comunidade do HabitForge traz mural, desafios, amizades e ranking, com denúncia e bloqueio. Um perfil novo já começa visível, e você pode mudar isso.]]></description>
+    </item>
+    <item>
+      <title>Lembretes e notificações do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/reminders-and-notifications</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/features/reminders-and-notifications</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Um sino no app conta o que aconteceu enquanto você estava fora, e o seu aparelho dispara os lembretes: um por dia e um por hábito, nos dias previstos.]]></description>
+    </item>
+    <item>
+      <title>Check-ins e sequências de hábitos</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/check-ins-and-streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/check-ins-and-streaks</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Um check-in diz ao HabitForge que você fez um hábito hoje. Check-ins seguidos formam uma sequência e rendem pontos, e a sua maior sequência fica guardada.]]></description>
+    </item>
+    <item>
+      <title>Níveis e pontos: a escada da forja</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/levels-and-points</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/levels-and-points</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Os pontos vêm dos check-ins e das conquistas de todos os seus hábitos, e elevam o seu nível por dez degraus da forja, de Faísca até chegar a Mestre da forja.]]></description>
+    </item>
+    <item>
+      <title>Força da corda: como ela é calculada</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/rope-strength</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/rope-strength</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[A medida de força do HabitForge: a corda engrossa de um fio até uma corrente enquanto você continua, e desfia onde você parou. É um cálculo, não uma previsão.]]></description>
+    </item>
+  </channel>
+</rss>

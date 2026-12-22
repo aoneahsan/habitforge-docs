@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HabitForge Docs, favicon. The app's own mark: keep it in step with the app icon. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" role="img" aria-label="HabitForge">
+  <title>HabitForge</title>
+  <rect width="16" height="16" fill="#120c0a"/>
+  <path fill="#a97664" d="M2 4H14A0.5 0.5 0 0 1 14 5H2A0.5 0.5 0 0 1 2 4Z"/>
+  <path fill="#f5835b" d="M2 6H14A1 1 0 0 1 14 8H2A1 1 0 0 1 2 6Z"/>
+  <path fill="#fad371" d="M2 9H14A1.5 1.5 0 0 1 14 12H2A1.5 1.5 0 0 1 2 9Z"/>
+</svg>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HabitForge Docs, navbar and JSON-LD logo. The app's own mark: keep it in step with the app icon. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="96" height="96" role="img" aria-label="HabitForge">
+  <title>HabitForge</title>
+  <rect width="180" height="180" fill="#120c0a"/>
+  <path fill="#a97664" d="M38 66.5H142A3 3 0 0 1 142 72.5H38A3 3 0 0 1 38 66.5Z"/><path fill="#f5835b" d="M38 79.5H142A6 6 0 0 1 142 91.5H38A6 6 0 0 1 38 79.5Z"/><path fill="#fad371" d="M38 93.5H142A10 10 0 0 1 142 113.5H38A10 10 0 0 1 38 93.5Z"/>
+</svg>
