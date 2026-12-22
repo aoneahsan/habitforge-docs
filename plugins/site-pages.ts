@@ -332,6 +332,8 @@ export default function sitePages(context: LoadContext): Plugin {
           '@script': join(context.siteDir, 'src', 'css', 'scripts', currentLocale()),
           // Hindi's search would carry a Thai dictionary: see the file.
           [`${realpathSync(join(context.siteDir, 'node_modules', 'lunr-languages', 'wordcut.js'))}$`]: join(context.siteDir, 'src', 'lib', 'noWordcut.ts'),
+          // The colouring rules for code samples arrive with a code sample, not with every page: see codeLanguages.ts.
+          [`${realpathSync(join(context.siteDir, 'node_modules', '@docusaurus', 'theme-classic', 'lib', 'prism-include-languages.js'))}$`]: join(context.siteDir, 'src', 'lib', 'noCodeLanguages.ts'),
         },
       },
     }),

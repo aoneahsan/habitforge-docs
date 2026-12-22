@@ -54,7 +54,7 @@ export default function HomeGuide(): ReactNode {
           ))}
         </div>
       </section>
-      <section className={styles.section}>
+      <section className={`${styles.section} farPart`}>
         <h2 id="start-here">{W['home.start.heading']}</h2>
         <ol className={`${styles.steps} ${styles.measure}`}>
           {START.map((page) => (
@@ -62,7 +62,7 @@ export default function HomeGuide(): ReactNode {
           ))}
         </ol>
       </section>
-      <section className={styles.section}>
+      <section className={`${styles.section} farPart`}>
         <h2 id="popular-guides">{W['home.popular.heading']}</h2>
         <ul className={styles.guides}>
           {POPULAR.map((page) => (
@@ -71,7 +71,7 @@ export default function HomeGuide(): ReactNode {
         </ul>
       </section>
       <ReferenceSections />
-      <section className={styles.section}>
+      <section className={`${styles.section} farPart`}>
         <h2 id="faq">{W['home.faq.heading']}</h2>
         <div className={styles.faq}>
           {FAQ.map(({ question, answer }) => (

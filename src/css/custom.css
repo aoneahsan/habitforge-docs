@@ -304,3 +304,19 @@ html[dir='rtl'] .navbar [class*='searchBarContainer'] [class*='searchClearButton
 :lang(hi) .theme-last-updated {
   font-style: normal;
 }
+
+/* A part far down a long page: the browser lays it out when the reader comes near, not before the first screen. Its words
+   stay in the page for search, find and screen readers. The size is a first guess; the real one is remembered. */
+.farPart {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 40rem;
+}
+/* An address that names a part is scrolled to by real heights, so nothing is left to a guess. */
+:root:has(:target) .farPart {
+  content-visibility: visible;
+}
+@media print {
+  .farPart {
+    content-visibility: visible;
+  }
+}

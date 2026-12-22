@@ -73,7 +73,7 @@ export default function MoreFromZaions(): ReactNode {
   }, [isPlaying, isInside, isHidden, now]);
 
   return (
-    <section className={styles.band} aria-labelledby="eco-title">
+    <section className={`${styles.band} farPart`} aria-labelledby="eco-title">
       <div className="container">
         <div className={styles.head}>
           <div>
