@@ -184,3 +184,42 @@ html[dir='rtl'] .navbar [class*='searchClearButton'] {
   left: 0.8rem;
 }
 /*rtl:end:ignore*/
+
+/* On a small laptop the longer languages pushed the product's own name out of the bar. There the search box folds to its
+   magnifier until it is used, the row closes up, and GitHub, which the footer also carries, steps back last. */
+@media (min-width: 997px) and (max-width: 1279px) {
+  .navbar .navbar__item {
+    padding-inline: 0.5rem;
+  }
+  .navbar .navbar__search-input:not(:focus) {
+    width: 2.25rem;
+    padding: 0;
+  }
+  .navbar .navbar__search-input:not(:focus)::placeholder {
+    color: transparent;
+  }
+  .navbar [class*='searchBarContainer']:not([class*='focused']) [class*='searchHintContainer'] {
+    display: none;
+  }
+}
+@media (min-width: 997px) and (max-width: 1099px) {
+  .navbar .navbar__items--right > .navbar__link[href^='https://github.com'] {
+    display: none;
+  }
+}
+
+/* Each search result is one clipped line; without this every line drew a scroll bar of its own. */
+.navbar [class*='hitTitle'],
+.navbar [class*='hitPath'],
+.navbar [class*='hitWrapper'] {
+  overflow: hidden;
+}
+
+/* The dates under a page follow the same rule as the rest of the text. */
+:lang(ar) .theme-last-updated,
+:lang(ur) .theme-last-updated,
+:lang(zh-Hans) .theme-last-updated,
+:lang(ja) .theme-last-updated,
+:lang(hi) .theme-last-updated {
+  font-style: normal;
+}
