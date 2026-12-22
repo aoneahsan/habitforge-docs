@@ -161,6 +161,11 @@
   text-align: left;
 }
 
+/* A Latin name that is a link keeps the dots beside it on their own sides. */
+[dir='rtl'] p a {
+  unicode-bidi: isolate;
+}
+
 /* The search box carries its own right-to-left rules, and the build turns them round a second time: the magnifier and
    the shortcut ended on top of each other. */
 html[dir='rtl'] .navbar [class*='searchBarContainer'],
