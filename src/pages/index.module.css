@@ -74,3 +74,4 @@
 [dir='rtl'] .on {
   transform: scaleX(-1);
 }
+.also a .on { margin-inline-start: .3em; }

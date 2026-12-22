@@ -137,3 +137,50 @@
 .menu__link {
   line-height: 1.5;
 }
+
+/* Arabic, Urdu, Chinese, Japanese and Hindi letters have no italic; the browser would slant them by force. */
+:lang(ar) em,
+:lang(ur) em,
+:lang(zh-Hans) em,
+:lang(ja) em,
+:lang(hi) em {
+  font-style: normal;
+}
+
+/* The build mirrors every physical value for Arabic and Urdu. What follows is written for those pages already, so it is
+   left as it stands. */
+/*rtl:begin:ignore*/
+/* Code reads left to right inside a right-to-left line: `hf_pat_` must not become `_hf_pat`. */
+[dir='rtl'] code,
+[dir='rtl'] pre,
+[dir='rtl'] kbd {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[dir='rtl'] pre {
+  text-align: left;
+}
+
+/* The search box carries its own right-to-left rules, and the build turns them round a second time: the magnifier and
+   the shortcut ended on top of each other. */
+html[dir='rtl'] .navbar [class*='searchBarContainer'],
+html[dir='rtl'] .navbar .navbar__search-input {
+  direction: rtl;
+}
+html[dir='rtl'] .navbar .navbar__search-input {
+  padding: 0 2.25rem 0 0.5rem;
+}
+html[dir='rtl'] .navbar [class*='searchIcon'] {
+  right: 0.75rem;
+  left: auto;
+}
+html[dir='rtl'] .navbar [class*='searchHintContainer'] {
+  right: auto;
+  left: 10px;
+  direction: ltr;
+}
+html[dir='rtl'] .navbar [class*='searchClearButton'] {
+  right: auto;
+  left: 0.8rem;
+}
+/*rtl:end:ignore*/
