@@ -157,7 +157,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
     <Layout title={words.headTitle} description={words.metaDescription}>
       <main className={`container ${styles.page}`}>
         <header className={styles.header}>
-          <h1 className={styles.title}>{words.title}</h1>
+          <h1 id="sitemap-title" className={styles.title}>{words.title}</h1>
           <p className={styles.intro}>{words.intro}</p>
         </header>
 
@@ -197,7 +197,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
         </div>
 
         {shown.map((group) => (
-          <section key={group.key} className={styles.group} aria-labelledby={groupId(group.key)}>
+          <section key={group.key} className={styles.group} aria-labelledby={`sitemap-title ${groupId(group.key)}`}>
             <h2 id={groupId(group.key)} className={styles.groupTitle}>
               <span className={styles.groupBadge}>
                 <GroupIcon name={group.icon} className={styles.groupIcon} />

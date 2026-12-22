@@ -87,7 +87,7 @@ export default function MoreFromZaions(): ReactNode {
           onFocus={() => setInside(true)} onBlur={() => setInside(false)}>
           <ul ref={track} className={styles.track} tabIndex={0} aria-labelledby="eco-title">
             {FEATURED.map((product, at) => (
-              <li key={product.id} role="group" aria-roledescription={W['eco.slide']} aria-label={place(at)} className={styles.slide}>
+              <li key={product.id} aria-roledescription={W['eco.slide']} aria-label={place(at)} className={styles.slide}>
                 <ProductMark product={product} size={44} />
                 <h3 className={styles.name}>{product.name}</h3>
                 <p className={styles.line}>{product.line}</p>

@@ -133,6 +133,59 @@
   }
 }
 
+/* Anything a finger presses is 44 px, up to a tablet on its side. */
+@media (max-width: 1024px) {
+  .navbar__brand,
+  .breadcrumbs__link,
+  .footer__link-item,
+  .button {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .breadcrumbs__link,
+  .button {
+    min-width: 44px;
+    justify-content: center;
+  }
+  .navbar .navbar__search-input {
+    height: 44px;
+  }
+}
+@media (max-width: 996px) {
+  .navbar__toggle {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+@media (min-width: 997px) and (max-width: 1024px) {
+  .navbar__item.navbar__link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* The key names in the search box were drawn in the placeholder's ink, 1.5 to 1 on the box. */
+.navbar kbd[class*='searchHint'] {
+  color: var(--ifm-color-emphasis-800);
+}
+
+/* A link in the middle of a sentence is underlined: its colour alone sits too close to the words around it. */
+main dd a,
+main p a:not(.button) {
+  text-decoration: underline;
+}
+
+/* The page you are on is marked on a tint, where the brand's own red reaches only 4.3 to 1. */
+html[data-theme='light'] .menu__link--active,
+html[data-theme='light'] .breadcrumbs__item--active .breadcrumbs__link {
+  color: var(--ifm-color-primary-dark);
+}
+
 /* The label clips what falls below its line, and at Infima's 1.25 that is the foot of a "g". */
 .menu__link {
   line-height: 1.5;
