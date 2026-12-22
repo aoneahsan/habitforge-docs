@@ -34,7 +34,7 @@ The in-app pages are the source of truth. If anything here differs from them, fo
 - **Sign-in is Google-only.** HabitForge uses your Google account to identify you; there is no password to store.
 - **Your data is your habits.** Habits, check-ins, streaks, achievements, and community activity are stored so the app can show them back to you. If a habit follows a [template](../habits/templates.md), so is your place in it.
 - **Notifications are optional.** Push is off until you turn it on.
-- **The community is opt-in.** Nothing about you appears in the community unless you choose to participate, and you control your visibility.
+- **A new profile starts visible.** Anyone signed in can see it, and it is ranked on the leaderboard, until you change that in Settings → Privacy. You post, comment and join only if you choose to.
 
 ## Export and deletion {#export-and-deletion}
 

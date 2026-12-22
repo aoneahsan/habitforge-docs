@@ -43,7 +43,7 @@ Early tiers come quickly so progress feels real in the first week; later tiers w
 ## Where you see it {#where-you-see-it}
 
 - A **level tile** on the dashboard shows your points, current tier, and progress to the next.
-- A **level badge** appears on your profile and, if you join the [community](../features/community.md), on leaderboard rows.
+- A **level badge** appears on your profile and on your [leaderboard](../features/community.md) row, unless you take yourself off it.
 
 ## Tips {#tips}
 
