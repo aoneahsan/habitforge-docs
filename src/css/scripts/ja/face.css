@@ -13,3 +13,9 @@
 :root:lang(ja) :is(h1, h2, h3, h4) {
   line-height: 1.4;
 }
+
+/* A heading breaks between phrases, never inside ドキュメント. A browser without it keeps its ordinary breaks. */
+:root:lang(ja) :is(h1, h2, h3, h4) {
+  word-break: auto-phrase;
+  text-wrap: balance;
+}

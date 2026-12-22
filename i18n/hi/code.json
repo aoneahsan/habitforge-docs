@@ -1,0 +1,89 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "पेज के ऊपर जाएँ"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "लंबी लाइनें मोड़ें या सीधी रखें"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "“{label}” वाला हिस्सा बंद करें"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "“{label}” वाला हिस्सा खोलें"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "यह पेज रुक गया।"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "फिर कोशिश करें"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(नए टैब में खुलता है)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "मुख्य मेन्यू"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "कुछ नहीं मिला"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "सारे नतीजे देखें"
+  },
+  "theme.admonition.caution": {
+    "message": "सावधानी"
+  },
+  "theme.admonition.danger": {
+    "message": "ख़तरा"
+  },
+  "theme.admonition.info": {
+    "message": "जानकारी"
+  },
+  "theme.admonition.note": {
+    "message": "ध्यान दें"
+  },
+  "theme.admonition.tip": {
+    "message": "सुझाव"
+  },
+  "theme.admonition.warning": {
+    "message": "चेतावनी"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "गहरा या हल्का रंग चुनें (अभी {mode})"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "गहरा"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "हल्का"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "सिस्टम जैसा"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 पेज|{count} पेज"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "होम पेज"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "आप यहाँ हैं"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "मेन्यू बंद करें"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "दस्तावेज़ के हिस्से"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "मेन्यू खोलें या बंद करें"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "मेन्यू बंद करें"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "मेन्यू खोलें"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "भाषाएँ"
+  }
+}

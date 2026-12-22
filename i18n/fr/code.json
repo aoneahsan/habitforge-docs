@@ -1,0 +1,32 @@
+{
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(s’ouvre dans un nouvel onglet)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Navigation principale"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Aucun résultat"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Voir tous les résultats"
+  },
+  "theme.admonition.danger": {
+    "message": "danger"
+  },
+  "theme.admonition.info": {
+    "message": "info"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "mode du système"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Sommaire de la documentation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Replier le menu"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Déplier le menu"
+  }
+}

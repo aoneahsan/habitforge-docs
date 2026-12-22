@@ -1,0 +1,35 @@
+{
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "طيّ القسم «{label}»"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "فتح القسم «{label}»"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(يُفتح في علامة تبويب جديدة)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "القائمة الرئيسية"
+  },
+  "theme.admonition.warning": {
+    "message": "تحذير"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "وضع النظام"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "إغلاق القائمة"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "أقسام التوثيق"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "فتح القائمة أو إغلاقها"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "طيّ القائمة"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "فتح القائمة"
+  }
+}

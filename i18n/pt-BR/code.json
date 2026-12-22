@@ -1,0 +1,11 @@
+{
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(abre em uma nova aba)"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Nenhum resultado"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos os resultados"
+  }
+}
