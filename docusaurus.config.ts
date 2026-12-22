@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { themes as prismThemes } from 'prism-react-renderer';
+import { darkCode, lightCode } from './src/codeColours';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed';
@@ -420,8 +420,8 @@ const config: Config = {
       copyright: say('foot.credit', { year: new Date().getFullYear() }),
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
+      theme: lightCode,
+      darkTheme: darkCode,
       additionalLanguages: ['bash', 'json', 'tsx', 'typescript'],
     },
     docs: {
