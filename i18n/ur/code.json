@@ -1,0 +1,8 @@
+{
+  "theme.SearchBar.noResultsText": {
+    "message": "کچھ نہیں ملا"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "تمام نتائج دیکھیں"
+  }
+}
