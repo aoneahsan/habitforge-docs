@@ -22,7 +22,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 ## iPhone أم لا {#iphone-or-not}
 
-إذا كنت باقيًا مع iPhone وApple Watch، فإن Streaks أنسب لك. شراء واحد بسعر $5.99، وأدوات في كل مكان، وبعض المهام يسجّلها Apple Health نيابة عنك. ولا يفعل HabitForge شيئًا من ذلك؛ و[القائمة الكاملة لما ليس لدينا](./index.md#what-habitforge-does-not-do) قصيرة لكنها حقيقية.
+إذا كنت باقيًا مع iPhone وApple Watch، فإن Streaks أنسب لك. شراء واحد بسعر ⁦$5.99⁩، وأدوات في كل مكان، وبعض المهام يسجّلها Apple Health نيابة عنك. ولا يفعل HabitForge شيئًا من ذلك؛ و[القائمة الكاملة لما ليس لدينا](./index.md#what-habitforge-does-not-do) قصيرة لكنها حقيقية.
 
 يستحق الانتقال إذا كنت تنتقل إلى Android، أو تقضي معظم يومك أمام حاسوب. وتحصل أيضًا على حبل يتنسّل فقط عند الفوات، بينما يعود العد في Streaks إلى الصفر، وعلى مجتمع بدل مهمة مشتركة واحدة.
 
