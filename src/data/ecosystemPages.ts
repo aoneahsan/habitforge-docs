@@ -8,6 +8,8 @@
  */
 export interface EcosystemPageCopy {
   readonly title: string;
+  /** The search description, 140 to 160 characters (SEO-16). Not shown on the page. */
+  readonly description: string;
   readonly intro: string;
   /** What to have in hand first. */
   readonly ready: readonly string[];
@@ -23,6 +25,7 @@ export const BACK_TO_LIST = 'Back to all products';
 export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   rentparty: {
     title: 'Before you start a Rent Party game',
+    description: 'What to know before a first Rent Party game: no install and no sign-up on one shared phone, a Google account for online tables, and what paid plans add.',
     intro: 'Nothing has to be installed and nobody has to sign up for a first game. You need an account later, for online tables.',
     ready: ['A current browser, iPhone and iPad included, or Android 8.0 for the app', 'Two or more players, or CPU characters in the empty seats', 'A Google account, for online play and cloud saves only'],
     parts: [
@@ -33,6 +36,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   lifewell: {
     title: 'Before you start with LifeWell',
+    description: 'What to decide before you open LifeWell: whose names to add first, which parts stay switched off until you want them, and how it treats your phone contacts.',
     intro: 'Decide first what you want to keep in it. LifeWell opens on people and moments, and every other part waits until you switch it on.',
     ready: ['A browser or an Android phone', 'A Google account', 'The names of three or four people to begin with'],
     parts: [
@@ -43,6 +47,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   'native-update': {
     title: 'Before you add Native Update to an app',
+    description: 'What to check before you add Native Update: whether your app is Capacitor or Flutter, what an over-the-air fix can change, and what still needs the store.',
     intro: 'Check which kind of app you have, because the answer changes how much of Native Update you can use.',
     ready: ['A Capacitor, React Native, Flutter or native Android app', 'A signing key pair, with the private half kept secret', 'A server or CI secret store for any access token'],
     parts: [
@@ -53,6 +58,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   'aoneahsan-portfolio': {
     title: 'Before you book a call with Ahsan Mahmood',
+    description: 'The first call with Ahsan Mahmood is thirty minutes and free. Here are the three answers to bring, so that the time goes on your project and not on basics.',
     intro: 'The first call is thirty minutes and free. It goes further if you arrive with three answers.',
     ready: ['What you want built, in two or three sentences', 'Roughly when you need it', 'A budget range'],
     parts: [
@@ -63,6 +69,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   labflow: {
     title: 'Before your lab moves to LabFlow',
+    description: 'What to settle before a diagnostic lab moves to LabFlow: your own reference intervals, who may release a result, and what to do when the internet drops.',
     intro: 'Settle two things before anyone signs in: your own reference intervals, and who may release a result.',
     ready: ['The reference intervals your laboratory has established', 'At least two people, since nobody releases a result they entered', 'A steady connection at the bench'],
     parts: [
@@ -73,6 +80,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   'video-controls-plus': {
     title: 'Before you install Video Controls Plus',
+    description: 'What to know before you install Video Controls Plus: which browsers it runs in, which keys work straight away and which of them wait for an account.',
     intro: 'It adds buttons and keys to video in the browser. Some of those keys work at once and some wait for an account, so here is which.',
     ready: ['Chrome, Firefox or Edge', 'A site that plays ordinary HTML5 video', 'A Google account, for the keys listed below'],
     parts: [
@@ -83,6 +91,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   ztools: {
     title: 'Before you use a ZTools tool',
+    description: 'What a ZTools tool needs from you: usually nothing, since most run on the page itself. A few run on a server and ask you to sign in, and this says which.',
     intro: 'For most of them there is nothing to prepare: open the page and use it. A few run on a server and ask you to sign in.',
     ready: ['Any modern browser, or Android 8.0 for the app', 'The file or the text you want changed', 'A Google account, for server tools, shared AI and Speak'],
     parts: [
@@ -93,6 +102,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   windowsweep: {
     title: 'Before you run windowsweep',
+    description: 'What to do before you run windowsweep: check the Windows version, scan first, read the list of paths, and keep the real run for another day entirely.',
     intro: 'Check the Windows version, then plan on a scan first and a real run on another day.',
     ready: ['Windows 10 version 1809 or later, or Windows 11', 'Node 14 or newer, only if you start it with npx', 'Ten minutes to read what the scan prints'],
     parts: [
@@ -103,6 +113,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   achat: {
     title: 'Before you move a chat to AchatAI',
+    description: 'Choose the kind of chat before the first message in AchatAI. The kind decides who can read it, how long it stays and whether anybody needs an account.',
     intro: 'Pick the kind of chat before the first message, since the kind decides who can read it and how long it stays.',
     ready: ['A current browser, or the Android app from Google Play', 'A Google account, for everything except anonymous rooms', 'A username you do not mind strangers seeing'],
     parts: [
@@ -113,6 +124,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   clearhire: {
     title: 'Before you build a resume in ClearHire',
+    description: 'What to gather before you build a resume in ClearHire: job dates first, since those are what a past employer is asked to confirm, and then the wording.',
     intro: 'Collect the dates first. Everything else can be written in the app, and dates are what a past employer will be asked to confirm.',
     ready: ['Start and end months for each job', 'A contact at each company you want to confirm', 'One real advert for the role you are after'],
     parts: [
@@ -123,6 +135,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   netcage: {
     title: 'Before you install NetCage',
+    description: 'What to know before you install NetCage: it comes from its own website and not from a store, and it uses the one VPN slot that Android gives each phone.',
     intro: 'NetCage comes from its own website and works through Android\'s VPN slot. Both of those are worth a minute before you tap install.',
     ready: ['Android 8.0 or newer', 'Permission for your browser to install one app, which you can take back afterwards', 'No other VPN you need at the same time'],
     parts: [
@@ -133,6 +146,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   empora: {
     title: 'Before you install Empora',
+    description: 'What to check before you install Empora: the PHP, WordPress and WooCommerce versions on your site, and the list of plugins you are hoping to retire.',
     intro: 'Look at three version numbers on your site and make a list of the plugins you hope to retire.',
     ready: ['WordPress 6.6, WooCommerce 8.0 and PHP 8.1, or newer', 'Admin access to upload a plugin', 'The list of plugins it is meant to replace'],
     parts: [
@@ -143,6 +157,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   trizlink: {
     title: 'Before you share a Trizlink link',
+    description: 'What to decide before you share a Trizlink link: the ending, because the address behind it can change later and the link people have saved cannot.',
     intro: 'Choose the ending of the link with care. The address behind it can change later, and the link people have already saved cannot.',
     ready: ['An account, one for the web and the phone', 'The slug you want, short enough to say aloud', 'Access to your DNS, if you will use your own domain'],
     parts: [
@@ -153,6 +168,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   callvault: {
     title: 'Before you record a call with CallVault',
+    description: 'What to learn before you record a call with CallVault: your local rule on recording, and that telling the other person is left to you and not to the app.',
     intro: 'Learn your local rule about recording calls first. The app does not announce itself on the line, so telling the other person is up to you.',
     ready: ['Android 8.0 or newer', 'The APK from its own releases page, and the checksum to compare', 'A quiet place for a call on speaker'],
     parts: [
@@ -163,6 +179,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   pregnancypal: {
     title: 'Before you start a PregnancyPal record',
+    description: 'What you need to start a PregnancyPal record: very little, in any week. The rest is filled in as appointments come, and this page says what to have near.',
     intro: 'You can begin on any week with very little. Most people fill in the rest as appointments come.',
     ready: ['Your due date, or your best guess at it', 'A Google account, since there is no separate password', 'The notes from your last visit, if you have them'],
     parts: [
@@ -173,6 +190,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   tilawah: {
     title: 'Before your first Tilawah lesson',
+    description: 'How to begin with Tilawah: take a recorded lesson first, note the part you want corrected, and then book a live session with a teacher who can hear you.',
     intro: 'Start with a recorded lesson and book a teacher once you know which part you want corrected.',
     ready: ['A browser on a phone or a computer', 'Headphones and a quiet corner', 'A free half hour in your own time zone, for a live session'],
     parts: [
@@ -183,6 +201,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   macleanup: {
     title: 'Before you run macleanup',
+    description: 'What to do before you run macleanup: back up what you cannot replace. Previews are harmless, and most of the real sections do not pass through the Trash.',
     intro: 'Make a backup of whatever you cannot replace. Previews are harmless, and most of the real sections do not go through the Trash.',
     ready: ['macOS 11 or later, on Apple silicon or Intel', 'A current backup', 'One section number to start with'],
     parts: [
@@ -193,6 +212,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   'linux-cleanup': {
     title: 'Before you run linux-cleanup',
+    description: 'What to run first with linux-cleanup: the read-only scan. It costs nothing, shows what the caches hold, and may tell you nothing there is worth cleaning.',
     intro: 'Run the read-only scan as your first command. It costs nothing, and it may tell you there is nothing worth cleaning.',
     ready: ['An x86_64 machine for the desktop app', 'Node, if you use the command line through npx', 'A copy of anything in Downloads you care about'],
     parts: [
@@ -203,6 +223,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   waylock: {
     title: 'Before you wait for Waylock',
+    description: 'Waylock has no public install yet. The only way in is an invitation to its internal test on Google Play, so plan your deliveries with something else for now.',
     intro: 'There is no public install yet. The only way in is an invitation to its internal test on Google Play, so plan your deliveries with something else for now.',
     ready: ['An Android 8.0 phone, when the time comes', 'A Google account', 'Your usual list of stops, to judge it by'],
     parts: [
@@ -213,6 +234,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   'capacitor-auth-manager': {
     title: 'Before you add Capacitor Auth Manager',
+    description: 'What to confirm before you add Capacitor Auth Manager: that Google sign-in alone is enough for your users, since version 4 switches on no other provider.',
     intro: 'Confirm that Google alone is enough for your users. Version 4 switches on no other provider.',
     ready: ['A Capacitor app', 'A Google Cloud project with an OAuth client for each platform you ship', 'A backend that can verify the token you receive'],
     parts: [
@@ -223,6 +245,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   eatthis: {
     title: 'Before you ask Eat This',
+    description: 'How to ask Eat This a good question: bring one at a time, whether it is a nutrient, how you feel today, or a food you already have waiting in the kitchen.',
     intro: 'Come with one question at a time: a nutrient, how you feel, or a food you already have in the kitchen.',
     ready: ['Any browser', 'The foods you leave out, such as dairy, nuts or gluten', 'Your doctor\'s number, if the question is really about an illness'],
     parts: [
@@ -233,6 +256,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   slackvault: {
     title: 'Before you set up SlackVault',
+    description: 'What to set aside before SlackVault: about an hour, whoever runs your Slack workspace, and three things to connect, one a Firebase project that you own.',
     intro: 'Set aside an hour and ask whoever runs your Slack workspace. There are three things to connect, and one of them is a Firebase project that you own.',
     ready: ['Chrome, Edge or Brave with developer mode allowed', 'A Google account, for a Firebase project with Cloud Firestore', 'Approval to install a read-only app in Slack'],
     parts: [
@@ -243,6 +267,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   smsapp: {
     title: 'Before you send with SMS App',
+    description: 'What to check before you send with SMS App: what your mobile operator charges and allows, because every message on the list leaves from your own SIM card.',
     intro: 'The messages leave from your own SIM, so your mobile operator\'s charges and rules apply to every one of them.',
     ready: ['An Android phone with a Pakistani SIM set as the default for SMS', 'A Google account, to register the phone', 'The list, and people\'s agreement to hear from you'],
     parts: [
@@ -253,6 +278,7 @@ export const ECOSYSTEM_PAGES: Readonly<Record<string, EcosystemPageCopy>> = {
   },
   'strata-storage': {
     title: 'Before you install Strata Storage',
+    description: 'When Strata Storage is worth installing, and when localStorage is enough: what to know about your app, its platforms and its data before you add the package.',
     intro: 'If your app is one website that saves two settings, use localStorage and stop reading. Strata earns its place when there are several kinds of storage to look after.',
     ready: ['Node 24.13 or later, and an ESM project', 'Capacitor, if you want the iOS and Android adapters', 'A phone to test on, for anything secure'],
     parts: [

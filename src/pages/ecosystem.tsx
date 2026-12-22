@@ -10,7 +10,7 @@ import styles from './ecosystem.module.css';
 
 const TITLE = 'Products from Zaions, with one limit each';
 const DESCRIPTION =
-  `${ECOSYSTEM.length} other products by Ahsan Mahmood under the Zaions name, from Android apps to developer packages, each with its one plain limit and what to have ready before you start.`;
+  `${ECOSYSTEM.length} other products by Ahsan Mahmood under the Zaions name, from Android apps to developer packages, each with its one plain limit and what to have ready.`;
 const SITE = 'https://habitforge-docs.aoneahsan.com';
 
 const VIEWS = ['grid', 'list', 'table'] as const;

@@ -11,6 +11,9 @@ import styles from '@site/src/pages/ecosystem.module.css';
 
 const SITE = 'https://habitforge-docs.aoneahsan.com';
 
+/** The products either side in the roster, the ends joined, so that every page is one step from two others. */
+const BESIDE = [['Previous product', -1], ['Next product', 1]] as const;
+
 /** `/ecosystem/<id>/`: what to have ready before you start with one product, and its limits (`plugins/site-pages.ts`). */
 export default function EcosystemProduct({ entry }: { readonly entry: { readonly id: string } }): ReactNode {
   const product = ECOSYSTEM.find((row) => row.id === entry.id);
@@ -30,7 +33,7 @@ export default function EcosystemProduct({ entry }: { readonly entry: { readonly
         '@id': `${url}#page`,
         name: copy.title,
         url,
-        description: copy.intro,
+        description: copy.description,
         dateModified: ECOSYSTEM_PAGES_CHECKED,
         about,
         author: { '@id': PERSON_ID },
@@ -47,7 +50,7 @@ export default function EcosystemProduct({ entry }: { readonly entry: { readonly
     ],
   };
   return (
-    <Layout title={copy.title} description={copy.intro}>
+    <Layout title={copy.title} description={copy.description}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(data)}</script>
       </Head>
@@ -74,6 +77,17 @@ export default function EcosystemProduct({ entry }: { readonly entry: { readonly
             <Link className="button button--primary" href={product.liveUrl}>Visit {product.visitName}</Link>
           </aside>
         </div>
+        <nav className={styles.beside} aria-label="Products from Zaions">
+          {BESIDE.map(([word, step]) => {
+            const other = ECOSYSTEM[(ECOSYSTEM.indexOf(product) + step + ECOSYSTEM.length) % ECOSYSTEM.length];
+            return other === undefined ? null : (
+              <p key={word}>
+                <span>{word}</span>
+                <Link to={productPath(other.id)}>{other.name}</Link>
+              </p>
+            );
+          })}
+        </nav>
       </main>
     </Layout>
   );
