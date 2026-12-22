@@ -60,7 +60,8 @@ weekdays only for a weekday one, and just the days you picked for anything else.
 ## Email {#email}
 
 HabitForge sends very little email: a welcome message, the occasional achievement, and a weekly digest
-carrying your own week. There are no marketing emails.
+carrying your own week. There are no marketing emails. The *Weekly email* switch in Settings controls the last
+two; emails about your account’s security and access keys always arrive.
 
 ## Turning it all off {#turning-it-all-off}
 
