@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/hi/</link>
     <description><![CDATA[आदत ट्रैकर जो आपकी निरंतरता को मोटी होती रस्सी की तरह दिखाता है, और जहाँ दूसरे लोग पास ही अपनी रस्सी बना रहे हैं।]]></description>
     <language>hi</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/hi/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForge में बदलावों की सूची, नया पहले</title>
+      <link>https://habitforge-docs.aoneahsan.com/hi/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge में नया क्या है, नया पहले: गिने हुए दिनों वाले कोर्स के टेम्पलेट, AI के मसौदे और Speak, कार्ड से भुगतान, और उनसे पहले का नया निर्माण और इतिहास।]]></description>
+    </item>
     <item>
       <title>Habitify से HabitForge पर आना: पूरी गाइड</title>
       <link>https://habitforge-docs.aoneahsan.com/hi/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Productive से HabitForge पर आना: टेम्पलेट और जगह वाले रिमाइंडर वहीं रह जाते हैं। आदतें खुद लिखें या AI से मसौदा बनवाएँ, और रुकी हुई आदतें रुकी रखें।]]></description>
-    </item>
-    <item>
-      <title>HabitForge में बदलावों की सूची, नया पहले</title>
-      <link>https://habitforge-docs.aoneahsan.com/hi/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[HabitForge में नया क्या है, नया पहले: गिने हुए दिनों वाले कोर्स के टेम्पलेट, AI के मसौदे और Speak, कार्ड से भुगतान, और उनसे पहले का नया निर्माण और इतिहास।]]></description>
     </item>
     <item>
       <title>दूसरे आदत ट्रैकर से HabitForge पर आना</title>

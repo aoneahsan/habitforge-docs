@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/ja/</link>
     <description><![CDATA[続ける力を、太くなっていくロープとして描く習慣トラッカー。隣では、ほかの人も自分のロープを育てています。]]></description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ja/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForgeの変更履歴（新しい順）</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeの変更を新しい順に載せています。番号付きの日があるテンプレート、AIの下書きとSpeak、カードでの支払い、その前の作り直しとそれまでの歩み。]]></description>
+    </item>
     <item>
       <title>HabitifyからHabitForgeへの乗り換え</title>
       <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[ProductiveからHabitForgeへ移る手順です。習慣のテンプレートと場所のリマインダーは移せません。自分で書くかAIに下書きを頼み、休んでいる習慣は一時停止にします。]]></description>
-    </item>
-    <item>
-      <title>HabitForgeの変更履歴（新しい順）</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[HabitForgeの変更を新しい順に載せています。番号付きの日があるテンプレート、AIの下書きとSpeak、カードでの支払い、その前の作り直しとそれまでの歩み。]]></description>
     </item>
     <item>
       <title>HabitForgeへの乗り換えガイド</title>

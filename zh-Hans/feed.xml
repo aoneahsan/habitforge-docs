@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/zh-Hans/</link>
     <description><![CDATA[一款习惯追踪器，把你的坚持画成一根看着它变粗的绳子，身边还有其他人在编自己的那一根。]]></description>
     <language>zh-Hans</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForge 更新日志，最新的在前</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge 的新内容，最新的在前：按编号日子跟随课程的模板、AI 草稿和 Speak、银行卡付款、页面导览，以及在这些之前的全新重建和早期版本的历史。]]></description>
+    </item>
     <item>
       <title>从 Habitify 搬到 HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[从 Productive 搬到 HabitForge：模板和基于地点的提醒会留在原处。自己写下习惯，或让 AI 草拟；原来暂停的习惯在这里也可以继续暂停，历史照样保留。]]></description>
-    </item>
-    <item>
-      <title>HabitForge 更新日志，最新的在前</title>
-      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[HabitForge 的新内容，最新的在前：按编号日子跟随课程的模板、AI 草稿和 Speak、银行卡付款、页面导览，以及在这些之前的全新重建和早期版本的历史。]]></description>
     </item>
     <item>
       <title>从其他习惯追踪器搬到 HabitForge</title>

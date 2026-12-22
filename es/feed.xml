@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/es/</link>
     <description><![CDATA[Una app de hábitos que dibuja tu constancia como una cuerda que ves engrosarse, con otras personas que hacen la suya a tu lado.]]></description>
     <language>es</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/es/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Registro de cambios de HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/es/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/es/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Lo nuevo en HabitForge, lo más reciente primero: plantillas con días numerados, borradores con IA y Speak, pagos con tarjeta, y la reconstrucción de la app.]]></description>
+    </item>
     <item>
       <title>Pasarte de Habitify a HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/es/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/es/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Pasarte de Productive a HabitForge: sus plantillas y sus recordatorios por lugar se quedan allá. Escribe tus hábitos o deja que la IA redacte un borrador.]]></description>
-    </item>
-    <item>
-      <title>Registro de cambios de HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/es/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/es/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Lo nuevo en HabitForge, lo más reciente primero: plantillas con días numerados, borradores con IA y Speak, pagos con tarjeta, y la reconstrucción de la app.]]></description>
     </item>
     <item>
       <title>Pasarte a HabitForge desde otra app</title>

@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/</link>
     <description><![CDATA[A habit tracker that draws your consistency as a rope you watch thicken, with other people building theirs beside you.]]></description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForge changelog, latest first</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[What is new in HabitForge, latest first: templates for courses with numbered days, AI drafts and Speak, card payments, and the rebuild and history before them.]]></description>
+    </item>
     <item>
       <title>Moving from Habitify to HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Moving from Productive to HabitForge: templates and place-based reminders stay behind. Write your own habits or let AI draft one, and keep paused habits paused.]]></description>
-    </item>
-    <item>
-      <title>HabitForge changelog, latest first</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[What is new in HabitForge, latest first: templates for courses with numbered days, AI drafts and Speak, card payments, and the rebuild and history before them.]]></description>
     </item>
     <item>
       <title>Moving to HabitForge</title>

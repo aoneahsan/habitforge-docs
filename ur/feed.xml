@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/ur/</link>
     <description><![CDATA[عادتوں کی ایسی ایپ جو آپ کی باقاعدگی کو رسی بنا کر دکھاتی ہے، جو آپ کے سامنے موٹی ہوتی ہے، اور ساتھ دوسرے لوگ اپنی اپنی بنا رہے ہوتے ہیں۔]]></description>
     <language>ur</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ur/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForge میں کیا بدلا، نیا پہلے</title>
+      <link>https://habitforge-docs.aoneahsan.com/ur/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForge میں نیا کیا ہے، تازہ سب سے پہلے: نمبر والے دنوں کے ٹیمپلیٹ، AI کے مسودے اور Speak، کارڈ سے ادائیگی، اور ان سے پہلے کی نئی تعمیر اور تاریخ۔]]></description>
+    </item>
     <item>
       <title>Habitify سے HabitForge پر منتقل ہونا</title>
       <link>https://habitforge-docs.aoneahsan.com/ur/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Productive سے HabitForge پر: ٹیمپلیٹ اور جگہ والی یاد دہانیاں وہیں رہ جاتی ہیں۔ اپنی عادت خود لکھیں یا AI سے مسودہ بنوائیں، اور رکی ہوئی عادت رکی رہنے دیں۔]]></description>
-    </item>
-    <item>
-      <title>HabitForge میں کیا بدلا، نیا پہلے</title>
-      <link>https://habitforge-docs.aoneahsan.com/ur/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[HabitForge میں نیا کیا ہے، تازہ سب سے پہلے: نمبر والے دنوں کے ٹیمپلیٹ، AI کے مسودے اور Speak، کارڈ سے ادائیگی، اور ان سے پہلے کی نئی تعمیر اور تاریخ۔]]></description>
     </item>
     <item>
       <title>HabitForge پر منتقل ہونا: سب رہنما</title>

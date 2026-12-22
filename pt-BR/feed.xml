@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/pt-BR/</link>
     <description><![CDATA[Um app de hábitos que desenha a sua constância como uma corda que você vê engrossar, com outras pessoas fazendo a delas ao seu lado.]]></description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/pt-BR/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Registro de mudanças do HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Novidades do HabitForge, da mais recente para a mais antiga: modelos com dias numerados, rascunhos de IA e Speak, pagamento com cartão e o que veio antes disso.]]></description>
+    </item>
     <item>
       <title>Mudar do Habitify para o HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Mudar do Productive para o HabitForge: modelos prontos e lembretes por local ficam para trás. Escreva os seus hábitos ou deixe a IA fazer um rascunho.]]></description>
-    </item>
-    <item>
-      <title>Registro de mudanças do HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Novidades do HabitForge, da mais recente para a mais antiga: modelos com dias numerados, rascunhos de IA e Speak, pagamento com cartão e o que veio antes disso.]]></description>
     </item>
     <item>
       <title>Mudar para o HabitForge: os guias</title>

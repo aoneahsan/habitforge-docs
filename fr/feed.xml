@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/fr/</link>
     <description><![CDATA[Un suivi d’habitudes qui dessine votre régularité comme une corde que vous voyez s’épaissir, avec d’autres personnes qui construisent la leur à côté de vous.]]></description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/fr/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Journal des modifications de HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/fr/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Les nouveautés de HabitForge, de la plus récente à la plus ancienne : modèles à jours numérotés, brouillons de l’IA et Speak, paiement par carte, et avant.]]></description>
+    </item>
     <item>
       <title>Passer de Habitify à HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/fr/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Passer de Productive à HabitForge : ses modèles et ses rappels de lieu restent là-bas. Écrivez vos habitudes, ou demandez un brouillon à l’IA.]]></description>
-    </item>
-    <item>
-      <title>Journal des modifications de HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/fr/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Les nouveautés de HabitForge, de la plus récente à la plus ancienne : modèles à jours numérotés, brouillons de l’IA et Speak, paiement par carte, et avant.]]></description>
     </item>
     <item>
       <title>Passer à HabitForge : tous les guides</title>

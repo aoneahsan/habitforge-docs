@@ -2565,6 +2565,12 @@ Source: https://habitforge-docs.aoneahsan.com/docs/reference/changelog/
 
 What is new in HabitForge, latest first. These notes mirror the app's release notes, so what you read here matches what shipped.
 
+## Web — 2026-12-23 — Undo works while the Speak sheet is open
+
+Saving what Speak suggested shows an Undo for ten seconds. While the sheet was open, pressing it did nothing. It now takes those records back, and the cards open again so you can change them and save once more. The Android app gets this with its next release.
+
+Replays of visits, which show us where a page confuses people, are now recorded only when nobody is signed in. They stop when you sign in.
+
 ## Web — 2026-12-22 — HabitForge in ten languages
 
 The website, the app, its emails and the docs now read in English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, Russian, Japanese and Urdu.
@@ -2760,7 +2766,7 @@ step before the public track. The web app installs to your home screen in the me
 - Get started — try the latest release.
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 23, 2026
 
 ---
 

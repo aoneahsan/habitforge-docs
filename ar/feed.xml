@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/ar/</link>
     <description><![CDATA[تطبيق لتتبّع العادات يرسم التزامك حبلًا تراه يغلظ، ومعك آخرون يفتلون حبالهم بجانبك.]]></description>
     <language>ar</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>سجل التغييرات في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ما الجديد في HabitForge، الأحدث أولًا: قوالب للدورات بأيامها المرقّمة، ومسودات الذكاء الاصطناعي وSpeak، والدفع بالبطاقة، وإعادة البناء، وما سبقها.]]></description>
+    </item>
     <item>
       <title>الانتقال من Habitify إلى HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/habitify</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/compare/productive</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[الانتقال من Productive إلى HabitForge: تبقى مكتبة العادات الجاهزة والتذكيرات المرتبطة بالمكان هناك. اكتب عاداتك بنفسك أو بمسودة ذكاء اصطناعي.]]></description>
-    </item>
-    <item>
-      <title>سجل التغييرات في HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[ما الجديد في HabitForge، الأحدث أولًا: قوالب للدورات بأيامها المرقّمة، ومسودات الذكاء الاصطناعي وSpeak، والدفع بالبطاقة، وإعادة البناء، وما سبقها.]]></description>
     </item>
     <item>
       <title>أدلة الانتقال إلى HabitForge</title>
