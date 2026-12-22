@@ -325,7 +325,16 @@ export default function sitePages(context: LoadContext): Plugin {
   return {
     name: 'site-pages',
     // The page's words are the folder of the language being built, so no page carries another language.
-    configureWebpack: () => ({ resolve: { alias: { '@words': wordsDir(currentLocale()), '@script': join(context.siteDir, 'src', 'css', 'scripts', currentLocale()) } } }),
+    configureWebpack: () => ({
+      resolve: {
+        alias: {
+          '@words': wordsDir(currentLocale()),
+          '@script': join(context.siteDir, 'src', 'css', 'scripts', currentLocale()),
+          // Hindi's search would carry a Thai dictionary: see the file.
+          [`${join(context.siteDir, 'node_modules', 'lunr-languages', 'wordcut.js')}$`]: join(context.siteDir, 'src', 'lib', 'noWordcut.ts'),
+        },
+      },
+    }),
     getPathsToWatch: () => [`${wordsDir(currentLocale())}/*.json`],
     async allContentLoaded({ allContent, actions }) {
       const data = collect(allContent, context);
