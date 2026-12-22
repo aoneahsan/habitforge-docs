@@ -20,6 +20,12 @@ keywords:
 
 **Lo nuevo en HabitForge, lo más reciente primero.** Estas notas siguen las notas de versión de la app, así que lo que lees aquí coincide con lo que salió.
 
+## Web, 2026-12-22: HabitForge en diez idiomas {#web--2026-12-22--ten-languages}
+
+El sitio web, la app, sus correos y la documentación ya se leen en inglés, chino, hindi, español, árabe, francés, portugués, ruso, japonés y urdu.
+
+El globo de la parte superior de la página cambia el idioma, y tu cuenta lo recuerda. Lo que escribe la gente, como una publicación o el nombre de un hábito, queda tal como lo escribió. La app de Android tendrá los diez idiomas en su próxima versión.
+
 ## Web, 2026-12-22: Speak vuelve a grabar en la web, y las páginas se abren donde las dejaste {#web--2026-12-22--speak-records-again-on-the-web-and-pages-open-where-you-left-them}
 
 Speak no podía llegar al micrófono en un navegador: una regla que enviaba nuestro propio sitio lo rechazaba antes de que se te preguntara. Ya funciona

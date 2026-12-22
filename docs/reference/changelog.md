@@ -20,6 +20,12 @@ keywords:
 
 **What is new in HabitForge, latest first.** These notes mirror the app's release notes, so what you read here matches what shipped.
 
+## Web — 2026-12-22 — HabitForge in ten languages {#web--2026-12-22--ten-languages}
+
+The website, the app, its emails and the docs now read in English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, Russian, Japanese and Urdu.
+
+The globe at the top of a page changes the language, and your account remembers it. What people write, such as a post or a habit name, stays as they wrote it. The Android app gets the ten languages with its next release.
+
 ## Web — 2026-12-22 — Speak records again on the web, and pages open where you left them {#web--2026-12-22--speak-records-again-on-the-web-and-pages-open-where-you-left-them}
 
 Speak could not reach the microphone in a browser: a rule our own site sent refused it before you were asked. It works
