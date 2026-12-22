@@ -22,18 +22,18 @@ import { RivalList } from '@site/src/components/RivalFacts';
 
 To decide whether to move, start with [the comparison page](https://habitforge.aoneahsan.com/compare). These guides are for once you have decided.
 
-## The guides
+## The guides {#the-guides}
 
 <RivalList />
 
-## What HabitForge does not do
+## What HabitForge does not do {#what-habitforge-does-not-do}
 
 - **No iOS app.** On an iPhone or iPad, HabitForge [runs in the browser](../apps/install-and-offline.md).
 - **No home screen widgets.** To check in, you open the app.
 - **No health or wearable sync.** A check-in is something you do on purpose.
 - **No guided way to replace a habit.** You can mark a habit as one to break and write down its cue and reward. Nothing here walks you through keeping those while you change the routine.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [Get started](../getting-started.md): open the app and sign in.
 - [Create a habit](../habits/create.md): every field on the form.

@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Do Habits is an iPhone tracker for goals you can log several times a day, with Apple Health and a vacation mode. HabitForge counts one check-in per habit per day, on the web and Android.**
 
-## Many logs a day, or one
+## Many logs a day, or one {#many-logs-a-day-or-one}
 
 If you log the same habit five times a day, or you need Apple Health and your iPhone widgets, stay. HabitForge has no iOS app, no widgets and no health sync ([the full list](./index.md#what-habitforge-does-not-do)).
 
 If the free three habits ran out, the free plan here holds 30. You also get a web and Android app, a rope where Do Habits has a chain, and friends and challenges around it.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **Export the CSV from Do Habits.** HabitForge cannot read it; keep it for the list and for your old numbers.
 2. **[Sign in with Google](../getting-started.md).**
@@ -37,7 +37,7 @@ If the free three habits ran out, the free plan here holds 30. You also get a we
 
 <Facts slug="do-habits" />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md): why one check-in a day.
 - [Do Habits beside HabitForge](https://habitforge.aoneahsan.com/compare/do-habits).

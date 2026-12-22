@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Fabulous coaches you through whole routines, with audio sessions and a coach you can book. HabitForge has no coach. You write your own habits, and AI drafts the wording only when you ask.**
 
-## Coach or tracker
+## Coach or tracker {#coach-or-tracker}
 
 If being guided through your morning is the reason it works, stay. HabitForge will not walk you through anything, and nothing [guides you through replacing one habit with another](./index.md#what-habitforge-does-not-do).
 
 Come over if you want a tracker, not a coach: your own habits, each with its cue and reward, a rope that shows where you stand, a free plan with no end date, and a price on the page.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **Notice what you still do without the audio.** Two or three parts of the routine, no more. Those are your first habits. Fabulous’s pages do not mention an export.
 2. **[Sign in with Google](../getting-started.md).**
@@ -39,7 +39,7 @@ Its pages also do not say whether a habit carries its cue, routine and reward, s
 
 <Facts slug="fabulous" hideNotStated />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [Fabulous beside HabitForge](https://habitforge.aoneahsan.com/compare/fabulous).

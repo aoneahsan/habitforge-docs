@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Streaks lives on Apple devices. HabitForge has no iOS app: on an iPhone you would use the web app in the browser, and lose the widgets and the Apple Health link.**
 
-## iPhone or not
+## iPhone or not {#iphone-or-not}
 
 If you are keeping your iPhone and Apple Watch, Streaks fits better. It is one $5.99 purchase, it has widgets everywhere, and Apple Health ticks some tasks off for you. HabitForge does none of that; [the full list of gaps](./index.md#what-habitforge-does-not-do) is short but real.
 
 Moving makes sense if you are going to Android, or you work at a computer most of the day. You also get a rope that frays on a missed day where Streaks sends the count back to zero, and a community rather than a shared task.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **Screenshot your Streaks list.** It holds up to 24 tasks; we found no export on its pages.
 2. **[Sign in with Google](../getting-started.md)** on the web, or on Android if that is the reason you are moving.
@@ -38,7 +38,7 @@ Moving makes sense if you are going to Android, or you work at a computer most o
 
 <Facts slug="streaks" />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md): what a day counts as, and what a miss does.
 - [Streaks beside HabitForge](https://habitforge.aoneahsan.com/compare/streaks).

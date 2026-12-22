@@ -66,3 +66,12 @@
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; position: relative; }
 .also a { color: inherit; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
 .also span { opacity: .85; }
+
+/* The arrow after "All apps" points the way the page reads. */
+.on {
+  display: inline-block;
+}
+[dir='rtl'] .on {
+  transform: scaleX(-1);
+}
+.also a .on { margin-inline-start: .3em; }

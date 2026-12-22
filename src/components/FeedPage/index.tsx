@@ -1,10 +1,9 @@
 import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
-import Translate from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import type { SiteEntry, SitePagesData } from '@site/plugins/site-pages';
+import { longDate, useLocale } from '@site/src/i18n/words';
 import { feedWords } from './words';
 import styles from './styles.module.css';
 
@@ -19,23 +18,6 @@ type Words = ReturnType<typeof feedWords>;
 /** Props Docusaurus passes: the JSON the site-pages plugin wrote. */
 interface FeedPageProps {
   readonly site: SitePagesData;
-}
-
-/**
- * The entry dates' format: the day, the month in words and the year, in UTC, in the site's locale.
- *
- * @returns the formatter
- */
-function useDateFormat(): Intl.DateTimeFormat {
-  const { i18n } = useDocusaurusContext();
-  const locale = i18n.localeConfigs[i18n.currentLocale];
-  return new Intl.DateTimeFormat(locale?.htmlLang ?? i18n.currentLocale, {
-    calendar: locale?.calendar,
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-    timeZone: 'UTC',
-  });
 }
 
 /**
@@ -73,7 +55,7 @@ function CopyFeedLink({ url, words }: { readonly url: string; readonly words: Wo
         {words.rssLinkLabel}
       </span>
       <div className={styles.copyLine}>
-        <Link ref={linkRef} to={`pathname://${FEED_FILE}`} target="_self" className={styles.url}>
+        <Link ref={linkRef} to={`pathname://${new URL(url).pathname}`} target="_self" className={styles.url}>
           {url}
         </Link>
         <button type="button" className={styles.button} onClick={copy}>
@@ -96,12 +78,12 @@ function CopyFeedLink({ url, words }: { readonly url: string; readonly words: Wo
 function FeedEntry({
   entry,
   words,
-  format,
 }: {
   readonly entry: SiteEntry;
   readonly words: Words;
-  readonly format: Intl.DateTimeFormat;
 }): ReactNode {
+  const locale = useLocale();
+  const [before, after] = words.updated.split('{date}');
   const titleId = `feed-entry-${entry.permalink.replace(/[^a-z\d]+/gi, '-').replace(/^-+|-+$/g, '')}`;
   return (
     <li className={styles.entry}>
@@ -109,14 +91,9 @@ function FeedEntry({
         <Link to={entry.permalink}>{entry.title}</Link>
       </h2>
       <p className={styles.entryDate}>
-        <Translate
-          id="docs.feed.item.updated"
-          values={{
-            updated_date: <time dateTime={entry.date}>{format.format(new Date(`${entry.date}T00:00:00Z`))}</time>,
-          }}
-        >
-          {'Updated {updated_date}'}
-        </Translate>
+        {before}
+        <time dateTime={entry.date}>{longDate(entry.date, locale)}</time>
+        {after}
       </p>
       {entry.description !== '' && <p className={styles.entryText}>{entry.description}</p>}
       <p className={styles.entryAction}>
@@ -135,7 +112,6 @@ function FeedEntry({
  */
 export default function FeedPage({ site }: FeedPageProps): ReactNode {
   const words = feedWords(site.posts > 0);
-  const format = useDateFormat();
   const feedUrl = useBaseUrl(FEED_FILE, { absolute: true });
 
   return (
@@ -159,7 +135,7 @@ export default function FeedPage({ site }: FeedPageProps): ReactNode {
         {site.entries.length > 0 ? (
           <ol className={styles.entries} aria-labelledby="feed-title">
             {site.entries.map((entry) => (
-              <FeedEntry key={entry.permalink} entry={entry} words={words} format={format} />
+              <FeedEntry key={entry.permalink} entry={entry} words={words} />
             ))}
           </ol>
         ) : (

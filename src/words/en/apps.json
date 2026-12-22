@@ -1,0 +1,19 @@
+{
+  "apps.title": "Get HabitForge",
+  "apps.head.title": "Get HabitForge: the web app, Android, docs",
+  "apps.head.description": "Every place HabitForge is released: the web app in any browser, the Android app on Google Play, and these docs, with what each one is for and one link to each.",
+  "apps.lead": "Your habits and streaks on the web and on your phone, with these guides a tab away.",
+  "apps.here": "You're reading it",
+  "apps.web.name": "HabitForge web app",
+  "apps.web.title": "In your browser",
+  "apps.web.text": "Check off today, see your streaks and plan the week on any computer.",
+  "apps.web.cta": "Open HabitForge",
+  "apps.android.name": "Google Play",
+  "apps.android.title": "On your Android phone",
+  "apps.android.text": "Tick a habit the moment it is done, with reminders that arrive on time.",
+  "apps.android.cta": "Get it on Google Play",
+  "apps.docs.name": "Documentation",
+  "apps.docs.title": "These docs",
+  "apps.docs.text": "How habits, streaks, reminders and the community work, one page each.",
+  "apps.docs.cta": "Read the docs"
+}

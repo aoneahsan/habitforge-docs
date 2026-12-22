@@ -2,7 +2,10 @@ import type { ReactNode } from 'react';
 import { useEffect, useRef, useState } from 'react';
 import Link from '@docusaurus/Link';
 
-import { ECOSYSTEM_LEDE, ECOSYSTEM_SEE_ALL, ECOSYSTEM_TITLE, ECOSYSTEM_WORDS, FEATURED } from '@site/src/data/ecosystem';
+import W from '@words/ecosystem.json';
+
+import { FEATURED } from '@site/src/data/ecosystem';
+import { fill, useLocale } from '@site/src/i18n/words';
 import { ProductLinks, ProductMark } from './ProductLinks';
 import styles from './styles.module.css';
 
@@ -37,6 +40,8 @@ function Mark({ d, turns = false }: { readonly d: string; readonly turns?: boole
  * anyone who asked for less motion, and the button stops it for good.
  */
 export default function MoreFromZaions(): ReactNode {
+  const locale = useLocale();
+  const place = (at: number): string => fill(W['eco.position'], { n: at + 1, total: FEATURED.length }, locale);
   const track = useRef<HTMLUListElement>(null);
   const [now, setNow] = useState(0);
   const [isPlaying, setPlaying] = useState(false);
@@ -72,17 +77,17 @@ export default function MoreFromZaions(): ReactNode {
       <div className="container">
         <div className={styles.head}>
           <div>
-            <h2 id="eco-title" className={styles.title}>{ECOSYSTEM_TITLE}</h2>
-            <p className={styles.lede}>{ECOSYSTEM_LEDE}</p>
+            <h2 id="eco-title" className={styles.title}>{W['eco.title']}</h2>
+            <p className={styles.lede}>{W['eco.lede']}</p>
           </div>
-          <Link className="button button--outline button--primary" to="/ecosystem/">{ECOSYSTEM_SEE_ALL}</Link>
+          <Link className="button button--outline button--primary" to="/ecosystem/">{W['eco.seeAll']}</Link>
         </div>
-        <div role="group" aria-roledescription="carousel" aria-labelledby="eco-title"
+        <div role="group" aria-roledescription={W['eco.carousel']} aria-labelledby="eco-title"
           onPointerEnter={() => setInside(true)} onPointerLeave={() => setInside(false)}
           onFocus={() => setInside(true)} onBlur={() => setInside(false)}>
           <ul ref={track} className={styles.track} tabIndex={0} aria-labelledby="eco-title">
             {FEATURED.map((product, at) => (
-              <li key={product.id} role="group" aria-roledescription="slide" aria-label={`${at + 1} of ${FEATURED.length}`} className={styles.slide}>
+              <li key={product.id} role="group" aria-roledescription={W['eco.slide']} aria-label={place(at)} className={styles.slide}>
                 <ProductMark product={product} size={44} />
                 <h3 className={styles.name}>{product.name}</h3>
                 <p className={styles.line}>{product.line}</p>
@@ -91,17 +96,17 @@ export default function MoreFromZaions(): ReactNode {
             ))}
           </ul>
           <div className={styles.controls}>
-            <button type="button" className={styles.step} aria-label={ECOSYSTEM_WORDS.previous} onClick={() => go(now - 1)}>
+            <button type="button" className={styles.step} aria-label={W['eco.previous']} onClick={() => go(now - 1)}>
               <Mark d="M19 12H5M11 6l-6 6 6 6" turns />
             </button>
-            <button type="button" className={styles.step} aria-label={ECOSYSTEM_WORDS.next} onClick={() => go(now + 1)}>
+            <button type="button" className={styles.step} aria-label={W['eco.next']} onClick={() => go(now + 1)}>
               <Mark d="M5 12h14M13 6l6 6-6 6" turns />
             </button>
             <button type="button" className={styles.step} onClick={() => setPlaying((was) => !was)}
-              aria-label={isPlaying ? ECOSYSTEM_WORDS.pause : ECOSYSTEM_WORDS.play}>
+              aria-label={isPlaying ? W['eco.pause'] : W['eco.play']}>
               <Mark d={isPlaying ? 'M9 5v14M15 5v14' : 'M8 5l11 7-11 7z'} />
             </button>
-            <span className={styles.position}>{now + 1} of {FEATURED.length}</span>
+            <span className={styles.position}>{place(now)}</span>
           </div>
         </div>
       </div>

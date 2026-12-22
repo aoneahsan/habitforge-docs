@@ -1,0 +1,21 @@
+@import '@fontsource-variable/noto-sans-jp/index.css';
+
+:root:lang(ja) {
+  --ifm-font-family-base: 'Inter', 'Noto Sans JP Variable', 'Hiragino Sans', 'Yu Gothic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Letters here join, or stand on their own: spacing them apart breaks the word. */
+:root:lang(ja) * {
+  letter-spacing: 0;
+}
+
+/* Room for the marks above and below the line. */
+:root:lang(ja) :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+}
+
+/* A heading breaks between phrases, never inside ドキュメント. A browser without it keeps its ordinary breaks. */
+:root:lang(ja) :is(h1, h2, h3, h4) {
+  word-break: auto-phrase;
+  text-wrap: balance;
+}

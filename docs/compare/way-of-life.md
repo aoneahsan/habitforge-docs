@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Way of Life gives each habit a colour for each day, green or red, and it has been doing that since 2010. HabitForge draws the same days as a rope and puts the cue, routine and reward beside it.**
 
-## Green, red, or a rope
+## Green, red, or a rope {#green-red-or-a-rope}
 
 If a minute a day of marking green or red is all you want, with a diary note for what set a bad habit off and charts going back years, Way of Life already does that well.
 
 Come over if the notes have turned into the useful part. Here the trigger lives on the habit as its **cue**, and the rope shows how strong the habit is, where a chain shows how many days. Check [what HabitForge does not do](./index.md#what-habitforge-does-not-do) first: no widgets, no Siri.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **On Android, export your data as CSV or JSON.** Keep the file. HabitForge cannot read it, but it holds your years.
 2. **[Sign in with Google](../getting-started.md).**
@@ -39,7 +39,7 @@ Way of Life’s pages do not say whether a habit carries its cue, routine and re
 
 <Facts slug="way-of-life" hideNotStated />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [Way of Life beside HabitForge](https://habitforge.aoneahsan.com/compare/way-of-life).

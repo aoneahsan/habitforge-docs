@@ -1,6 +1,7 @@
 import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
+import { currentLocale } from '../i18n/node-words';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, Plugin } from '@docusaurus/types';
@@ -176,7 +177,7 @@ function renderFeed(
     <title>${xml(site.title)}</title>
     <link>${xml(site.siteUrl)}</link>
     <description><![CDATA[${cdata(site.description)}]]></description>
-    <language>en</language>
+    <language>${currentLocale()}</language>
     <lastBuildDate>${newest.updatedAt.toUTCString()}</lastBuildDate>
     <atom:link href="${xml(new URL('feed.xml', site.siteUrl).toString())}" rel="self" type="application/rss+xml" />
 ${entries}

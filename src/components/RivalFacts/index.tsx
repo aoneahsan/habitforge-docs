@@ -1,7 +1,9 @@
 import React, { type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import data from '@site/src/data/rivals.json';
-import { rivalWords as w } from './words';
+import W from '@words/compare.json';
+import { fill, longDate, useLocale } from '@site/src/i18n/words';
+import type { Locale } from '@site/src/i18n/locales';
 
 /**
  * The dated facts each "Moving to HabitForge" guide prints, read from one copy of the app's
@@ -31,26 +33,26 @@ type Rival = {
 const RIVALS: readonly Rival[] = data.competitors;
 const OURS: Record<string, string> = data.ours;
 
-const longDate = (iso: string): string =>
-  new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
-    new Date(`${iso}T00:00:00Z`),
-  );
+const SAID: Readonly<Record<string, string>> = W;
+
+/** A word whose key is put together from the data. */
+function say(key: string): string {
+  const said = SAID[`compare.${key}`];
+  if (said === undefined) throw new Error(`RivalFacts: "compare.${key}" has no words`);
+  return said;
+}
 
 const host = (url: string): string => new URL(url).hostname.replace(/^www\./, '');
 
-function priceText(price: Price): string {
-  if (price.amount === null) return w.amountNotStated;
-  if (price.amount === 0) return w.free;
+function priceText(price: Price, locale: Locale): string {
+  if (price.amount === null) return W['compare.notStated'];
+  if (price.amount === 0) return W['compare.free'];
   const money = Number.isInteger(price.amount) ? `$${price.amount}` : `$${price.amount.toFixed(2)}`;
-  const period = Object.entries(w.period).find(([key]) => key === price.period)?.[1];
-  return period ? `${money} ${period}` : money;
+  const period = SAID[`compare.period.${price.period}`];
+  return period === undefined ? money : fill(period, { amount: money }, locale);
 }
 
-const statusText = (status: string): string => {
-  const label = Object.entries(w.status).find(([key]) => key === status)?.[1];
-  if (!label) throw new Error(`RivalFacts: unknown feature status "${status}"`);
-  return label;
-};
+const statusText = (status: string): string => say(`status.${status}`);
 
 /** A link to a third party: a new tab, no ranking credit, no referrer. */
 export function Out({ href, children }: { href: string; children: ReactNode }): ReactNode {
@@ -73,30 +75,32 @@ function rivalOf(slug: string): Rival {
  */
 export function Facts({ slug, hideNotStated = false }: { slug: string; hideNotStated?: boolean }): ReactNode {
   const rival = rivalOf(slug);
+  const locale = useLocale();
+  const named = (sentence: string): string => fill(sentence, { name: rival.name }, locale);
   return (
     <>
       <p>
         <strong>
-          {w.lastChecked} {longDate(rival.lastChecked)}.
+          {fill(W['compare.lastChecked'], { date: longDate(rival.lastChecked, locale) }, locale)}
         </strong>{' '}
-        {w.checkNote} <Out href={rival.officialUrl}>{w.checkSite(rival.name)}</Out>.
+        {W['compare.note']} <Out href={rival.officialUrl}>{named(W['compare.check'])}</Out>
       </p>
       <table>
-        <caption>{w.pricesCaption(rival.name)}</caption>
+        <caption>{named(W['compare.prices'])}</caption>
         <thead>
           <tr>
-            <th scope="col">{w.plan}</th>
-            <th scope="col">{w.price}</th>
-            <th scope="col">{w.terms}</th>
-            <th scope="col">{w.source}</th>
+            <th scope="col">{W['compare.plan']}</th>
+            <th scope="col">{W['compare.price']}</th>
+            <th scope="col">{W['compare.terms']}</th>
+            <th scope="col">{W['compare.source']}</th>
           </tr>
         </thead>
         <tbody>
-          {rival.prices.map((price) => (
+          {rival.prices.map((price, at) => (
             <tr key={`${price.plan}-${price.period}`}>
-              <th scope="row">{price.plan}</th>
-              <td>{priceText(price)}</td>
-              <td>{price.note}</td>
+              <th scope="row">{say(`${slug}.plan.${at + 1}`)}</th>
+              <td>{priceText(price, locale)}</td>
+              <td>{price.note === undefined ? null : say(`${slug}.note.${at + 1}`)}</td>
               <td>
                 <Out href={price.source}>{host(price.source)}</Out>
               </td>
@@ -105,21 +109,21 @@ export function Facts({ slug, hideNotStated = false }: { slug: string; hideNotSt
         </tbody>
       </table>
       <table>
-        <caption>{w.featuresCaption(rival.name)}</caption>
+        <caption>{named(W['compare.features'])}</caption>
         <thead>
           <tr>
-            <th scope="col">{w.feature}</th>
+            <th scope="col">{W['compare.feature']}</th>
             <th scope="col">{rival.name}</th>
             <th scope="col">HabitForge</th>
           </tr>
         </thead>
         <tbody>
-          {data.features.map(({ key, label }) => {
+          {data.features.map(({ key }) => {
             const fact = rival.features[key];
             if (hideNotStated && fact.status === 'not-stated') return null;
             return (
               <tr key={key}>
-                <th scope="row">{label}</th>
+                <th scope="row">{say(`has.${key}`)}</th>
                 <td>
                   {statusText(fact.status)}
                   {fact.source ? (
@@ -141,13 +145,14 @@ export function Facts({ slug, hideNotStated = false }: { slug: string; hideNotSt
 
 /** The index page's list: one guide per rival, with the date its facts were read. */
 export function RivalList(): ReactNode {
+  const locale = useLocale();
   return (
     <ul>
       {RIVALS.map((rival) => (
         <li key={rival.slug}>
-          <Link to={`/docs/compare/${rival.slug}`}>{w.guideLink(rival.name)}</Link>
+          <Link to={`/docs/compare/${rival.slug}`}>{fill(W['compare.guide'], { name: rival.name }, locale)}</Link>
           {' · '}
-          {w.lastChecked.toLowerCase()} {longDate(rival.lastChecked)}
+          {fill(W['compare.listChecked'], { date: longDate(rival.lastChecked, locale) }, locale)}
         </li>
       ))}
     </ul>

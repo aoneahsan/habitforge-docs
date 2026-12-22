@@ -1,0 +1,19 @@
+{
+  "apps.title": "HabitForge पाएँ",
+  "apps.head.title": "HabitForge पाएँ: वेब ऐप, Android ऐप, दस्तावेज़",
+  "apps.head.description": "HabitForge जहाँ-जहाँ जारी हुआ है: किसी भी ब्राउज़र में वेब ऐप, Google Play पर Android ऐप और ये दस्तावेज़। कौन-सा किस काम का है, और हर एक का एक लिंक।",
+  "apps.lead": "आपकी आदतें और लगातार दिन वेब पर और फ़ोन में, और ये गाइड बस एक टैब दूर।",
+  "apps.here": "अभी यहीं",
+  "apps.web.name": "HabitForge वेब ऐप",
+  "apps.web.title": "आपके ब्राउज़र में",
+  "apps.web.text": "किसी भी कंप्यूटर पर आज का चेक-इन करें, लगातार दिन देखें और हफ़्ते की योजना बनाएँ।",
+  "apps.web.cta": "HabitForge खोलें",
+  "apps.android.name": "Google Play",
+  "apps.android.title": "आपके Android फ़ोन पर",
+  "apps.android.text": "आदत पूरी होते ही उस पर निशान लगाएँ, और रिमाइंडर समय पर पाएँ।",
+  "apps.android.cta": "Google Play से लें",
+  "apps.docs.name": "दस्तावेज़",
+  "apps.docs.title": "ये दस्तावेज़",
+  "apps.docs.text": "आदतें, लगातार दिन, रिमाइंडर और समुदाय कैसे चलते हैं, हर एक का एक पेज।",
+  "apps.docs.cta": "दस्तावेज़ पढ़ें"
+}

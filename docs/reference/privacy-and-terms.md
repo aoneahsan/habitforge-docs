@@ -21,7 +21,7 @@ keywords:
 
 **HabitForge's authoritative privacy policy and terms live in the app itself.** This page summarises the essentials and links to the current, in-app versions.
 
-## The official documents
+## The official documents {#the-official-documents}
 
 - **Privacy policy:** [habitforge.aoneahsan.com/privacy](https://habitforge.aoneahsan.com/privacy)
 - **Terms of service:** [habitforge.aoneahsan.com/terms](https://habitforge.aoneahsan.com/terms)
@@ -29,19 +29,19 @@ keywords:
 
 The in-app pages are the source of truth. If anything here differs from them, follow the in-app versions.
 
-## The essentials
+## The essentials {#the-essentials}
 
 - **Sign-in is Google-only.** HabitForge uses your Google account to identify you; there is no password to store.
 - **Your data is your habits.** Habits, check-ins, streaks, achievements, and community activity are stored so the app can show them back to you. If a habit follows a [template](../habits/templates.md), so is your place in it.
 - **Notifications are optional.** Push is off until you turn it on.
 - **A new profile starts visible.** Anyone signed in can see it, and it is ranked on the leaderboard, until you change that in Settings → Privacy. You post, comment and join only if you choose to.
 
-## Export and deletion
+## Export and deletion {#export-and-deletion}
 
 - **Export** your data from Settings.
 - **Delete your account** from Settings or the [delete-account page](https://habitforge.aoneahsan.com/delete-account). Deletion removes your habits, check-ins, community posts, and profile. A template you sent that we published stays, without your name. It cannot be undone.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [Support](./support.md) — contact the author or report an issue.
 - [Community](../features/community.md) — report and block tools.

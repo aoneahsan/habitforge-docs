@@ -17,8 +17,9 @@
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {readFolder} from '../src/i18n/read-words.mts';
 import {type Redirect, seoRedirects} from './seo-redirects.mts';
-import {bodyProblems} from './seo-contract-pages.mts';
+import {bodyProblems, type PageWords} from './seo-contract-pages.mts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
 
@@ -81,10 +82,12 @@ const servedFile = (outDir: string, route: string): string => path.join(outDir, 
  * @param params.siteUrl - the site origin
  * @param params.redirects - every redirect the site must serve
  * @param params.skip - top-level folders that belong to other locales
+ * @param params.words - the locale's words
+ * @param params.alternates - how many `hreflang` links a page carries: every language and `x-default`
  * @returns the problems found
  */
-export function checkLocale({outDir, prefix, siteUrl, redirects, skip, pricingMd = ''}: {
-  outDir: string; prefix: string; siteUrl: string; redirects: readonly Redirect[]; skip: ReadonlySet<string>; pricingMd?: string;
+export function checkLocale({outDir, prefix, siteUrl, redirects, skip, pricingMd = '', words, alternates}: {
+  outDir: string; prefix: string; siteUrl: string; redirects: readonly Redirect[]; skip: ReadonlySet<string>; pricingMd?: string; words: PageWords; alternates: number;
 }): string[] {
   const problems: string[] = [];
   const files = readdirSync(outDir, {withFileTypes: true}).flatMap((entry) => {
@@ -98,7 +101,12 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip, pricingMd
     }
     const html = readFileSync(path.join(outDir, file), 'utf8');
     problems.push(...pageProblems(html, relative, siteUrl));
-    if (!PAGE_EXCEPTIONS.has(relative) && !isRedirectPage(html)) problems.push(...bodyProblems(html, relative, pricingMd));
+    if (!PAGE_EXCEPTIONS.has(relative) && !isRedirectPage(html)) {
+      if (!new RegExp(`<html[^>]+lang="?${words.locale}["\\s>]`).test(html)) problems.push(`${relative}: <html lang> is not ${words.locale}`);
+      const languages = count(html, /<link[^>]+hreflang=/gi);
+      if (languages !== alternates) problems.push(`${relative}: names ${languages} languages with hreflang, not ${alternates}`);
+    }
+    if (!PAGE_EXCEPTIONS.has(relative) && !isRedirectPage(html)) problems.push(...bodyProblems(html, relative, pricingMd, words));
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (existsSync(sitemap)) {
@@ -120,6 +128,12 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip, pricingMd
   return problems.map((problem) => `${prefix || '/'} ${problem}`);
 }
 
+/** One language's words, over all its files. */
+function wordsOf(siteDir: string, locale: string): PageWords {
+  const said = readFolder(path.join(siteDir, 'src', 'words', locale));
+  return Object.assign((key: string): string => said[key] ?? '', {locale});
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const siteDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const config = readFileSync(path.join(siteDir, 'docusaurus.config.ts'), 'utf8');
@@ -127,13 +141,14 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const problems: string[] = [];
   if (!/^\s*trailingSlash: true,/m.test(config)) problems.push('trailingSlash must be true: GitHub Pages 404s the slashed form otherwise');
   const buildDir = path.join(siteDir, 'build');
-  const i18nDir = path.join(siteDir, 'i18n');
-  const locales = existsSync(i18nDir) ? readdirSync(i18nDir).filter((locale) => locale !== 'en') : [];
+  const locales = readdirSync(path.join(siteDir, 'src', 'words')).filter((locale) => locale !== 'en');
   const builtLocales = locales.filter((locale) => existsSync(path.join(buildDir, locale, 'index.html')));
+  for (const locale of locales) if (!builtLocales.includes(locale)) problems.push(`${locale} is written and was not built`);
+  const alternates = locales.length + 2;
   const redirects = seoRedirects(siteDir);
   const skip = new Set(locales);
   const pricingMd = readFileSync(path.join(siteDir, 'static', 'pricing.md'), 'utf8');
-  problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, redirects, skip, pricingMd}));
+  problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, redirects, skip, pricingMd, words: wordsOf(siteDir, 'en'), alternates}));
   const jsDir = path.join(buildDir, 'assets', 'js');
   for (const name of existsSync(jsDir) ? readdirSync(jsDir).filter((entry) => entry.endsWith('.js')) : []) {
     const local = /(?:\/home\/|\/Users\/|[A-Z]:\\\\Users)[^"'\s]*/.exec(readFileSync(path.join(jsDir, name), 'utf8'));
@@ -142,7 +157,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (leak) problems.push(`assets/js/${name}: names the private path "${leak[0]}"`);
   }
   for (const locale of builtLocales) {
-    problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, redirects, skip: new Set(), pricingMd}));
+    problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, redirects: [], skip: new Set(), pricingMd, words: wordsOf(siteDir, locale), alternates}));
   }
   if (problems.length > 0) {
     process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${problems.slice(0, 60).join('\n')}\n`);

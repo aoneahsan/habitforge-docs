@@ -16,12 +16,16 @@
     "paths": {
       "@site/*": [
         "./*"
+      ],
+      "@words/*": [
+        "./src/words/en/*"
       ]
     },
     "skipLibCheck": true
   },
   "exclude": [
     ".docusaurus",
+    ".docusaurus-*",
     "build"
   ]
 }

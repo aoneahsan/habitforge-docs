@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **HabitKit is a grid you fill one tile a day, with no account, no feed and nobody watching. HabitForge needs a Google sign-in and puts other people beside you. It is a different kind of quiet.**
 
-## How quiet you want it
+## How quiet you want it {#how-quiet-you-want-it}
 
 If nobody watching is the point, stay. A new HabitForge profile is public and ranked until you change it in Settings.
 
 Come over if other people are what keep you going, you want a web app as well, and you want the habit’s cue, routine and reward written down beside the rope. Like HabitKit’s grid, the rope keeps the days you kept after a miss. Unlike it, there is no widget ([other gaps](./index.md#what-habitforge-does-not-do)).
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **Export a backup from HabitKit.** HabitForge cannot read it. Keep it anyway; it holds your history.
 2. **[Sign in with Google](../getting-started.md).**
@@ -37,7 +37,7 @@ Come over if other people are what keep you going, you want a web app as well, a
 
 <Facts slug="habitkit" />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [HabitKit beside HabitForge](https://habitforge.aoneahsan.com/compare/habitkit).

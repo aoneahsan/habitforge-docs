@@ -15,7 +15,7 @@ topics:
 
 **One REST API for your habits, described in full by an OpenAPI file built from the same source.**
 
-## What is the base address?
+## What is the base address? {#what-is-the-base-address}
 
 ```text
 https://tmccieiihtqinjsceqil.supabase.co/functions/v1/api/v1
@@ -25,7 +25,7 @@ https://tmccieiihtqinjsceqil.supabase.co/functions/v1/api/v1
 curl -H "Authorization: Bearer $HABITFORGE_KEY" "https://tmccieiihtqinjsceqil.supabase.co/functions/v1/api/v1/habits?limit=5"
 ```
 
-## Where is the full reference?
+## Where is the full reference? {#where-is-the-full-reference}
 
 | File | Address |
 |---|---|
@@ -34,7 +34,7 @@ curl -H "Authorization: Bearer $HABITFORGE_KEY" "https://tmccieiihtqinjsceqil.su
 
 Both come from the code the API runs, so neither lists a route that does not exist or misses one that does.
 
-## What are the resources?
+## What are the resources? {#what-are-the-resources}
 
 | Resource | What it holds | Can |
 |---|---|---|
@@ -53,12 +53,12 @@ Both come from the code the API runs, so neither lists a route that does not exi
 A check-in made through the API counts exactly like one made on the dashboard: the streak, the rope and the
 points move the same way, and the check-in window applies.
 
-## How does pagination work?
+## How does pagination work? {#how-does-pagination-work}
 
 Lists come **20 rows a page**, **50 at most**. A page with more after it carries `meta.next_cursor`; send it
 back as `cursor` for the next page. A cursor is a bookmark, so a check-in made while you read does not shift
 the rows.
 
-## What about limits and errors?
+## What about limits and errors? {#what-about-limits-and-errors}
 
 They are the same on every route: see [Access keys](./authentication.md#what-are-the-rate-limits).

@@ -23,7 +23,7 @@ keywords:
 
 The first one is [Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course), 180 days that follow the timeline Rafik Nasr of System Arabia gives to people who take the course on Udemy. The template holds the names of the days. The lessons and exercises stay in the course, which you need as well, and HabitForge has no connection to it or to its author.
 
-## Start one
+## Start one {#start-one}
 
 1. Open [Templates](https://habitforge.aoneahsan.com/templates) and choose one. Its page says who wrote it, where to find the original and what it covers.
 2. Say which day you are on. Leave it at 1 if you have not begun. The days before yours are marked as done earlier and earn no points.
@@ -31,7 +31,7 @@ The first one is [Arabic Language: The Complete Course](https://habitforge.aonea
 
 It counts as one habit on your plan. Pause it, rename it or [delete it](./manage.md) like any other.
 
-## Follow it day by day
+## Follow it day by day {#follow-it-day-by-day}
 
 Today shows the day you are on under the habit's name. Open it to see everything that day asks for.
 
@@ -44,7 +44,7 @@ Today shows the day you are on under the habit's name. Open it to see everything
 
 If the connection drops while the page is open, ticks and finished days are kept on your device and [sent when it returns](../apps/install-and-offline.md).
 
-## Send one
+## Send one {#send-one}
 
 For a course, a book or a routine that is not on the list, open Templates and press **Send a template**.
 
@@ -62,11 +62,11 @@ Rest
 
 We read every template before it goes on the list. The bell tells you what we decided. If the answer is no it says why, and you can change the template and send it again. Nobody is shown who sent one. Your own copy does not have to wait: start it the moment you have sent it.
 
-## What everybody can see
+## What everybody can see {#what-everybody-can-see}
 
 A template's page shows its name, who wrote it, how many days it has and the topics it covers. The full list of days opens when you start, because it belongs to whoever wrote it. If that is you and you want the page corrected or taken down, write to us from the page itself.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [Check-ins and streaks](./check-ins-and-streaks.md): what one day counts as.
 - [Create a habit](./create.md): for anything without numbered days.

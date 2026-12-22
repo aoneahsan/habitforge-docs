@@ -20,7 +20,13 @@ keywords:
 
 **What is new in HabitForge, latest first.** These notes mirror the app's release notes, so what you read here matches what shipped.
 
-## Web — 2026-12-22 — Speak records again on the web, and pages open where you left them
+## Web — 2026-12-22 — HabitForge in ten languages {#web--2026-12-22--ten-languages}
+
+The website, the app, its emails and the docs now read in English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, Russian, Japanese and Urdu.
+
+The globe at the top of a page changes the language, and your account remembers it. What people write, such as a post or a habit name, stays as they wrote it. The Android app gets the ten languages with its next release.
+
+## Web — 2026-12-22 — Speak records again on the web, and pages open where you left them {#web--2026-12-22--speak-records-again-on-the-web-and-pages-open-where-you-left-them}
 
 Speak could not reach the microphone in a browser: a rule our own site sent refused it before you were asked. It works
 again. Opening Today or any other signed-in page from a bookmark showed our home page for a few seconds first; it now
@@ -39,7 +45,7 @@ The home page has less to load. Below each public page is a row of our other pro
 has a page of its own [on the website](https://habitforge.aoneahsan.com/ecosystem) and [here](/ecosystem/), where we
 write down what to have ready before you start.
 
-## Web — 2026-12-17 — templates: follow a course by its numbered days
+## Web — 2026-12-17 — templates: follow a course by its numbered days {#web--2026-12-17--templates-follow-a-course-by-its-numbered-days}
 
 A habit can now follow a template: a list of numbered days with something to tick on each. The first one is
 [Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course),
@@ -51,7 +57,7 @@ Three faults are gone with it. Enter did nothing in fields that take several lin
 after the connection dropped could be lost, and is now kept on the device until it has been sent. On a phone, the open
 tab in Settings could be off the edge of the screen. The Android app gets all of this with its next release.
 
-## Web — 2026-10-29 — card only, a clearer privacy policy, and HabitForge on Google Play
+## Web — 2026-10-29 — card only, a clearer privacy policy, and HabitForge on Google Play {#web--2026-10-29--card-only-a-clearer-privacy-policy-and-habitforge-on-google-play}
 
 Plans are paid for by card on the plans page; the other way to pay is gone. The privacy policy now names
 OpenAI, which writes the AI drafts when our Anthropic credit is used up. A keyboard shows where it is on every
@@ -59,14 +65,14 @@ control again, the help page speaks for the HabitForge team, and the feed lists 
 Android app is on [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge), and
 these pages now say so. The appearance panel lists nine choices: the pointer is the browser's own again.
 
-## Web — 2026-10-25 — page tours, and How HabitForge works
+## Web — 2026-10-25 — page tours, and How HabitForge works {#web--2026-10-25--page-tours-and-how-habitforge-works}
 
 Nine pages now have a short tour behind the signpost button in the header, and a new page,
 [How HabitForge works](https://habitforge.aoneahsan.com/how-habitforge-works), explains the whole app in six steps.
 A first visit shows one quiet line at the bottom about the Privacy Policy and the Terms of Service, which leaves by
 itself. Details: [Page tours and How HabitForge works](../features/tours-and-walkthrough.md).
 
-## Web — 2026-10-13 — AI drafts, a weekly read-back, and Speak
+## Web — 2026-10-13 — AI drafts, a weekly read-back, and Speak {#web--2026-10-13--ai-drafts-a-weekly-read-back-and-speak}
 
 A new habit can be drafted with AI: the cue, routine, reward, craving and investment, from its name. The
 dashboard reads your last seven finished days back with one suggestion, and the community board can help word a
@@ -75,7 +81,7 @@ or a post for you to check. Nothing is saved until you press Save. Each plan has
 the levels are Spark, Pulse and Surge. Details: [AI and Speak](../features/ai-and-speak.md). The Android app's
 microphone permission arrives with its next release.
 
-## Web — 2026-10-02 — pay for a plan by card
+## Web — 2026-10-02 — pay for a plan by card {#web--2026-10-02--pay-for-a-plan-by-card}
 
 Pro and Family can now be paid for by card on the plans page. The card is entered on a page run by Polar, the
 payment provider; the app never sees it. The plan starts when the payment is confirmed, usually within a
@@ -83,7 +89,7 @@ minute, and the same page shows the subscription with its renewal date, a way to
 for Family, a way to change the number of seats. Paying another way still works and is still granted by hand.
 Web only: the Android app sells nothing.
 
-## Web — 2026-09-05 — bring somebody with you: the referral programme
+## Web — 2026-09-05 — bring somebody with you: the referral programme {#web--2026-09-05--bring-somebody-with-you-the-referral-programme}
 
 Every member now has a link. When somebody creates an account from it and verifies their email, the member
 earns points and a badge, and a plan month once enough people have joined — the numbers are set from the
@@ -92,7 +98,7 @@ produces a link and nothing else.
 
 The person who accepts an invitation is told so on the sign-up page, and is never named to the inviter.
 
-## Web — 2026-09-03 — promotions for the developer's other apps, and a share card for pricing
+## Web — 2026-09-03 — promotions for the developer's other apps, and a share card for pricing {#web--2026-09-03--promotions-for-the-developers-other-apps-and-a-share-card-for-pricing}
 
 Two small panels now show one of the developer's own other apps: on today's entry and under the community
 board. No advertising network is involved, HabitForge never promotes itself, and the words are edited from
@@ -100,7 +106,7 @@ the admin's own screen. Sharing the pricing page now produces a card that names 
 Android build of that day was unchanged, and its store answer for ads stays "No" until a build
 carries the panels.
 
-## 1.0.0 — 2026-08-31 — the first public release
+## 1.0.0 — 2026-08-31 — the first public release {#100--2026-08-31--the-first-public-release}
 
 :::note About the numbering
 The versions listed below this one — 1.2.0, 1.1.0 and 1.0 — are the development history of the **earlier
@@ -144,7 +150,7 @@ backend, and a lot of things the 1.x app could not do.
 **Android:** the native app is built, signed and **uploaded to Google Play** for testing, the first
 step before the public track. The web app installs to your home screen in the meantime.
 
-## 1.2.0 — 2026-07-23
+## 1.2.0 — 2026-07-23 {#120--2026-07-23}
 
 - **Feature** — Upload a profile photo, shown on the leaderboard and community posts.
 - **Feature** — In-app [contact form](./support.md) on the Help page, so you do not need a mail app.
@@ -153,7 +159,7 @@ step before the public track. The web app installs to your home screen in the me
 - **Improvement** — Groundwork for more reliable error handling and analytics.
 - **Fixes** — Data, reliability, and UI polish throughout.
 
-## 1.1.0 — 2026-07-08
+## 1.1.0 — 2026-07-08 {#110--2026-07-08}
 
 - **Feature** — Share your streaks, achievements, and the app with friends.
 - **Improvement** — In-app Privacy, Terms, and Account-deletion pages.
@@ -161,7 +167,7 @@ step before the public track. The web app installs to your home screen in the me
 - **Improvement** — Brand and app-icon refresh.
 - **Fixes** — Stability and polish.
 
-## 1.0 — initial release
+## 1.0 — initial release {#10--initial-release}
 
 - **Feature** — Create and track habits with the cue, routine, and reward loop.
 - **Feature** — Daily check-ins with streaks and points.
@@ -172,7 +178,7 @@ step before the public track. The web app installs to your home screen in the me
 - **Feature** — Light and dark themes with a theme customiser.
 - **Feature** — Offline support so tracking works without a connection.
 
-## Where to next
+## Where to next {#where-to-next}
 
 - [The Android app](../apps/android.md) — where automatic updates land.
 - [Get started](../getting-started.md) — try the latest release.

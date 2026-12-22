@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Habitica turns your tasks into a retro role-playing game: an avatar to dress, a party, quests and monsters. HabitForge has none of that. There is one rope per habit, and it thickens while you keep going.**
 
-## Is the game the point?
+## Is the game the point? {#is-the-game-the-point}
 
 Stay if the game is why it works. Nothing here replaces the avatar or the quests, and Habitica’s source is open while ours is not. Its Group Plan is also priced per group; ours is per seat.
 
 Come over if you have started to notice that you look after the character more than the habit. You get cue, routine and reward written on each habit, and a rope that shows how strong it is. Before you decide, read [what HabitForge does not do](./index.md#what-habitforge-does-not-do): no iOS app, no widgets, no health sync.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 Nothing imports. The pages we read do not mention a Habitica export, so the list is yours to write.
 
@@ -38,7 +38,7 @@ Nothing imports. The pages we read do not mention a Habitica export, so the list
 
 <Facts slug="habitica" />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md), for what one day counts as.
 - [Habitica beside HabitForge](https://habitforge.aoneahsan.com/compare/habitica) has the same facts with the case for each side.

@@ -113,7 +113,7 @@
 .hf-not-this {
   border: 1px solid rgba(18, 12, 10, 0.16);
   background: rgba(18, 12, 10, 0.04);
-  border-left: 3px solid rgba(18, 12, 10, 0.38);
+  border-inline-start: 3px solid rgba(18, 12, 10, 0.38);
   padding: 0.85rem 1rem;
   border-radius: 10px;
   margin: 1rem 0;
@@ -121,5 +121,105 @@
 [data-theme='dark'] .hf-not-this {
   border-color: rgba(224, 217, 216, 0.18);
   background: rgba(224, 217, 216, 0.05);
-  border-left-color: rgba(224, 217, 216, 0.42);
+  border-inline-start-color: rgba(224, 217, 216, 0.42);
+}
+
+/* Below the full bar the theme lifts the search button out of the row and pins it to the end, over whatever stands
+   there. In the row, it stands after the globe. */
+@media (max-width: 996px) {
+  .navbar [class*='navbarSearchContainer'] {
+    position: static;
+    margin-inline-start: 0.5rem;
+  }
+}
+
+/* The label clips what falls below its line, and at Infima's 1.25 that is the foot of a "g". */
+.menu__link {
+  line-height: 1.5;
+}
+
+/* Arabic, Urdu, Chinese, Japanese and Hindi letters have no italic; the browser would slant them by force. */
+:lang(ar) em,
+:lang(ur) em,
+:lang(zh-Hans) em,
+:lang(ja) em,
+:lang(hi) em {
+  font-style: normal;
+}
+
+/* The build mirrors every physical value for Arabic and Urdu. What follows is written for those pages already, so it is
+   left as it stands. */
+/*rtl:begin:ignore*/
+/* Code reads left to right inside a right-to-left line: `hf_pat_` must not become `_hf_pat`. */
+[dir='rtl'] code,
+[dir='rtl'] pre,
+[dir='rtl'] kbd {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[dir='rtl'] pre {
+  text-align: left;
+}
+
+/* The search box carries its own right-to-left rules, and the build turns them round a second time: the magnifier and
+   the shortcut ended on top of each other. */
+html[dir='rtl'] .navbar [class*='searchBarContainer'],
+html[dir='rtl'] .navbar .navbar__search-input {
+  direction: rtl;
+}
+html[dir='rtl'] .navbar .navbar__search-input {
+  padding: 0 2.25rem 0 0.5rem;
+}
+html[dir='rtl'] .navbar [class*='searchIcon'] {
+  right: 0.75rem;
+  left: auto;
+}
+html[dir='rtl'] .navbar [class*='searchHintContainer'] {
+  right: auto;
+  left: 10px;
+  direction: ltr;
+}
+html[dir='rtl'] .navbar [class*='searchBarContainer'] [class*='searchClearButton'] {
+  right: auto;
+  left: 0.8rem;
+}
+/*rtl:end:ignore*/
+
+/* On a small laptop the longer languages pushed the product's own name out of the bar. There the search box folds to its
+   magnifier until it is used, the row closes up, and GitHub, which the footer also carries, steps back last. */
+@media (min-width: 997px) and (max-width: 1279px) {
+  .navbar .navbar__item {
+    padding-inline: 0.5rem;
+  }
+  .navbar .navbar__search-input:not(:focus) {
+    width: 2.25rem;
+    padding: 0;
+  }
+  .navbar .navbar__search-input:not(:focus)::placeholder {
+    color: transparent;
+  }
+  .navbar [class*='searchBarContainer']:not([class*='focused']) [class*='searchHintContainer'] {
+    display: none;
+  }
+}
+@media (min-width: 997px) and (max-width: 1099px) {
+  .navbar .navbar__items--right > .navbar__link[href^='https://github.com'] {
+    display: none;
+  }
+}
+
+/* Each search result is one clipped line; without this every line drew a scroll bar of its own. */
+.navbar [class*='hitTitle'],
+.navbar [class*='hitPath'],
+.navbar [class*='hitWrapper'] {
+  overflow: hidden;
+}
+
+/* The dates under a page follow the same rule as the rest of the text. */
+:lang(ar) .theme-last-updated,
+:lang(ur) .theme-last-updated,
+:lang(zh-Hans) .theme-last-updated,
+:lang(ja) .theme-last-updated,
+:lang(hi) .theme-last-updated {
+  font-style: normal;
 }

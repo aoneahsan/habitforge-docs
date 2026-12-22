@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **HabitNow is a to-do list, a calendar and a habit tracker in one Android app, paid for once. HabitForge is only the habit part.**
 
-## One app for everything, or one for habits
+## One app for everything, or one for habits {#one-app-for-everything-or-one-for-habits}
 
 If your to-do list and your habits belong in the same app, stay. HabitForge will not hold your tasks or your calendar.
 
 If habits are the whole job, HabitForge gives each one a cue, routine and reward, a rope you can watch thicken, a web app beside the Android one, and other people tracking with you. It has no widgets; the rest of [what it does not do](./index.md#what-habitforge-does-not-do) is worth a look.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **Make a backup in HabitNow.** HabitForge cannot read it, but it is your record. Then open the habit list and copy from there.
 2. **Leave the tasks.** One-off to-dos and calendar entries do not belong here. Decide where they go before you start.
@@ -39,7 +39,7 @@ HabitNow’s pages do not say whether a habit carries its cue, routine and rewar
 
 <Facts slug="habitnow" hideNotStated />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [HabitNow beside HabitForge](https://habitforge.aoneahsan.com/compare/habitnow).

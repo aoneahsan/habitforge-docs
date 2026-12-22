@@ -5,14 +5,24 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed';
 import { seoRedirects } from './plugins/seo-redirects.mts';
-import sitePagesPlugin, { withLastmod } from './plugins/site-pages';
-import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
+import sitePagesPlugin, { inEveryLanguage, withLastmod } from './plugins/site-pages';
+import { appUrl, LOCALE_META } from './src/i18n/locales';
+import { currentLocale, nodeWords, WRITTEN } from './src/i18n/node-words';
+import appLinks from './src/remark/app-links';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import { publisherGraph } from './src/data/publisherGraph';
 
 const SITE_URL = process.env.DOCS_SITE_URL ?? 'https://habitforge-docs.aoneahsan.com';
 const BASE_URL = process.env.DOCS_BASE_URL ?? '/';
-const FEED_URL = new URL('feed.xml', new URL(BASE_URL, SITE_URL)).toString();
+/**
+ * The language this process builds. Every language has a process of its own (`plugins/build-locales.mts`): the search
+ * plugin sets its word splitting up once per process, so a second language in the same one would be indexed as English.
+ */
+const LOCALE = currentLocale();
+const say = nodeWords(LOCALE);
+const IN_ENGLISH = LOCALE === 'en';
+const FEED_URL = new URL(`${IN_ENGLISH ? '' : `${LOCALE}/`}feed.xml`, new URL(BASE_URL, SITE_URL)).toString();
+const BLOG_PATH = '/blog';
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -35,14 +45,19 @@ const AUTHOR = {
 /* Every released surface comes from src/data/platforms.ts. The Play listing went live after the rebuild's OD-02
    (on the owner's developer page, checked 2026-11-20), so the navbar and footer link it again. */
 const APP_URL = platformHref('web');
+
+/** The released surfaces, named in this language. */
+const GET = [
+  ...OTHER_PLATFORMS.map((platform) => ({ label: say(`apps.${platform.id}.name`), href: appUrl(platform.href, LOCALE) })),
+  { label: say('nav.allApps'), to: '/apps' },
+];
 const SUPPORT_URL =
   'https://aoneahsan.com/payment?project-id=habitforge&project-identifier=com.aoneahsan.habitforge';
 const DOCS_GITHUB = 'https://github.com/aoneahsan/habitforge-docs';
 
 const config: Config = {
-  title: 'HabitForge Docs',
-  tagline:
-    'A habit tracker that draws your consistency as a rope you watch thicken, with other people building theirs beside you.',
+  title: say('site.title'),
+  tagline: say('site.tagline'),
   favicon: 'img/favicon.svg',
 
   url: SITE_URL,
@@ -70,7 +85,19 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: [...WRITTEN],
+    localeConfigs: Object.fromEntries(
+      WRITTEN.map((locale) => [
+        locale,
+        {
+          label: LOCALE_META[locale].label,
+          direction: LOCALE_META[locale].dir,
+          htmlLang: locale,
+          // Stated, because a build of one language alone otherwise writes to the root and over English.
+          baseUrl: locale === 'en' ? BASE_URL : `${BASE_URL}${locale}/`,
+        },
+      ]),
+    ),
   },
 
   customFields: {
@@ -88,17 +115,9 @@ const config: Config = {
       attributes: {
         rel: 'alternate',
         type: 'application/rss+xml',
-        title: 'HabitForge documentation updates',
+        title: say('site.feed'),
         href: FEED_URL,
       },
-    },
-    {
-      tagName: 'link',
-      attributes: { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-    },
-    {
-      tagName: 'link',
-      attributes: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' },
     },
     {
       tagName: 'meta',
@@ -138,6 +157,7 @@ const config: Config = {
           // fixed-path internal file docs/MANUAL-TASKS.md. Keep the path (the
           // global rule fixes it) but never publish it — this repo is public.
           // NOTE: `exclude` REPLACES the plugin defaults, so they are restated.
+          remarkPlugins: [appLinks],
           exclude: [
             '**/_*.{js,jsx,ts,tsx,md,mdx}',
             '**/_*/**',
@@ -157,9 +177,9 @@ const config: Config = {
         blog: HAS_POSTS && {
           path: 'blog',
           routeBasePath: BLOG_PATH.slice(1),
-          blogTitle: BLOG_TITLE,
-          blogDescription: BLOG_DESCRIPTION,
-          blogSidebarTitle: 'Recent posts',
+          blogTitle: say('blog.title'),
+          blogDescription: say('blog.description'),
+          blogSidebarTitle: say('blog.recent'),
           blogSidebarCount: 10,
           postsPerPage: 10,
           showReadingTime: false,
@@ -173,16 +193,17 @@ const config: Config = {
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
-            title: BLOG_TITLE,
-            description: BLOG_DESCRIPTION,
-            copyright: 'Made by the HabitForge team.',
-            language: 'en-GB',
+            title: say('blog.title'),
+            description: say('blog.description'),
+            copyright: say('blog.copyright'),
+            language: LOCALE,
           },
         },
         theme: {
           customCss: './src/css/custom.css',
         },
-        sitemap: {
+        // One sitemap.xml for the site: the English build lists every page in every language (`inEveryLanguage`).
+        sitemap: IN_ENGLISH && {
           // Google ignores changefreq and priority, so neither is emitted.
           changefreq: null,
           priority: null,
@@ -196,7 +217,7 @@ const config: Config = {
           // One date source for every URL (plugins/site-pages.ts): a doc its own date, a page that lists others the
           // newest of what it lists. An undated URL fails the build.
           createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) =>
-            withLastmod(await defaultCreateSitemapItems(params)),
+            inEveryLanguage(withLastmod(await defaultCreateSitemapItems(params))),
         },
         gtag: undefined,
       } satisfies Preset.Options,
@@ -206,7 +227,8 @@ const config: Config = {
   plugins: [
     discoveryFeed,
     // The retired /docs/tags/* pages lead to real pages; plugins/seo-contract.mts re-checks every one after the build.
-    ['@docusaurus/plugin-client-redirects', { redirects: seoRedirects(fileURLToPath(new URL('.', import.meta.url))) }],
+    // Only English ever had them.
+    IN_ENGLISH && ['@docusaurus/plugin-client-redirects', { redirects: seoRedirects(fileURLToPath(new URL('.', import.meta.url))) }],
     // /sitemap and /feed as readable pages, and the dates sitemap.xml carries (plugins/site-pages.ts).
     sitePagesPlugin,
     /**
@@ -296,7 +318,7 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
-        language: ['en'],
+        language: [...LOCALE_META[LOCALE].search],
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
         indexBlog: HAS_POSTS,
@@ -319,87 +341,83 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     metadata: [
-      { name: 'keywords', content: 'habit tracker, habit streak, habit loop, rope visualization, check-in, points, levels, achievements, habit community, android habit app, pwa' },
+      { name: 'keywords', content: say('site.keywords') },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:site', content: '@aoneahsan' },
       { name: 'twitter:creator', content: '@aoneahsan' },
       { property: 'og:type', content: 'website' },
-      { property: 'og:site_name', content: 'HabitForge Docs' },
+      { property: 'og:site_name', content: say('site.title') },
     ],
     navbar: {
       title: 'HabitForge',
       logo: {
-        alt: 'HabitForge logo',
+        alt: say('site.logo'),
         src: 'img/logo.svg',
         // The mark is square and the navbar draws it 32px tall; stated so the page does not shift when it loads.
         width: 32,
         height: 32,
       },
       items: [
-        { to: '/docs', label: 'Docs', position: 'left' },
-        { to: '/docs/getting-started', label: 'Get started', position: 'left' },
-        { to: '/docs/habits', label: 'Habits', position: 'left' },
-        { to: '/docs/features/community', label: 'Community', position: 'left' },
-        ...(HAS_POSTS ? [{ to: BLOG_PATH, label: 'Blog', position: 'left' as const }] : []),
+        { to: '/docs', label: say('nav.docs'), position: 'left' },
+        { to: '/docs/getting-started', label: say('nav.start'), position: 'left' },
+        { to: '/docs/habits', label: say('nav.habits'), position: 'left' },
+        { to: '/docs/features/community', label: say('nav.community'), position: 'left' },
+        ...(HAS_POSTS ? [{ to: BLOG_PATH, label: say('nav.blog'), position: 'left' as const }] : []),
         {
           type: 'dropdown',
-          label: 'Get HabitForge',
+          label: say('nav.get'),
           position: 'right',
-          items: [
-            ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
-            { label: 'All apps', to: '/apps' },
-          ],
+          items: GET,
         },
         { href: DOCS_GITHUB, label: 'GitHub', position: 'right' },
+        // The globe, in the bar at every width (src/theme/NavbarItem/ComponentTypes.tsx).
+        { type: 'custom-language', position: 'right' },
       ],
     },
     footer: {
       style: 'dark',
       links: [
         {
-          title: 'Get HabitForge',
-          items: [
-            ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
-            { label: 'All apps', to: '/apps' },
-          ],
+          title: say('nav.get'),
+          items: GET,
         },
         {
-          title: 'Documentation',
+          title: say('foot.documentation'),
           items: [
-            { label: 'Get started', to: '/docs/getting-started' },
-            { label: 'Habits', to: '/docs/habits' },
-            { label: 'Features', to: '/docs/features' },
-            { label: 'Apps & offline', to: '/docs/apps' },
-            { label: 'Changelog', to: '/docs/reference/changelog' },
-            ...(HAS_POSTS ? [{ label: 'Blog', to: BLOG_PATH }] : []),
-            { label: 'Sitemap', to: '/sitemap' },
-            { label: 'Feed', to: '/feed' },
-            { label: 'More from Zaions', to: '/ecosystem/' },
+            { label: say('nav.start'), to: '/docs/getting-started' },
+            { label: say('nav.habits'), to: '/docs/habits' },
+            { label: say('foot.features'), to: '/docs/features' },
+            { label: say('foot.apps'), to: '/docs/apps' },
+            { label: say('foot.changelog'), to: '/docs/reference/changelog' },
+            ...(HAS_POSTS ? [{ label: say('nav.blog'), to: BLOG_PATH }] : []),
+            { label: say('foot.sitemap'), to: '/sitemap' },
+            { label: say('foot.feed'), to: '/feed' },
+            { label: say('foot.more'), to: '/ecosystem/' },
           ],
         },
         {
           title: 'HabitForge',
           items: [
-            { label: 'Privacy & terms', to: '/docs/reference/privacy-and-terms' },
-            { label: 'Support', to: '/docs/reference/support' },
-            { label: 'Docs source on GitHub', href: DOCS_GITHUB },
+            { label: say('foot.privacy'), to: '/docs/reference/privacy-and-terms' },
+            { label: say('foot.support'), to: '/docs/reference/support' },
+            { label: say('foot.source'), href: DOCS_GITHUB },
           ],
         },
         {
-          title: 'Built by the HabitForge team',
+          title: say('foot.builtBy'),
           items: [
-            { label: 'About the developer', to: '/about-developer/' },
-            { label: 'The team — aoneahsan.com', href: AUTHOR.url },
-            { label: 'The HabitForge project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.habitforge' },
+            { label: say('foot.about'), to: '/about-developer/' },
+            { label: say('foot.team'), href: AUTHOR.url },
+            { label: say('foot.project'), href: 'https://aoneahsan.com/projects/com.aoneahsan.habitforge' },
             { label: 'LinkedIn', href: AUTHOR.linkedin },
             { label: 'GitHub', href: AUTHOR.github },
-            { label: 'NPM packages', href: AUTHOR.npm },
-            { label: 'Email', href: `mailto:${AUTHOR.email}` },
-            { label: 'Support the project', href: SUPPORT_URL },
+            { label: say('foot.npm'), href: AUTHOR.npm },
+            { label: say('foot.email'), href: `mailto:${AUTHOR.email}` },
+            { label: say('foot.supportProject'), href: SUPPORT_URL },
           ],
         },
       ],
-      copyright: `HabitForge — developed with love by the Zaions team · © ${new Date().getFullYear()} HabitForge · MIT licensed docs.`,
+      copyright: say('foot.credit', { year: new Date().getFullYear() }),
     },
     prism: {
       theme: prismThemes.github,

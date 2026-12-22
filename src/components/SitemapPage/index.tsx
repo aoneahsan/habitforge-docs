@@ -1,10 +1,11 @@
 import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
-import { interpolate } from '@docusaurus/Interpolate';
-import { usePluralForm, useQueryString } from '@docusaurus/theme-common';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import { useQueryString } from '@docusaurus/theme-common';
 import Layout from '@theme/Layout';
 import type { SitePage, SitePagesData } from '@site/plugins/site-pages';
 import { feedWords } from '@site/src/components/FeedPage/words';
+import { fill, useLocale } from '@site/src/i18n/words';
 import { GroupIcon, type GroupIconName } from './icons';
 import { matches, queryTerms } from './match';
 import { sitemapWords } from './words';
@@ -102,7 +103,9 @@ function SitemapCard({ card }: { readonly card: Card }): ReactNode {
 export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
   const words = sitemapWords(site.posts > 0);
   const feed = feedWords(site.posts > 0);
-  const { selectMessage } = usePluralForm();
+  const locale = useLocale();
+  const base = useBaseUrl('/');
+  const feedFile = useBaseUrl('/feed.xml');
   const [query, setQuery] = useQueryString(QUERY_PARAM);
   const [text, setText] = useState(query);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -115,7 +118,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
 
   const files: readonly MachineFile[] = [
     { path: '/sitemap.xml', ...words.sitemapXml },
-    { path: '/feed.xml', ...words.feedXml },
+    { path: feedFile, ...words.feedXml },
     { path: '/llms.txt', ...words.llms },
     { path: '/pricing.md', ...words.pricing },
   ];
@@ -126,7 +129,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
       (group): Group => ({
         key: group.key,
         label: group.kind === 'docs' ? words.groupDocs : group.label,
-        icon: group.kind === 'docs' ? 'docs' : (CATEGORY_ICONS[group.key] ?? 'docs'),
+        icon: group.kind === 'docs' ? 'docs' : (CATEGORY_ICONS[`/${group.key.slice(base.length)}`] ?? 'docs'),
         cards: group.pages.map(cardOf),
       }),
     ),
@@ -139,11 +142,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
     .map((group) => ({ ...group, cards: group.cards.filter((card) => matches(card.haystack, terms)) }))
     .filter((group) => group.cards.length > 0);
   const count = shown.reduce((sum, group) => sum + group.cards.length, 0);
-  // The plural form is picked before the query goes in, so a "|" typed in the query cannot split the message.
-  const countLine = interpolate(selectMessage(count, asked === '' ? words.count : words.countQuery), {
-    count,
-    query: asked,
-  });
+  const countLine = fill(asked === '' ? words.count : words.countQuery, { count, query: asked }, locale);
 
   const search = (value: string): void => {
     setText(value);
@@ -214,7 +213,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
 
         {count === 0 && (
           <div className={styles.empty}>
-            <h2 className={styles.emptyTitle}>{interpolate(words.emptyTitle, { query: asked })}</h2>
+            <h2 className={styles.emptyTitle}>{fill(words.emptyTitle, { query: asked }, locale)}</h2>
             <p className={styles.emptyText}>{words.emptyBody}</p>
             <button type="button" className={styles.button} onClick={clear}>
               {words.emptyAction}

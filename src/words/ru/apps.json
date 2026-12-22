@@ -1,0 +1,19 @@
+{
+  "apps.title": "Установить HabitForge",
+  "apps.head.title": "Установить HabitForge: веб, Android, документация",
+  "apps.head.description": "Где выпущен HabitForge: веб-приложение в любом браузере, приложение для Android в Google Play и эта документация. Для чего нужно каждое и одна ссылка на каждое.",
+  "apps.lead": "Ваши привычки и серии — в вебе и в телефоне, а эти руководства — в соседней вкладке.",
+  "apps.here": "Вы сейчас здесь",
+  "apps.web.name": "Веб-приложение HabitForge",
+  "apps.web.title": "В браузере",
+  "apps.web.text": "Отмечайте сегодняшнее, смотрите серии и планируйте неделю на любом компьютере.",
+  "apps.web.cta": "Открыть HabitForge",
+  "apps.android.name": "Google Play",
+  "apps.android.title": "На телефоне с Android",
+  "apps.android.text": "Отмечайте привычку сразу, как только она сделана; напоминания приходят вовремя.",
+  "apps.android.cta": "Скачать в Google Play",
+  "apps.docs.name": "Документация",
+  "apps.docs.title": "Эта документация",
+  "apps.docs.text": "Как устроены привычки, серии, напоминания и сообщество: по странице на каждую тему.",
+  "apps.docs.cta": "Читать документацию"
+}

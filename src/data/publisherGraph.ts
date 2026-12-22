@@ -7,10 +7,10 @@
  * and keeps equal to the app's registry, so a price is written once on this host. A table that cannot be read fails the
  * build rather than shipping an empty or invented offer.
  */
+import { appUrl as localized } from '../i18n/locales';
+import { currentLocale, nodeWords } from '../i18n/node-words';
 import owner from './owner-profile.json';
-
-export const PERSON_ID = 'https://aoneahsan.com/#person';
-export const ORG_ID = 'https://zaions.com/#organization';
+import { ORG_ID, PERSON_ID } from './publisherIds';
 
 interface PlanRow {
   readonly name: string;
@@ -42,15 +42,16 @@ export function planRows(markdown: string): PlanRow[] {
  * @returns the JSON-LD `@graph` object
  */
 export function publisherGraph(markdown: string, appUrl: string, siteUrl: string): Record<string, unknown> {
-  const pricing = `${appUrl}/pricing`;
+  const locale = currentLocale();
+  const say = nodeWords(locale);
+  const pricing = localized(`${appUrl}/pricing`, locale);
   const offers = planRows(markdown).flatMap((plan) => {
     const base = { '@type': 'Offer', priceCurrency: 'USD', url: pricing, availability: 'https://schema.org/InStock' };
-    if (plan.month === '0') return [{ ...base, name: plan.name, price: '0' }];
-    const unit = plan.perSeat ? ' a seat' : '';
+    if (plan.month === '0') return [{ ...base, name: say('schema.free'), price: '0' }];
     return [
-      { ...base, name: `${plan.name}, monthly`, price: plan.month, description: `$${plan.month}${unit} a month`,
+      { ...base, name: say('schema.monthly', { plan: plan.name }), price: plan.month, description: say(plan.perSeat ? 'schema.seatMonth' : 'schema.month', { price: `$${plan.month}` }),
         priceSpecification: { '@type': 'UnitPriceSpecification', price: plan.month, priceCurrency: 'USD', billingDuration: 'P1M' } },
-      { ...base, name: `${plan.name}, yearly`, price: plan.year, description: `$${plan.year}${unit} a year`,
+      { ...base, name: say('schema.yearly', { plan: plan.name }), price: plan.year, description: say(plan.perSeat ? 'schema.seatYear' : 'schema.year', { price: `$${plan.year}` }),
         priceSpecification: { '@type': 'UnitPriceSpecification', price: plan.year, priceCurrency: 'USD', billingDuration: 'P1Y' } },
     ];
   });
@@ -61,10 +62,9 @@ export function publisherGraph(markdown: string, appUrl: string, siteUrl: string
         '@type': 'WebSite',
         '@id': `${siteUrl}/#website`,
         url: siteUrl,
-        name: 'HabitForge Docs',
-        description:
-          'Official documentation for HabitForge, a habit tracker that shows your consistency as a rope, with check-in streaks, points and levels, analytics, achievements, an optional community, and themes. Web and Android.',
-        inLanguage: 'en',
+        name: say('site.title'),
+        description: say('site.description'),
+        inLanguage: locale,
         publisher: { '@id': ORG_ID },
         author: { '@id': PERSON_ID },
       },
@@ -93,8 +93,7 @@ export function publisherGraph(markdown: string, appUrl: string, siteUrl: string
         '@id': `${appUrl}/#app`,
         name: 'HabitForge',
         url: appUrl,
-        description:
-          'HabitForge is a habit tracker that turns your consistency into a visual rope. It uses the cue-routine-reward habit loop, daily check-ins that build streaks, points and a ten-tier level, weekly analytics, achievements, an optional community, and light/dark themes. It runs on the web and on Android. There is a free plan plus Pro and Family plans; on the web a plan is paid for by card through Polar, the payment provider, and starts when the payment is confirmed.',
+        description: say('site.app'),
         applicationCategory: 'LifestyleApplication',
         operatingSystem: 'Web, Android',
         offers,

@@ -3,15 +3,19 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import APPS from '@words/apps.json';
+import W from '@words/home.json';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import HomeGuide from '@site/src/components/HomeGuide';
 
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
-import facts from '@site/seo/project.seo.json';
+import { appUrl } from '@site/src/i18n/locales';
+import { Rich, useLocale } from '@site/src/i18n/words';
 import styles from './index.module.css';
 
 function HomepageHero(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
+  const locale = useLocale();
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <svg
@@ -33,29 +37,28 @@ function HomepageHero(): ReactNode {
       </svg>
       <div className="container">
         <h1 className={styles.heroTitle}>{siteConfig.title}</h1>
-        {/* The one-sentence definition from the facts file, the same words the app's home and every listing open with. */}
-        <p className={styles.heroSubtitle}>{facts.definition}</p>
+        {/* The one-sentence definition: in English, the facts file's words, which the app's home opens with. */}
+        <p className={styles.heroSubtitle}>{W['home.hero.definition']}</p>
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
             to="/docs"
           >
-            Read the docs
+            {W['home.hero.read']}
           </Link>
-          <Link className="button button--outline button--lg" href={PRIMARY_PLATFORM.href}>
-            Open the app ↗
+          <Link className="button button--outline button--lg" href={appUrl(PRIMARY_PLATFORM.href, locale)}>
+            {W['home.hero.open']} ↗
           </Link>
         </div>
         <p className={styles.also}>
-          <span>Also on</span>
+          <span>{W['home.hero.also']}</span>
           {OTHER_PLATFORMS.filter((platform) => !platform.primary).map((platform) => (
-            <Link key={platform.id} href={platform.href}>{platform.name}</Link>
+            <Link key={platform.id} href={platform.href}>{APPS[`apps.${platform.id}.name`]}</Link>
           ))}
-          <Link to="/apps">All apps →</Link>
+          <Link to="/apps">{W['home.hero.all']} <span className={styles.on} aria-hidden="true">→</span></Link>
         </p>
         <p className={styles.builtBy}>
-          Built and maintained by{' '}
-          <Link href="https://aoneahsan.com">the HabitForge team</Link> ·{' '}
+          <Rich>{W['home.hero.built']}</Rich> ·{' '}
           <Link href="https://linkedin.com/in/aoneahsan">LinkedIn</Link> ·{' '}
           <Link href="https://github.com/aoneahsan">GitHub</Link>
         </p>
@@ -67,8 +70,8 @@ function HomepageHero(): ReactNode {
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="HabitForge habit tracker: how it works"
-      description="How HabitForge works, page by page: the rope and what it measures, check-ins, streaks, points and levels, the optional community, and the web and Android apps."
+      title={W['home.head.title']}
+      description={W['home.head.description']}
     >
       <HomepageHero />
       <main>

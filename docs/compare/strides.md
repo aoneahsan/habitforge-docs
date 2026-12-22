@@ -20,13 +20,13 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 **Strides tracks numbers and dated targets as well as habits, with a pace that tells you whether you are on track. HabitForge tracks whether you showed up, so “12 books by June” has no place here.**
 
-## Targets or habits
+## Targets or habits {#targets-or-habits}
 
 If most of what you track is a number heading for a date, stay. HabitForge has no targets of that kind and no SMART goals.
 
 Come over if the habits were always the part that mattered: the cue, routine and reward in your own words, a rope that frays where Strides shows a success rate dropping, and a community that works on Android and the web. Read [what HabitForge does not do](./index.md#what-habitforge-does-not-do) before you move.
 
-## Bringing your habits
+## Bringing your habits {#bringing-your-habits}
 
 1. **If you are on Strides Plus, export your data.** That is where the export sits. Keep the file; HabitForge cannot read it. On the free plan, list the habits by hand.
 2. **[Sign in with Google](../getting-started.md).**
@@ -36,7 +36,7 @@ Come over if the habits were always the part that mattered: the cue, routine and
 
 <Facts slug="strides" />
 
-## Next
+## Next {#next}
 
 - [Check-ins and streaks](../habits/check-ins-and-streaks.md).
 - [Strides beside HabitForge](https://habitforge.aoneahsan.com/compare/strides).

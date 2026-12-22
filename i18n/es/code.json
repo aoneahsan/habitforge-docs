@@ -1,0 +1,32 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Buscar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Sin resultados"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos los resultados en «{context}»"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos los resultados"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos los resultados fuera de «{context}»"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Una página encontrada|{count} páginas encontradas|{count} páginas encontradas"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Buscar en la documentación"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados de «{query}»"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Ninguna página lo menciona"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Toda la documentación"
+  }
+}

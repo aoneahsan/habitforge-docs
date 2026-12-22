@@ -5,20 +5,20 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
 
-import { ABOUT_JOURNEY, ABOUT_UPDATED, ABOUT_WORDS } from '@site/src/data/aboutDeveloper';
-import type { AboutKey } from '@site/src/data/aboutDeveloper';
+import W from '@words/about.json';
+
+import { ABOUT_JOURNEY, ABOUT_UPDATED } from '@site/src/data/aboutDeveloper';
 import owner from '@site/src/data/owner-profile.json';
-import { ORG_ID, PERSON_ID } from '@site/src/data/publisherGraph';
+import { ORG_ID, PERSON_ID } from '@site/src/data/publisherIds';
+import { appUrl } from '@site/src/i18n/locales';
+import { longDate, useLocale } from '@site/src/i18n/words';
 import styles from './about-developer.module.css';
 
-const TITLE = 'About the developer: Ahsan Mahmood';
-const DESCRIPTION =
-  'Ahsan Mahmood built HabitForge after reading The Power of Habit. Where the rope came from, the dates the app grew by, how it is built and how to reach him.';
 const APP = 'https://habitforge.aoneahsan.com';
 
-const say = (key: AboutKey): string => ABOUT_WORDS[key];
-const day = (iso: string): string =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+type AboutKey = keyof typeof W;
+
+const say = (key: AboutKey): string => W[key];
 
 /** The links under "More from Ahsan and Zaions", in the app page's order. Docusaurus opens each in a new tab, followed. */
 const MORE: readonly { readonly href: string; readonly key: AboutKey }[] = [
@@ -42,16 +42,18 @@ function Paragraphs({ keys }: { readonly keys: readonly AboutKey[] }): ReactNode
  */
 export default function AboutDeveloper(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
-  const url = `${siteConfig.url}/about-developer/`;
+  const locale = useLocale();
+  const url = `${siteConfig.url}${siteConfig.baseUrl}about-developer/`;
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'AboutPage',
         '@id': `${url}#page`,
-        name: TITLE,
+        name: W['about.head.title'],
+        inLanguage: locale,
         url,
-        description: DESCRIPTION,
+        description: W['about.head.description'],
         dateModified: ABOUT_UPDATED,
         mainEntity: { '@id': PERSON_ID },
       },
@@ -69,14 +71,14 @@ export default function AboutDeveloper(): ReactNode {
         '@type': 'BreadcrumbList',
         '@id': `${url}#breadcrumb`,
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'HabitForge Docs', item: `${siteConfig.url}/` },
-          { '@type': 'ListItem', position: 2, name: 'About the developer', item: url },
+          { '@type': 'ListItem', position: 1, name: siteConfig.title, item: `${siteConfig.url}${siteConfig.baseUrl}` },
+          { '@type': 'ListItem', position: 2, name: say('about.eyebrow'), item: url },
         ],
       },
     ],
   };
   return (
-    <Layout title={TITLE} description={DESCRIPTION}>
+    <Layout title={W['about.head.title']} description={W['about.head.description']}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(graph)}</script>
       </Head>
@@ -101,7 +103,7 @@ export default function AboutDeveloper(): ReactNode {
           <ol className={styles.journey}>
             {ABOUT_JOURNEY.map((iso) => (
               <li key={iso}>
-                <time dateTime={iso}>{day(iso)}</time>
+                <time dateTime={iso}>{longDate(iso, locale)}</time>
                 <p>{say(`about.journey.${iso}`)}</p>
               </li>
             ))}
@@ -126,7 +128,7 @@ export default function AboutDeveloper(): ReactNode {
           <p className={styles.measure}>{say('about.contact.body')}</p>
           <ul className={styles.links}>
             <li><Link to="/docs/reference/support/">{say('about.contact.support')}</Link></li>
-            <li><Link href={`${APP}/signin`}>{say('about.contact.signin')}</Link></li>
+            <li><Link href={appUrl(`${APP}/signin`, locale)}>{say('about.contact.signin')}</Link></li>
           </ul>
         </section>
       </main>

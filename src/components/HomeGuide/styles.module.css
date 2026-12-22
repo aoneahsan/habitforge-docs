@@ -2,7 +2,7 @@
 .section { padding: 2.5rem 0; border-top: 1px solid var(--ifm-color-emphasis-200); }
 .measure { max-width: 44rem; }
 .intro p { font-size: 1.05rem; }
-.steps { padding-left: 1.25rem; }
+.steps { padding-inline-start: 1.25rem; }
 .steps li { margin: .4rem 0; }
 .guides { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); column-gap: 2.5rem; }
 .guides li { border-top: 1px solid var(--ifm-color-emphasis-200); padding: .6rem 0; }

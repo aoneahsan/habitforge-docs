@@ -1,0 +1,35 @@
+{
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(abre em uma nova aba)"
+  },
+  "theme.SearchBar.label": {
+    "message": "Buscar"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Nenhum resultado"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos os resultados em “{context}”"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos os resultados"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos os resultados fora de “{context}”"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} página encontrada|{count} páginas encontradas|{count} páginas encontradas"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Buscar na documentação"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados para “{query}”"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Nenhuma página fala disso"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Toda a documentação"
+  }
+}
