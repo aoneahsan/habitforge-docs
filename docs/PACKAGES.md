@@ -1,11 +1,15 @@
 # Packages — HabitForge docs
 
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-22
 
 Node 26.14.0 (`.nvmrc`, `engines.node >=26.14.0`), Yarn 4.19.0 (`packageManager`), `npmMinimalAgeGate: 0`.
 Direct packages match the latest stable registry releases. Compatible transitive resolutions were refreshed with
 `yarn up -R '*'`. This file is excluded from the published site
 (`docusaurus.config.ts` → docs `exclude`).
+
+**2026-12-22:** five typefaces joined for the languages our own faces do not draw (`@fontsource-variable/noto-sans-sc`,
+`-jp`, `-devanagari`, `-arabic`, `noto-nastaliq-urdu`), each fetched only by its language's pages. TypeScript moved to 7.1,
+oxlint to 1.99 and `oxlint-tsgolint` to 7.1.2000 together, because the linter's type engine follows the compiler's version.
 
 | Package | Range | Kind | Purpose |
 |---|---|---|---|
