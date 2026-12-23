@@ -7,8 +7,10 @@ import discoveryFeed from './src/plugins/discoveryFeed';
 import { seoRedirects } from './plugins/seo-redirects.mts';
 import sitePagesPlugin, { inEveryLanguage, withLastmod } from './plugins/site-pages';
 import { appUrl, LOCALE_META } from './src/i18n/locales';
+import { datePatterns } from './src/i18n/plainWriting';
 import { currentLocale, nodeWords, WRITTEN } from './src/i18n/node-words';
 import appLinks from './src/remark/app-links';
+import { searchResultLimits } from './src/lib/searchLimits';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import { publisherGraph } from './src/data/publisherGraph';
 
@@ -104,6 +106,7 @@ const config: Config = {
     author: AUTHOR,
     appUrl: APP_URL,
     docsGitHub: DOCS_GITHUB,
+    datePatterns: datePatterns(LOCALE_META[LOCALE].intl),
   },
 
   // Site-wide JSON-LD: WebSite + Organization + Person (author) + the
@@ -321,6 +324,7 @@ const config: Config = {
         language: [...LOCALE_META[LOCALE].search],
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
+        searchResultLimits,
         indexBlog: HAS_POSTS,
         blogRouteBasePath: BLOG_PATH,
         docsRouteBasePath: '/',

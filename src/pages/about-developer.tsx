@@ -103,7 +103,7 @@ export default function AboutDeveloper(): ReactNode {
           <ol className={styles.journey}>
             {ABOUT_JOURNEY.map((iso) => (
               <li key={iso}>
-                <time dateTime={iso}>{longDate(iso, locale)}</time>
+                <time dateTime={iso}>{longDate(iso)}</time>
                 <p>{say(`about.journey.${iso}`)}</p>
               </li>
             ))}

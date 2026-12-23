@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import type { SiteEntry, SitePagesData } from '@site/plugins/site-pages';
-import { longDate, useLocale } from '@site/src/i18n/words';
+import { longDate } from '@site/src/i18n/words';
 import { feedWords } from './words';
 import styles from './styles.module.css';
 
@@ -82,7 +82,6 @@ function FeedEntry({
   readonly entry: SiteEntry;
   readonly words: Words;
 }): ReactNode {
-  const locale = useLocale();
   const [before, after] = words.updated.split('{date}');
   const titleId = `feed-entry-${entry.permalink.replace(/[^a-z\d]+/gi, '-').replace(/^-+|-+$/g, '')}`;
   return (
@@ -92,7 +91,7 @@ function FeedEntry({
       </h2>
       <p className={styles.entryDate}>
         {before}
-        <time dateTime={entry.date}>{longDate(entry.date, locale)}</time>
+        <time dateTime={entry.date}>{longDate(entry.date)}</time>
         {after}
       </p>
       {entry.description !== '' && <p className={styles.entryText}>{entry.description}</p>}

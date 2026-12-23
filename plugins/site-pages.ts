@@ -325,7 +325,32 @@ export default function sitePages(context: LoadContext): Plugin {
   return {
     name: 'site-pages',
     // The page's words are the folder of the language being built, so no page carries another language.
-    configureWebpack: () => ({
+    configureWebpack: (_config, isServer) => ({
+      // React in a file of its own: the browser reads it in one step and starts the site in the next, instead of one long one.
+      ...(isServer
+        ? {}
+        : {
+            optimization: {
+              splitChunks: {
+                cacheGroups: {
+                  react: { name: 'react', test: /[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]/, chunks: 'initial', priority: 45, enforce: true },
+                },
+              },
+            },
+          }),
+      module: {
+        rules: [
+          {
+            // The search field takes one number from the plugin's settings, and got the search engine with it: see searchLimits.ts.
+            test: /docusaurus-search-local[\\/].*[\\/]SearchBar[\\/]SearchBar\.jsx$/,
+            resolve: {
+              alias: {
+                [`${realpathSync(join(context.siteDir, 'node_modules', '@easyops-cn', 'docusaurus-search-local', 'dist', 'client', 'client', 'utils', 'proxiedGeneratedConstants.js'))}$`]: join(context.siteDir, 'src', 'lib', 'searchLimits.ts'),
+              },
+            },
+          },
+        ],
+      },
       resolve: {
         alias: {
           '@words': wordsDir(currentLocale()),

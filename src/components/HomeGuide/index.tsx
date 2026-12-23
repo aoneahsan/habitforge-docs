@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import W from '@words/home.json';
 
-import { longDate, plain, Rich, useLocale } from '@site/src/i18n/words';
+import { longDate, plain, Rich } from '@site/src/i18n/words';
 import ReferenceSections from './ReferenceSections';
 import styles from './styles.module.css';
 
@@ -15,12 +15,11 @@ const POPULAR = ['levels-and-points', 'achievements', 'manage', 'templates', 'an
 
 /** "Last updated 21 December 2026 · Written by …", its date in a `<time>`. */
 function Updated(): ReactNode {
-  const locale = useLocale();
   const [before = '', after = ''] = W['home.updated'].split('{date}');
   return (
     <p className={styles.updated}>
       <Rich>{before}</Rich>
-      <time dateTime={GUIDE_UPDATED}>{longDate(GUIDE_UPDATED, locale)}</time>
+      <time dateTime={GUIDE_UPDATED}>{longDate(GUIDE_UPDATED)}</time>
       <Rich>{after}</Rich>
     </p>
   );

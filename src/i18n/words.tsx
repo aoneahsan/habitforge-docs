@@ -8,9 +8,11 @@
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import siteConfig from '@generated/docusaurus.config';
 
 import { appUrl, isLocale, LOCALE_META } from './locales';
 import type { Locale } from './locales';
+import { writeDate, writeNumber } from './plainWriting';
 
 const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 
@@ -28,15 +30,17 @@ export function fill(sentence: string, holes: Holes, locale: Locale): string {
   return sentence.replace(/\{(\w+)(?:\|([^{}]*))?\}/g, (whole, name: string, forms: string | undefined) => {
     const value = holes[name];
     if (value === undefined) return whole;
-    if (forms === undefined) return typeof value === 'number' ? new Intl.NumberFormat(intl).format(value) : value;
+    if (forms === undefined) return typeof value === 'number' ? writeNumber(value, intl) : value;
     const table = new Map(forms.split('|').map((form) => [form.slice(0, form.indexOf('=')), form.slice(form.indexOf('=') + 1)]));
     return table.get(new Intl.PluralRules(intl).select(Number(value))) ?? table.get('other') ?? whole;
   });
 }
 
 /** A day written out: `2026-12-21` is "21 December 2026". */
-export const longDate = (iso: string, locale: Locale): string =>
-  new Intl.DateTimeFormat(LOCALE_META[locale].intl, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
+export function longDate(iso: string): string {
+  const patterns = siteConfig.customFields?.datePatterns;
+  return Array.isArray(patterns) ? writeDate(iso, patterns.map(String)) : iso;
+}
 
 /** A sentence as text alone, its links reduced to their words. */
 export const plain = (sentence: string): string => sentence.replace(LINK, '$1');

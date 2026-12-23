@@ -40,7 +40,7 @@ Every page carries `title`, `description`, and `last_update.date` front matter. 
 
 ## Deploying
 
-Pushes to `main` build and deploy to GitHub Pages via `.github/workflows/deploy-pages.yml` (`yarn install` → `yarn build` → `actions/upload-pages-artifact` → `actions/deploy-pages`); `.github/workflows/ci.yml` runs the build check. The custom domain comes from `static/CNAME`, which Docusaurus copies into `build/`. There is no Firebase config in this repo — docs sites deploy to GitHub Pages only.
+The site is served by GitHub Pages from the `gh-pages` branch. Run `yarn build`, look at the result with `yarn serve`, then commit the content of `build/` to `gh-pages` as `Deploy <main hash>: <what changed>` and push. Nothing deploys by itself: this repository has no GitHub Actions workflow. The custom domain comes from `static/CNAME`, which Docusaurus copies into `build/`.
 
 ## About the author
 

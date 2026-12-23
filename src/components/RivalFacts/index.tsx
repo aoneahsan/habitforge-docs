@@ -81,7 +81,7 @@ export function Facts({ slug, hideNotStated = false }: { slug: string; hideNotSt
     <>
       <p>
         <strong>
-          {fill(W['compare.lastChecked'], { date: longDate(rival.lastChecked, locale) }, locale)}
+          {fill(W['compare.lastChecked'], { date: longDate(rival.lastChecked) }, locale)}
         </strong>{' '}
         {W['compare.note']} <Out href={rival.officialUrl}>{named(W['compare.check'])}</Out>
       </p>
@@ -152,7 +152,7 @@ export function RivalList(): ReactNode {
         <li key={rival.slug}>
           <Link to={`/docs/compare/${rival.slug}`}>{fill(W['compare.guide'], { name: rival.name }, locale)}</Link>
           {' · '}
-          {fill(W['compare.listChecked'], { date: longDate(rival.lastChecked, locale) }, locale)}
+          {fill(W['compare.listChecked'], { date: longDate(rival.lastChecked) }, locale)}
         </li>
       ))}
     </ul>
