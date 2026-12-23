@@ -58,3 +58,26 @@ successful build alone.
 
 - 2026-11-16 — Node 26.13.1 LTS pass: `.nvmrc` 24 → 26.13.1, `engines.node` `>=24 <25` → `>=26.13.1`. Every package
   was already on its latest stable (`npm-check-updates` reported nothing to move).
+
+## Guide lines replaced on 2026-12-24
+
+Word for word, history only: `CLAUDE.md` holds what is true now.
+
+**Last Updated**: 2026-12-17
+
+| Last optimized | 2026-10-14 |
+
+| Next routine optimization eligible | 2026-11-13 |
+
+| Method | Rechecked Pages-only, claim-gate and feed routing; kept product claims tied to app evidence. |
+
+Fleet Pass 2 package maintenance completed 2026-10-21 on Node 24. Typecheck, production build, the claim gate,
+and controlled desktop/mobile browser checks passed; the build that passed was then published to `gh-pages`.
+Do not repeat routine maintenance before 2026-11-13.
+
+- Sitemap is regenerated on every `yarn build` (46 URLs as of 2026-07-23).
+
+   app's tests**, and the same false sentence shipped three separate times before it. Last run: 59 files
+   scanned, 0 retired claims, **16 truthful "not listed" files** — truthful only while the Play URL answers
+   404. 🔴 When the owner promotes the app, flip `PLAY_LISTING_LIVE` and let the red output drive the sweep
+   (RW-06); rehearsed with a plant, it named all 16.

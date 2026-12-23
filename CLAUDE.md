@@ -1,6 +1,6 @@
 # HabitForge Docs — Project Guide
 
-**Last Updated**: 2026-12-17
+**Last Updated**: 2026-12-24
 
 <!-- fleet:node-26-14-0 v1 --> Node 26.14.0 (.nvmrc), packages latest — 2026-12-02
 
@@ -14,11 +14,11 @@ Public documentation / knowledge-base site for **HabitForge** (a habit tracker t
 
 | Context budget | Value |
 |---|---|
-| Last optimized | 2026-10-14 |
-| Next routine optimization eligible | 2026-11-13 |
-| Guide bytes | 8271 B |
+| Last optimized | 2026-12-24 |
+| Next routine optimization eligible | 2027-01-23 |
+| Guide bytes | 11433 B |
 | Covered subtree | Public docs repository root. |
-| Method | Rechecked Pages-only, claim-gate and feed routing; kept product claims tied to app evidence. |
+| Method | 2026-12-24: the October maintenance pass, old counts and the September claim-gate reading moved to `docs/PACKAGES.md`. |
 
 ---
 
@@ -38,10 +38,8 @@ Public documentation / knowledge-base site for **HabitForge** (a habit tracker t
 1. **The claim gate** (`docusaurus.config.ts`, a `postBuild` plugin) reads the **BUILT** output against the
    retired-claim register vendored at `src/lib/publicClaims.ts`, and **fails the build** on a claim this
    product has retired. It exists because a docs-only deploy publishes this site **without ever running the
-   app's tests**, and the same false sentence shipped three separate times before it. Last run: 59 files
-   scanned, 0 retired claims, **16 truthful "not listed" files** — truthful only while the Play URL answers
-   404. 🔴 When the owner promotes the app, flip `PLAY_LISTING_LIVE` and let the red output drive the sweep
-   (RW-06); rehearsed with a plant, it named all 16.
+   app's tests**, and the same false sentence shipped three separate times before it. The Play listing is live, so
+   `PLAY_LISTING_LIVE` is true and a sentence saying "not listed" fails the build.
 2. **The discovery feed** (`src/plugins/discoveryFeed.ts`, 2026-09-12) emits `feed.xml` in `postBuild` from
    the docs' own `last_update.date`, newest first. It **refuses to render rather than invent**: a page with no
    valid date, or without a title and description, throws and fails the build, and an empty feed is an error.
@@ -61,9 +59,7 @@ yarn build                # Docusaurus, claim gate and SEO contract
 - `yarn build` is **clean** (`[SUCCESS]`, zero warnings, zero broken links). `onBrokenLinks` is `'throw'` and `onBrokenMarkdownLinks` is `'throw'` (via `markdown.hooks`) so any broken internal link fails the build. `onBrokenAnchors` stays `'warn'` (cross-page heading anchors are fragile). `yarn gates` runs the three checks in order.
 - Per workspace policy the dev server (`yarn start`) is **not** auto-run by tooling — run it yourself to preview.
 
-Fleet Pass 2 package maintenance completed 2026-10-21 on Node 24. Typecheck, production build, the claim gate,
-and controlled desktop/mobile browser checks passed; the build that passed was then published to `gh-pages`.
-Do not repeat routine maintenance before 2026-11-13.
+🔴 **Speed of every page:** React has its own file, the search engine stays in the plugin's worker, and dates and small numbers are written without the browser's `Intl` (`plugins/site-pages.ts`, `src/i18n/plainWriting.ts`). Keep all three; the home page fails its speed limit without them.
 
 ---
 
@@ -105,7 +101,7 @@ carve-out that was **REVOKED**. No default sub-agent may be used for any work, e
 
 - **Blog:** `blog/` holds the team's posts, one `.md` each (front matter: `slug`, `title`, `description`, `authors: [team]`, `image`, `date`; `{/* truncate */}` after the opening line), each image in `static/img/social/`. Empty, the blog stays off; the first post turns on the blog, its RSS and Atom feeds, its search index, its dated sitemap entries (a post is dated by its own `date`, never git), its place on `/sitemap`, `/feed` and `/feed.xml`, and the Blog links. The words live in `src/data/blog.ts` (2026-11-22).
 - Identifiers for app stores / Capacitor app id / npm: **N/A** for this docs site (those belong to the parent HabitForge app, not the docs).
-- Sitemap is regenerated on every `yarn build` (46 URLs as of 2026-07-23).
+- Sitemap is regenerated on every `yarn build` (810 addresses: 81 pages in ten languages, 2026-12-24).
 - Editing docs: every page needs `title`, `description`, and `last_update.date` front-matter. 🔴 **The Arabic course's day list never enters this repository** (it is public; the list belongs to its author): name the template, link its page, quote no days. Keep pages **brief and honest** (definition-first opening sentence, a few internal links) — the docs-are-a-footnote rule applies; do not pad to a fixed word count.
 
 <!-- RULE:main-context-model-workflow v2026-07-16 -->
