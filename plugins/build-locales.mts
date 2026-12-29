@@ -16,6 +16,7 @@ import {wordProblems} from './words-gate.mts';
 
 const siteDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const buildDir = path.join(siteDir, 'build');
+const docusaurus = path.join(siteDir, 'node_modules', '@docusaurus', 'core', 'bin', 'docusaurus.mjs');
 /** What one language's build takes at its peak. */
 const BYTES_EACH = 3 * 1024 ** 3;
 
@@ -27,7 +28,8 @@ function build(locale: string): Promise<void> {
   return new Promise((resolve, reject) => {
     const started = Date.now();
     const lines: string[] = [];
-    const child = spawn(path.join(siteDir, 'node_modules', '.bin', 'docusaurus'), ['build', '--locale', locale], {
+    // the program itself, run by this Node: `.bin/docusaurus` is a shell script that Windows can't start
+    const child = spawn(process.execPath, [docusaurus, 'build', '--locale', locale], {
       cwd: siteDir,
       env: {
         ...process.env,
