@@ -222,7 +222,7 @@
       <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[用身份验证器应用为 HabitForge 开启两步登录：恢复码的用途，怎样让一个浏览器记住七天，还有哪些操作会要求验证码，以及手机丢失时应该怎样做。]]></description>
+      <description><![CDATA[用身份验证器应用为 HabitForge 开启两步登录：恢复码的用途，怎样让一个浏览器记住 30 天，还有哪些操作会要求验证码，以及手机丢失时应该怎样做。]]></description>
     </item>
     <item>
       <title>HabitForge Webhook：事件和签名</title>

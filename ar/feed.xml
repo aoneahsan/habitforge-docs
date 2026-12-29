@@ -222,7 +222,7 @@
       <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[فعّل تسجيل الدخول بخطوتين في HabitForge بتطبيق مصادقة: رموز الاسترداد، والمتصفح المحفوظ سبعة أيام، وما الذي تفعله إذا فقدت هاتفك ورموزك معًا.]]></description>
+      <description><![CDATA[فعّل تسجيل الدخول بخطوتين في HabitForge بتطبيق مصادقة: رموز الاسترداد، والمتصفح المحفوظ ثلاثين يومًا، وما الذي تفعله إذا فقدت هاتفك ورموزك معًا.]]></description>
     </item>
     <item>
       <title>رسائل webhooks: الأحداث والتوقيعات</title>

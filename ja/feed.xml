@@ -222,7 +222,7 @@
       <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[認証アプリを使ってHabitForgeの2段階ログインをオンにする方法です。リカバリーコード、7日間のブラウザの記憶、スマホをなくしたときの手続きも説明します。]]></description>
+      <description><![CDATA[認証アプリを使ってHabitForgeの2段階ログインをオンにする方法です。リカバリーコード、30日間のブラウザの記憶、スマホをなくしたときの手続きも説明します。]]></description>
     </item>
     <item>
       <title>HabitForgeのWebhook：イベントと署名</title>

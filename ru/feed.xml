@@ -222,7 +222,7 @@
       <link>https://habitforge-docs.aoneahsan.com/ru/docs/developers/two-step-sign-in</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/developers/two-step-sign-in</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Включите двухэтапный вход в HabitForge через приложение-аутентификатор: коды восстановления, браузер, запомненный на семь дней, и что делать без телефона.]]></description>
+      <description><![CDATA[Включите двухэтапный вход в HabitForge через приложение-аутентификатор: коды восстановления, браузер, запомненный на 30 дней, и что делать без телефона.]]></description>
     </item>
     <item>
       <title>Вебхуки HabitForge: события и подписи</title>

@@ -222,7 +222,7 @@
       <link>https://habitforge-docs.aoneahsan.com/docs/developers/two-step-sign-in</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/developers/two-step-sign-in</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Turn on two-step sign-in for HabitForge with an authenticator app: recovery codes, a browser remembered for seven days, and what to do when the phone is lost.]]></description>
+      <description><![CDATA[Turn on two-step sign-in for HabitForge with an authenticator app: recovery codes, a browser remembered for 30 days, and what to do when the phone is lost.]]></description>
     </item>
     <item>
       <title>HabitForge webhooks: events and signatures</title>

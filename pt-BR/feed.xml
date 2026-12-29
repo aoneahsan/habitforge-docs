@@ -222,7 +222,7 @@
       <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/two-step-sign-in</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/developers/two-step-sign-in</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Ligue o login em duas etapas do HabitForge com um app autenticador: códigos de recuperação, navegador lembrado por sete dias e o que fazer sem o celular.]]></description>
+      <description><![CDATA[Ligue o login em duas etapas do HabitForge com um app autenticador: códigos de recuperação, navegador lembrado por 30 dias e o que fazer sem o celular.]]></description>
     </item>
     <item>
       <title>Webhooks do HabitForge: eventos e assinatura</title>
