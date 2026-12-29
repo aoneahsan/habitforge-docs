@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: "Inicio de sesión en dos pasos en HabitForge"
-description: "Activa el inicio de sesión en dos pasos con una app de autenticación: códigos de recuperación, un navegador recordado siete días y qué hacer sin el celular."
+description: "Activa el inicio de sesión en dos pasos con una app de autenticación: códigos de recuperación, un navegador recordado 30 días y qué hacer sin el celular."
 slug: /developers/two-step-sign-in
 sidebar_label: Inicio de sesión en dos pasos
 last_update:
@@ -32,7 +32,7 @@ uno recibes un correo, para que sepas si no fuiste tú.
 
 ## ¿Qué hace “Recordar este navegador”? {#what-does-remember-this-browser-do}
 
-En la pantalla del código puedes marcar **Recordar este navegador durante 7 días**. Está desactivado mientras no lo marques. Durante esa semana,
+En la pantalla del código puedes marcar **Recordar este navegador durante 30 días**. Está desactivado mientras no lo marques. Durante ese mes,
 este navegador omite el código; Google se sigue pidiendo siempre. Un navegador recordado nunca vale para volver a mostrar una
 clave ni para las páginas de administración, que siempre quieren un código nuevo. **Configuración → Seguridad** enumera los navegadores que
 recordaste, y **Olvidar** termina con uno al instante.

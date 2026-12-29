@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: "Login em duas etapas no HabitForge"
-description: "Ligue o login em duas etapas do HabitForge com um app autenticador: códigos de recuperação, navegador lembrado por sete dias e o que fazer sem o celular."
+description: "Ligue o login em duas etapas do HabitForge com um app autenticador: códigos de recuperação, navegador lembrado por 30 dias e o que fazer sem o celular."
 slug: /developers/two-step-sign-in
 sidebar_label: Login em duas etapas
 last_update:
@@ -32,7 +32,7 @@ um envia um e-mail a você, para você saber se não foi você.
 
 ## O que faz “Lembrar deste navegador”? {#what-does-remember-this-browser-do}
 
-Na tela do código, você pode marcar **Lembrar deste navegador por 7 dias**. A opção fica desligada, a menos que você marque. Durante essa semana,
+Na tela do código, você pode marcar **Lembrar deste navegador por 30 dias**. A opção fica desligada, a menos que você marque. Durante esse mês,
 este navegador pula o código; o Google continua sendo pedido todas as vezes. Um navegador lembrado nunca vale para mostrar uma
 chave de novo nem para as páginas de administração, que sempre querem um código novo. **Configurações → Segurança** lista os navegadores
 lembrados, e **Esquecer** encerra um na hora.

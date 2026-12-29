@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: "Connexion en deux étapes pour HabitForge"
-description: "Activez la connexion en deux étapes de HabitForge avec une application d’authentification : codes de récupération, navigateur mémorisé 7 jours, téléphone perdu."
+description: "Activez la connexion en deux étapes de HabitForge avec une application d’authentification : codes de récupération, navigateur mémorisé 30 jours, téléphone perdu."
 slug: /developers/two-step-sign-in
 sidebar_label: "Connexion en deux étapes"
 last_update:
@@ -28,7 +28,7 @@ Chacun vous connecte une fois sans votre téléphone. HabitForge les affiche qua
 
 ## Que fait « Se souvenir de ce navigateur » ? {#what-does-remember-this-browser-do}
 
-Sur l’écran du code, vous pouvez cocher **Se souvenir de ce navigateur pendant 7 jours**. La case n’est jamais cochée d’avance. Pendant cette semaine, ce navigateur saute le code ; Google est toujours demandé. Un navigateur mémorisé ne compte jamais pour afficher de nouveau une clé ni pour les pages d’administration, qui veulent toujours un code récent. **Réglages → Sécurité** liste les navigateurs mémorisés, et **Oublier** met fin à l’un d’eux aussitôt.
+Sur l’écran du code, vous pouvez cocher **Se souvenir de ce navigateur pendant 30 jours**. La case n’est jamais cochée d’avance. Pendant ce mois, ce navigateur saute le code ; Google est toujours demandé. Un navigateur mémorisé ne compte jamais pour afficher de nouveau une clé ni pour les pages d’administration, qui veulent toujours un code récent. **Réglages → Sécurité** liste les navigateurs mémorisés, et **Oublier** met fin à l’un d’eux aussitôt.
 
 ## Où d’autre demande-t-on un code ? {#where-else-does-it-ask-for-a-code}
 

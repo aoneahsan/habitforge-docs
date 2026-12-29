@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: "Two-step sign-in for HabitForge"
-description: "Turn on two-step sign-in for HabitForge with an authenticator app: recovery codes, a browser remembered for seven days, and what to do when the phone is lost."
+description: "Turn on two-step sign-in for HabitForge with an authenticator app: recovery codes, a browser remembered for 30 days, and what to do when the phone is lost."
 slug: /developers/two-step-sign-in
 sidebar_label: Two-step sign-in
 last_update:
@@ -32,7 +32,7 @@ one emails you, so you know if it was not you.
 
 ## What does "Remember this browser" do? {#what-does-remember-this-browser-do}
 
-On the code screen you can tick **Remember this browser for 7 days**. It is off unless you tick it. For that week
+On the code screen you can tick **Remember this browser for 30 days**. It is off unless you tick it. For that month
 this browser skips the code; Google is still asked every time. A remembered browser never counts for showing a
 key again or for admin pages, which always want a fresh code. **Settings → Security** lists the browsers you
 remembered, and **Forget** ends one at once.
