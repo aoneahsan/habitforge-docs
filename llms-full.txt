@@ -509,18 +509,18 @@ To decide whether to move, start with the comparison page . These guides are for
 
 ## The guides
 
-- Moving from Habitica · last checked 20 December 2026
-- Moving from Loop Habit Tracker · last checked 20 December 2026
-- Moving from Streaks · last checked 20 December 2026
-- Moving from Way of Life · last checked 20 December 2026
-- Moving from Productive · last checked 20 December 2026
-- Moving from HabitNow · last checked 20 December 2026
-- Moving from Do Habits (Done) · last checked 20 December 2026
-- Moving from Fabulous · last checked 20 December 2026
-- Moving from Habitify · last checked 20 December 2026
-- Moving from Strides · last checked 20 December 2026
-- Moving from HabitKit · last checked 20 December 2026
-- Moving from everyday · last checked 20 December 2026
+- Moving from Habitica · last checked 31 December 2026
+- Moving from Loop Habit Tracker · last checked 31 December 2026
+- Moving from Streaks · last checked 31 December 2026
+- Moving from Way of Life · last checked 31 December 2026
+- Moving from Productive · last checked 31 December 2026
+- Moving from HabitNow · last checked 31 December 2026
+- Moving from Do Habits (Done) · last checked 31 December 2026
+- Moving from Fabulous · last checked 31 December 2026
+- Moving from Habitify · last checked 31 December 2026
+- Moving from Strides · last checked 31 December 2026
+- Moving from HabitKit · last checked 31 December 2026
+- Moving from everyday · last checked 31 December 2026
 
 ## What HabitForge does not do
 
@@ -569,7 +569,7 @@ If the free three habits ran out, the free plan here holds 30. You also get a we
 
 - Leave Do Habits on your phone for the first week. Your rope starts as a thread and will look thin next to a long chain.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Do Habits (Done) yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Do Habits (Done) yourself.
 What Do Habits (Done) charges Plan | Price | Terms | Source |
 Free | Free | The free version allows up to 3 habits | apps.apple.com |
 One-Time Premium Upgrade | $8.99 once | App Store in-app purchase list, US; a Lifetime Membership item is also listed at $19.99 | apps.apple.com |
@@ -636,7 +636,7 @@ If three free habits is not enough, the free plan here holds 30. You also get th
 
 everyday’s pages also do not say whether a habit carries its cue, routine and reward or keeps the days before a miss, or whether it tracks habits you want to stop or has friends or a feed, offline check-ins, AI help, a household plan, widgets, health sync or open source code, so those rows are left out of the table along with the export.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check everyday yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check everyday yourself.
 What everyday charges Plan | Price | Terms | Source |
 Free | Free | Up to 3 habits, free forever | everyday.app |
 Premium | $2.50 a month | Billed annually at $29.99 per year; $7.49 per month when billed month-to-month | everyday.app |
@@ -692,7 +692,7 @@ Come over if you want a tracker, not a coach: your own habits, each with its cue
 
 Its pages also do not say whether a habit carries its cue, routine and reward, shows more than a streak number, or keeps the days before a miss, or whether it tracks habits you want to stop or has pausing, reminders, a web app, offline check-ins, AI help, a household plan, widgets, health sync or open source code, so those rows are left out of the table along with the export.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Fabulous yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Fabulous yourself.
 What Fabulous charges Plan | Price | Terms | Source |
 Premium | Amount not stated | Billed monthly or annually after a trial; the amount is not stated on the pages we checked | thefabulous.co |
 
@@ -741,7 +741,7 @@ Nothing imports. The pages we read do not mention a Habitica export, so the list
 
 - Expect the first few days to feel quiet. There is no damage when you miss and no loot when you keep. Your rope starts as a thread and that is all that changes.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Habitica yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Habitica yourself.
 What Habitica charges Plan | Price | Terms | Source |
 Free | Free | Can be fully enjoyed for free; subscriptions and gems are optional | apps.apple.com |
 Subscription | $4.99 a month | Also $14.99 every three months, $29.99 every six months, $47.99 a year; prices may vary by location | apps.apple.com |
@@ -810,19 +810,23 @@ Come over if three free habits is too few (the free plan here holds 30), or you 
 
 Habitify’s pages also do not say whether a habit carries its cue, routine and reward, shows more than a streak number, or keeps the days before a miss, or whether it tracks habits you want to stop or has offline check-ins, AI help, a household plan, widgets or open source code, so those rows are left out of the table along with the export.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Habitify yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Habitify yourself.
 What Habitify charges Plan | Price | Terms | Source |
 Free | Free | 3 habits, free forever | habitify.me |
 Premium | $4.17 a month | Habitify Pro Yearly is $49.99 on the App Store (US), about $4.17 a month; Monthly is $8.99. Its own pricing page fills prices in by visitor region | apps.apple.com |
 Premium lifetime | $119.99 once | Habitify Pro Lifetime on the App Store (US); the same list also shows a PRO Lifetime item at $59.99 | apps.apple.com |
 
 Habitify and HabitForge, feature by feature Feature | Habitify | HabitForge |
+A picture of the habit beyond a streak number | Yes ( play.google.com ) | Yes |
+Habits you want to stop | Yes ( play.google.com ) | Yes |
 Pause a habit and come back | Yes ( habitify.me ) | Yes |
 Reminders | Yes ( habitify.me ) | Yes |
 Friends, challenges or a feed | Yes ( habitify.me ) | Yes |
 Web app | Yes ( habitify.me ) | Yes |
 Android app | Yes ( habitify.me ) | Yes |
 iOS app | Yes ( habitify.me ) | No |
+A per-seat household plan | Partly ( apps.apple.com ) | Yes |
+Home screen widgets | Yes ( play.google.com ) | No |
 Health or wearable sync | Yes ( habitify.me ) | No |
 A free plan | Yes ( habitify.me ) | Yes |
 
@@ -865,7 +869,7 @@ Come over if other people are what keep you going, you want a web app as well, a
 
 - Look at the rope after a week, not a day. It starts as a thread .
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitKit yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitKit yourself.
 What HabitKit charges Plan | Price | Terms | Source |
 Free | Free | Free for up to four habits; no account, works offline | habitkit.app |
 HabitKit Pro 1 Month | $1.99 a month | First-listed App Store item; the list also shows 1 Month at $0.99 and $4.99 | apps.apple.com |
@@ -933,7 +937,7 @@ If habits are the whole job, HabitForge gives each one a cue, routine and reward
 
 HabitNow’s pages do not say whether a habit carries its cue, routine and reward, whether a missed day keeps the days before it, or whether it tracks habits you want to stop or has pausing, a web app, an iOS app, offline check-ins, AI help, a household plan, health sync or open source code, so those rows are left out of the table.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitNow yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitNow yourself.
 What HabitNow charges Plan | Price | Terms | Source |
 Free | Free | Non-premium users keep their data on the device only | habitnow.app |
 Premium | Amount not stated | A one-time premium upgrade through Google Play Billing; the amount is not stated on the pages we checked | habitnow.app |
@@ -984,7 +988,7 @@ If you want the same idea, that a missed day does not wipe out the days you kept
 
 - Leave Loop installed. Its score took months to build, and your rope starts as a thread . Compare them after a few weeks, not after one.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Loop Habit Tracker yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Loop Habit Tracker yourself.
 What Loop Habit Tracker charges Plan | Price | Terms | Source |
 Free | Free | Completely free and open source (GPLv3); no paid plan on the pages we checked | loophabits.org |
 
@@ -1051,7 +1055,7 @@ Come over if the week-long trial left you wanting a plan that stays free, a web 
 
 Productive’s pages also do not say whether a habit carries its cue, routine and reward, whether a missed day keeps the days before it, or whether it tracks habits you want to stop or has a web app, an Android app, offline check-ins, AI help, a household plan, widgets, health sync or open source code, so those rows are left out of the table along with the export.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Productive yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Productive yourself.
 What Productive charges Plan | Price | Terms | Source |
 Free trial | Amount not stated | Try free for a week; the App Store lists the app as Free with in-app purchases | productiveapp.io |
 Premium 1 Month | $10.99 a month | App Store in-app purchase list, US | apps.apple.com |
@@ -1106,7 +1110,7 @@ Moving makes sense if you are going to Android, or you work at a computer most o
 
 - Move shared tasks into a challenge. A task you shared through iCloud becomes a challenge you both join, from any device with a browser.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Streaks yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Streaks yourself.
 What Streaks charges Plan | Price | Terms | Source |
 Streaks | $5.99 once | A one-time purchase with no subscription; App Store price in the US | apps.apple.com |
 
@@ -1122,7 +1126,7 @@ Web app | No ( apps.apple.com ) | Yes |
 Android app | No ( apps.apple.com ) | Yes |
 iOS app | Yes ( streaks.app ) | No |
 Check in offline | Yes ( apps.apple.com ) | Yes |
-Export your data | Not stated on the pages we checked | Yes |
+Export your data | Yes ( apps.apple.com ) | Yes |
 AI drafts and reflections | Not stated on the pages we checked | Yes |
 A per-seat household plan | Not stated on the pages we checked | Yes |
 Home screen widgets | Yes ( streaks.app ) | No |
@@ -1167,7 +1171,7 @@ Come over if the habits were always the part that mattered: the cue, routine and
 
 - Let the rope start thin. It starts as a thread on your first check-in.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Strides yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Strides yourself.
 What Strides charges Plan | Price | Terms | Source |
 Free | Free | Free forever to track what is most important to you | apps.apple.com |
 Strides Plus | Amount not stated | Monthly, annual or lifetime; the App Store lists Strides Plus items at $4.99, $7.99, $9.99, $19.99, $29.99, $39.99, $119.99 and $149.99 without stating which is which | apps.apple.com |
@@ -1233,7 +1237,7 @@ Come over if the notes have turned into the useful part. Here the trigger lives 
 
 Way of Life’s pages do not say whether a habit carries its cue, routine and reward, whether a missed day keeps the days before it, or whether it has pausing, friends or challenges, a web app, offline check-ins, AI help, a household plan, health sync or open source code, so those rows are left out of the table.
 
-Last checked 20 December 2026. Prices and features change, so every fact links to the page it came from. Check Way of Life yourself.
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Way of Life yourself.
 What Way of Life charges Plan | Price | Terms | Source |
 Free | Free | Free with in-app purchases; Premium unlocks unlimited habits | apps.apple.com |
 Premium | Amount not stated | The App Store lists Premium items at $4.99, $14.99, $29.99 and $44.99 without stating their periods; the website shows no price | apps.apple.com |
