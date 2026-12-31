@@ -3183,38 +3183,38 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/noto-nastaliq-urdu@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource-variable/noto-nastaliq-urdu@npm:5.3.1"
-  checksum: 10c0/eedb2fa57c7225a30c3495540fbe0474f5557ee1b79616f7c1af9cea0766d79ac004c6bbb62c4153d87032833921ca3f46f94f646d527358ffe2462587ead16c
+"@fontsource-variable/noto-nastaliq-urdu@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource-variable/noto-nastaliq-urdu@npm:6.0.1"
+  checksum: 10c0/897f4c743871ae72914d44040339457099dec203b2bf168e4a52ad7f569337d3b5f13b541442159b57066c7f6e27358dae4260b8b5d9d46403977957e76559eb
   languageName: node
   linkType: hard
 
-"@fontsource-variable/noto-sans-arabic@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource-variable/noto-sans-arabic@npm:5.3.1"
-  checksum: 10c0/53ad80d26b517ff66e03bcca2e3bfea7537899bda05b118e2e211b4f72d8c5c80ef7afd9bd6855c6bbf98ebf7427feecc850a6188bf2c9d07132b8eb49b4197e
+"@fontsource-variable/noto-sans-arabic@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource-variable/noto-sans-arabic@npm:6.0.1"
+  checksum: 10c0/82670947acc84089db6c80eb59e9de7dbc9ea15d24c9a06a94c080631a92205f83d9f4dc47827484cfce007ab0f46b2ce7d4f04815457a35123074fc8d6898bc
   languageName: node
   linkType: hard
 
-"@fontsource-variable/noto-sans-devanagari@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "@fontsource-variable/noto-sans-devanagari@npm:5.3.2"
-  checksum: 10c0/b122580d8699e2473973bc3c658d3c77e5ca4083f738cccd7164d562e044267db962427295906f781fde9d733f05bfc78fce19a8a239e5514b22c12a41133a28
+"@fontsource-variable/noto-sans-devanagari@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource-variable/noto-sans-devanagari@npm:6.0.1"
+  checksum: 10c0/17e129b21f8565072ae245102c18c9ff8c1997762fe88ea5a6c2d19c5e372a813e6780c9ec54ceb970198b0c509bcdaf0b992e50714262e03f94821466018791
   languageName: node
   linkType: hard
 
-"@fontsource-variable/noto-sans-jp@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "@fontsource-variable/noto-sans-jp@npm:5.3.2"
-  checksum: 10c0/2e0f29d9ef63f44e23cf74bae2fd478b7a8cb3f3143568c269ac9fc58587dbfc9a18b8b1870f68d8ad8233bf903ea6d7acc58efe8b274e9794eb3c315ae68500
+"@fontsource-variable/noto-sans-jp@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource-variable/noto-sans-jp@npm:6.0.1"
+  checksum: 10c0/6701090272982da91ddce25328228e7c392aa7b45c487f8c61285e4c65be7fe82f629606b7516afae9a3d26dc9d286bf6fe8d9269e4a3452352fd00088634dde
   languageName: node
   linkType: hard
 
-"@fontsource-variable/noto-sans-sc@npm:^5.3.2":
-  version: 5.3.2
-  resolution: "@fontsource-variable/noto-sans-sc@npm:5.3.2"
-  checksum: 10c0/8d98156af2bc86d8f20680a97d37d6c4dbc879a558b6b03e497d92fd6d1e219bb57dbb71a6ecdd4b2607f8d7ec99b0f2cb9c0af1e79e252d1ea6f18cc3c76711
+"@fontsource-variable/noto-sans-sc@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource-variable/noto-sans-sc@npm:6.0.1"
+  checksum: 10c0/c10967fdb92f4ec1ac9141b42b24612399e1fc78d56f5cb0fb84e95df4d66508da366a32e8e6be665e8ea78c20d1702b67d7617352ed8511a3d4c72d3bc9a80f
   languageName: node
   linkType: hard
 
@@ -3601,7 +3601,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mdx-js/react@npm:^3.0.0, @mdx-js/react@npm:^3.1.1":
+"@mdx-js/react@npm:^3.0.0":
   version: 3.1.1
   resolution: "@mdx-js/react@npm:3.1.1"
   dependencies:
@@ -3610,6 +3610,18 @@ __metadata:
     "@types/react": ">=16"
     react: ">=16"
   checksum: 10c0/34ca98bc2a0f969894ea144dc5c8a5294690505458cd24965cd9be854d779c193ad9192bf9143c4c18438fafd1902e100d99067e045c69319288562d497558c6
+  languageName: node
+  linkType: hard
+
+"@mdx-js/react@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "@mdx-js/react@npm:3.2.0"
+  dependencies:
+    "@types/mdx": "npm:^2.0.0"
+  peerDependencies:
+    "@types/react": ">=16"
+    react: ">=16"
+  checksum: 10c0/96b257444a58e8709be176a79d9bddd7a2057c52956ea17a7373ff9ef01ecc85f9b2489b3d6a3d2caef290417d8c66da6c89102f0590ffd9d038f1ed67ca46ff
   languageName: node
   linkType: hard
 
@@ -3851,135 +3863,135 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxlint/binding-android-arm-eabi@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-android-arm-eabi@npm:1.99.0"
+"@oxlint/binding-android-arm-eabi@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-android-arm-eabi@npm:1.100.0"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxlint/binding-android-arm64@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-android-arm64@npm:1.99.0"
+"@oxlint/binding-android-arm64@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-android-arm64@npm:1.100.0"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-darwin-arm64@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-darwin-arm64@npm:1.99.0"
+"@oxlint/binding-darwin-arm64@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-darwin-arm64@npm:1.100.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-darwin-x64@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-darwin-x64@npm:1.99.0"
+"@oxlint/binding-darwin-x64@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-darwin-x64@npm:1.100.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-freebsd-x64@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-freebsd-x64@npm:1.99.0"
+"@oxlint/binding-freebsd-x64@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-freebsd-x64@npm:1.100.0"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm-gnueabihf@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-arm-gnueabihf@npm:1.99.0"
+"@oxlint/binding-linux-arm-gnueabihf@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-arm-gnueabihf@npm:1.100.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm-musleabihf@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-arm-musleabihf@npm:1.99.0"
+"@oxlint/binding-linux-arm-musleabihf@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-arm-musleabihf@npm:1.100.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm64-gnu@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-arm64-gnu@npm:1.99.0"
+"@oxlint/binding-linux-arm64-gnu@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-arm64-gnu@npm:1.100.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm64-musl@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-arm64-musl@npm:1.99.0"
+"@oxlint/binding-linux-arm64-musl@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-arm64-musl@npm:1.100.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-ppc64-gnu@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-ppc64-gnu@npm:1.99.0"
+"@oxlint/binding-linux-ppc64-gnu@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-ppc64-gnu@npm:1.100.0"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-riscv64-gnu@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-riscv64-gnu@npm:1.99.0"
+"@oxlint/binding-linux-riscv64-gnu@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-riscv64-gnu@npm:1.100.0"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-riscv64-musl@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-riscv64-musl@npm:1.99.0"
+"@oxlint/binding-linux-riscv64-musl@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-riscv64-musl@npm:1.100.0"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-s390x-gnu@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-s390x-gnu@npm:1.99.0"
+"@oxlint/binding-linux-s390x-gnu@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-s390x-gnu@npm:1.100.0"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-x64-gnu@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-x64-gnu@npm:1.99.0"
+"@oxlint/binding-linux-x64-gnu@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-x64-gnu@npm:1.100.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-x64-musl@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-linux-x64-musl@npm:1.99.0"
+"@oxlint/binding-linux-x64-musl@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-linux-x64-musl@npm:1.100.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxlint/binding-openharmony-arm64@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-openharmony-arm64@npm:1.99.0"
+"@oxlint/binding-openharmony-arm64@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-openharmony-arm64@npm:1.100.0"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-win32-arm64-msvc@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-win32-arm64-msvc@npm:1.99.0"
+"@oxlint/binding-win32-arm64-msvc@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-win32-arm64-msvc@npm:1.100.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-win32-ia32-msvc@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-win32-ia32-msvc@npm:1.99.0"
+"@oxlint/binding-win32-ia32-msvc@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-win32-ia32-msvc@npm:1.100.0"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@oxlint/binding-win32-x64-msvc@npm:1.99.0":
-  version: 1.99.0
-  resolution: "@oxlint/binding-win32-x64-msvc@npm:1.99.0"
+"@oxlint/binding-win32-x64-msvc@npm:1.100.0":
+  version: 1.100.0
+  resolution: "@oxlint/binding-win32-x64-msvc@npm:1.100.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -7773,17 +7785,17 @@ __metadata:
     "@docusaurus/theme-common": "npm:^3.10.2"
     "@docusaurus/types": "npm:^3.10.2"
     "@easyops-cn/docusaurus-search-local": "npm:^0.55.3"
-    "@fontsource-variable/noto-nastaliq-urdu": "npm:^5.3.1"
-    "@fontsource-variable/noto-sans-arabic": "npm:^5.3.1"
-    "@fontsource-variable/noto-sans-devanagari": "npm:^5.3.2"
-    "@fontsource-variable/noto-sans-jp": "npm:^5.3.2"
-    "@fontsource-variable/noto-sans-sc": "npm:^5.3.2"
-    "@mdx-js/react": "npm:^3.1.1"
+    "@fontsource-variable/noto-nastaliq-urdu": "npm:^6.0.1"
+    "@fontsource-variable/noto-sans-arabic": "npm:^6.0.1"
+    "@fontsource-variable/noto-sans-devanagari": "npm:^6.0.1"
+    "@fontsource-variable/noto-sans-jp": "npm:^6.0.1"
+    "@fontsource-variable/noto-sans-sc": "npm:^6.0.1"
+    "@mdx-js/react": "npm:^3.2.0"
     "@types/node": "npm:^26.6.12"
     "@types/react": "npm:^19.3.4"
     "@types/react-dom": "npm:^19.3.0"
     clsx: "npm:^2.1.1"
-    oxlint: "npm:1.99.0"
+    oxlint: "npm:1.100.0"
     oxlint-tsgolint: "npm:7.1.2000"
     prism-react-renderer: "npm:^2.4.1"
     react: "npm:^19.3.1"
@@ -10323,29 +10335,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oxlint@npm:1.99.0":
-  version: 1.99.0
-  resolution: "oxlint@npm:1.99.0"
+"oxlint@npm:1.100.0":
+  version: 1.100.0
+  resolution: "oxlint@npm:1.100.0"
   dependencies:
-    "@oxlint/binding-android-arm-eabi": "npm:1.99.0"
-    "@oxlint/binding-android-arm64": "npm:1.99.0"
-    "@oxlint/binding-darwin-arm64": "npm:1.99.0"
-    "@oxlint/binding-darwin-x64": "npm:1.99.0"
-    "@oxlint/binding-freebsd-x64": "npm:1.99.0"
-    "@oxlint/binding-linux-arm-gnueabihf": "npm:1.99.0"
-    "@oxlint/binding-linux-arm-musleabihf": "npm:1.99.0"
-    "@oxlint/binding-linux-arm64-gnu": "npm:1.99.0"
-    "@oxlint/binding-linux-arm64-musl": "npm:1.99.0"
-    "@oxlint/binding-linux-ppc64-gnu": "npm:1.99.0"
-    "@oxlint/binding-linux-riscv64-gnu": "npm:1.99.0"
-    "@oxlint/binding-linux-riscv64-musl": "npm:1.99.0"
-    "@oxlint/binding-linux-s390x-gnu": "npm:1.99.0"
-    "@oxlint/binding-linux-x64-gnu": "npm:1.99.0"
-    "@oxlint/binding-linux-x64-musl": "npm:1.99.0"
-    "@oxlint/binding-openharmony-arm64": "npm:1.99.0"
-    "@oxlint/binding-win32-arm64-msvc": "npm:1.99.0"
-    "@oxlint/binding-win32-ia32-msvc": "npm:1.99.0"
-    "@oxlint/binding-win32-x64-msvc": "npm:1.99.0"
+    "@oxlint/binding-android-arm-eabi": "npm:1.100.0"
+    "@oxlint/binding-android-arm64": "npm:1.100.0"
+    "@oxlint/binding-darwin-arm64": "npm:1.100.0"
+    "@oxlint/binding-darwin-x64": "npm:1.100.0"
+    "@oxlint/binding-freebsd-x64": "npm:1.100.0"
+    "@oxlint/binding-linux-arm-gnueabihf": "npm:1.100.0"
+    "@oxlint/binding-linux-arm-musleabihf": "npm:1.100.0"
+    "@oxlint/binding-linux-arm64-gnu": "npm:1.100.0"
+    "@oxlint/binding-linux-arm64-musl": "npm:1.100.0"
+    "@oxlint/binding-linux-ppc64-gnu": "npm:1.100.0"
+    "@oxlint/binding-linux-riscv64-gnu": "npm:1.100.0"
+    "@oxlint/binding-linux-riscv64-musl": "npm:1.100.0"
+    "@oxlint/binding-linux-s390x-gnu": "npm:1.100.0"
+    "@oxlint/binding-linux-x64-gnu": "npm:1.100.0"
+    "@oxlint/binding-linux-x64-musl": "npm:1.100.0"
+    "@oxlint/binding-openharmony-arm64": "npm:1.100.0"
+    "@oxlint/binding-win32-arm64-msvc": "npm:1.100.0"
+    "@oxlint/binding-win32-ia32-msvc": "npm:1.100.0"
+    "@oxlint/binding-win32-x64-msvc": "npm:1.100.0"
   peerDependencies:
     oxlint-tsgolint: ">=7.0.2008"
     vite-plus: "*"
@@ -10395,7 +10407,7 @@ __metadata:
       optional: true
   bin:
     oxlint: bin/oxlint
-  checksum: 10c0/26eccda70b7659781515a95f9ffac64dd6e713389d13f3f3355fb677492fea683b39ece3f37d917d82f262287a7ee9cbd520918123dad85fc9a3312ffbfb10c2
+  checksum: 10c0/85ae03a5c81218d1c787d0dec9ac23075a0b31f19519af9441fea55ec5f37e35911876364b07edeb8e95945d4ea4ca95bc93299d364dda422be9c5e4f03a42c3
   languageName: node
   linkType: hard
 
