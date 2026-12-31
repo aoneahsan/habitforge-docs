@@ -4,7 +4,7 @@ title: StreaksからHabitForgeへの乗り換え
 description: "StreaksからHabitForgeへ移る手順です。iPhoneではWebアプリになり、ウィジェットとヘルスケア連携はなくなります。24件のタスクの移し方も説明します。"
 sidebar_label: Streaksから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

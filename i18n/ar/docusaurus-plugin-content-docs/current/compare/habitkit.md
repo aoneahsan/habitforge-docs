@@ -4,7 +4,7 @@ title: "الانتقال من HabitKit إلى HabitForge"
 description: "الانتقال من HabitKit إلى HabitForge: من تطبيق بلا حساب ولا مشاهدين إلى تسجيل دخول باستخدام Google وملف شخصي مفتوح. يمكنك إغلاقه، فابدأ بذلك."
 sidebar_label: "من HabitKit"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

@@ -5,7 +5,7 @@ description: 从其他习惯追踪器搬到 HabitForge 的分步指南，每款�
 sidebar_label: 所有指南
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

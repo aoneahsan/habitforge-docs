@@ -4,7 +4,7 @@ title: "Fabulous से HabitForge पर आना: पूरी गाइड"
 description: "Fabulous से HabitForge पर आना: यहाँ कोच नहीं है। जो दिनचर्या अब भी बिना कहे चलती है, उसे आदतें बनाएँ; AI शब्दों का मसौदा सिर्फ़ आपके कहने पर देता है।"
 sidebar_label: Fabulous से
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना

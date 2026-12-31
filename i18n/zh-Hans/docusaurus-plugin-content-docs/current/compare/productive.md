@@ -4,7 +4,7 @@ title: 从 Productive 搬到 HabitForge
 description: "从 Productive 搬到 HabitForge：模板和基于地点的提醒会留在原处。自己写下习惯，或让 AI 草拟；原来暂停的习惯在这里也可以继续暂停，历史照样保留。"
 sidebar_label: 从 Productive 搬来
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

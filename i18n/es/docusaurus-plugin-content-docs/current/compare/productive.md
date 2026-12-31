@@ -4,7 +4,7 @@ title: "Pasarte de Productive a HabitForge"
 description: "Pasarte de Productive a HabitForge: sus plantillas y sus recordatorios por lugar se quedan allá. Escribe tus hábitos o deja que la IA redacte un borrador."
 sidebar_label: Desde Productive
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge

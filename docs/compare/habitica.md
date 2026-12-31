@@ -4,7 +4,7 @@ title: Moving from Habitica to HabitForge
 description: "Moving from Habitica to HabitForge: your party, gear and quests stay behind. Which habits to bring, sorting them into build, break and maintain, and the facts."
 sidebar_label: From Habitica
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - moving to habitforge
@@ -22,7 +22,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 ## Is the game the point? {#is-the-game-the-point}
 
-Stay if the game is why it works. Nothing here replaces the avatar or the quests, and Habitica’s source is open while ours is not. Its Group Plan is also priced per group; ours is per seat.
+Stay if the game is why it works. Nothing here replaces the avatar or the quests, and Habitica’s source is open while ours is not.
 
 Come over if you have started to notice that you look after the character more than the habit. You get cue, routine and reward written on each habit, and a rope that shows how strong it is. Before you decide, read [what HabitForge does not do](./index.md#what-habitforge-does-not-do): no iOS app, no widgets, no health sync.
 

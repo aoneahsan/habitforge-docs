@@ -4,7 +4,7 @@ title: 从 Loop Habit Tracker 搬到 HabitForge
 description: "从 Loop Habit Tracker 搬到 HabitForge：不需要账户的应用换成 Google 登录。保留 CSV 文件，重新添加习惯，并把绳子与 Loop 的习惯分数作比较。"
 sidebar_label: 从 Loop Habit Tracker 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

@@ -4,7 +4,7 @@ title: HabitifyからHabitForgeへの乗り換え
 description: "HabitifyからHabitForgeへ移る手順です。ウォッチ、Mac、積み重ねたリマインダーは移せません。リマインダーは書いたきっかけに、Offモードは一時停止に置き換えます。"
 sidebar_label: Habitifyから
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

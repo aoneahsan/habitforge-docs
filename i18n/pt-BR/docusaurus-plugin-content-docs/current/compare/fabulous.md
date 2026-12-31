@@ -4,7 +4,7 @@ title: "Mudar do Fabulous para o HabitForge"
 description: "Mudar do Fabulous para o HabitForge: aqui não há coach. Transforme em hábitos a rotina que você já mantém; a IA rascunha o texto só quando você pede."
 sidebar_label: De Fabulous
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

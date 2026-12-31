@@ -4,7 +4,7 @@ title: "Habitify से HabitForge पर आना: पूरी गाइड"
 description: "Habitify से HabitForge पर आना: घड़ी, Mac और एक के बाद एक लगे रिमाइंडर वहीं रह जाते हैं। हर ऐसे रिमाइंडर को लिखा हुआ संकेत बनाएँ, और Off मोड की जगह रोकें।"
 sidebar_label: Habitify से
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना

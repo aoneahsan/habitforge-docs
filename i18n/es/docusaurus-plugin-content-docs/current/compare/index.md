@@ -5,7 +5,7 @@ description: "Guías paso a paso para pasarte a HabitForge desde otras apps de h
 sidebar_label: Todas las guías
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge

@@ -40,7 +40,7 @@ Cada envío lleva los mismos campos que la API devuelve para ese dato, ninguno m
 
 ## ¿Qué lleva una solicitud? {#what-does-a-request-carry}
 
-HabitForge sigue [Standard Webhooks](https://www.standardwebhooks.com/). Cada solicitud tiene `webhook-id` (el
+HabitForge sigue <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>. Cada solicitud tiene `webhook-id` (el
 mismo en cada reintento: úsalo para ignorar una repetición), `webhook-timestamp` (segundos desde 1970) y
 `webhook-signature` (`v1,` y un HMAC-SHA256 en base64; más de uno durante el cambio de un secreto).
 

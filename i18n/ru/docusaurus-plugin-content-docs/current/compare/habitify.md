@@ -4,7 +4,7 @@ title: "Переезд из Habitify в HabitForge"
 description: "Переезд из Habitify в HabitForge: часы, Mac и напоминания, привязанные к привычкам, останутся там. Напоминание станет сигналом, а режим Off — обычной паузой."
 sidebar_label: "Из Habitify"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - переезд в habitforge

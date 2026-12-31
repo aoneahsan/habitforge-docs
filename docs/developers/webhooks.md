@@ -40,7 +40,7 @@ Each payload carries the same fields the API returns for that record, no more. T
 
 ## What does a request carry? {#what-does-a-request-carry}
 
-HabitForge follows [Standard Webhooks](https://www.standardwebhooks.com/). Each request has `webhook-id` (the
+HabitForge follows <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>. Each request has `webhook-id` (the
 same on every retry: use it to ignore a repeat), `webhook-timestamp` (seconds since 1970) and
 `webhook-signature` (`v1,` and a base64 HMAC-SHA256; more than one during a secret rotation).
 

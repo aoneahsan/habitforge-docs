@@ -4,7 +4,7 @@ title: Productive से HabitForge पर आना
 description: "Productive से HabitForge पर आना: टेम्पलेट और जगह वाले रिमाइंडर वहीं रह जाते हैं। आदतें खुद लिखें या AI से मसौदा बनवाएँ, और रुकी हुई आदतें रुकी रखें।"
 sidebar_label: Productive से
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना

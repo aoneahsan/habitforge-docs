@@ -4,7 +4,7 @@ title: "Mudar do Habitify para o HabitForge"
 description: "Mudar do Habitify para o HabitForge: relógio, Mac e lembretes encadeados ficam para trás. Cada um deles vira um gatilho escrito, e o Off mode vira pausa."
 sidebar_label: De Habitify
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

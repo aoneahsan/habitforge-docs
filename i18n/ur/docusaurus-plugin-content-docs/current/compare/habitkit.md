@@ -4,7 +4,7 @@ title: "HabitKit سے HabitForge پر منتقل ہونا"
 description: "HabitKit سے HabitForge پر: بغیر اکاؤنٹ کی خاموش ایپ سے Google سائن اِن اور ایسی پروفائل تک جو سب کو نظر آتی ہے۔ اسے بند کیا جا سکتا ہے، اور پہلے یہی کریں۔"
 sidebar_label: "HabitKit سے"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

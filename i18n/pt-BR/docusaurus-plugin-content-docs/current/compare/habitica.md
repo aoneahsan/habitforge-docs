@@ -4,7 +4,7 @@ title: "Mudar do Habitica para o HabitForge"
 description: "Mudar do Habitica para o HabitForge: o grupo, os equipamentos e as missões ficam para trás. Que hábitos trazer, como dividi-los em três tipos e os fatos."
 sidebar_label: De Habitica
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge
@@ -22,7 +22,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 ## O jogo é o que importa? {#is-the-game-the-point}
 
-Fique se é pelo jogo que funciona. Nada aqui substitui o avatar ou as missões, e o código do Habitica é aberto, enquanto o nosso não é. O Group Plan dele também tem preço por grupo; o nosso é por lugar.
+Fique se é pelo jogo que funciona. Nada aqui substitui o avatar ou as missões, e o código do Habitica é aberto, enquanto o nosso não é.
 
 Venha se você começou a notar que cuida mais do personagem que do hábito. Você tem o gatilho, a rotina e a recompensa escritos em cada hábito, e uma corda que mostra a força dele. Antes de decidir, leia [o que o HabitForge não faz](./index.md#what-habitforge-does-not-do): sem app para iOS, sem widgets, sem sincronização com saúde.
 

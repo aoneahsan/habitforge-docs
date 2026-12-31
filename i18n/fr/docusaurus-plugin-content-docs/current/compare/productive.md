@@ -4,7 +4,7 @@ title: "Passer de Productive à HabitForge"
 description: "Passer de Productive à HabitForge : ses modèles et ses rappels de lieu restent là-bas. Écrivez vos habitudes, ou demandez un brouillon à l’IA."
 sidebar_label: "Depuis Productive"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - passer à habitforge

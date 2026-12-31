@@ -4,7 +4,7 @@ title: "Passer de Habitify à HabitForge"
 description: "Passer de Habitify à HabitForge : la montre, le Mac et les rappels empilés restent là-bas. Chaque rappel devient un déclencheur écrit, et le mode Off une pause."
 sidebar_label: "Depuis Habitify"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - passer à habitforge

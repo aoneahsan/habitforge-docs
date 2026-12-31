@@ -4,7 +4,7 @@ title: 从 HabitNow 搬到 HabitForge
 description: "从 HabitNow 搬到 HabitForge：只有习惯能搬过来，待办、日历和计时器需要另找地方。先做好备份，跳过一次性的待办，再把其余的习惯一个一个重新添加。"
 sidebar_label: 从 HabitNow 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

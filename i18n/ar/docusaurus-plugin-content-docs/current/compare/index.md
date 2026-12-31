@@ -5,7 +5,7 @@ description: "أدلة خطوة بخطوة للانتقال إلى HabitForge م
 sidebar_label: "كل الأدلة"
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

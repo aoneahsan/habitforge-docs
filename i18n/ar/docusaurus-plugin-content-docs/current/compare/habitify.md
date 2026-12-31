@@ -4,7 +4,7 @@ title: "الانتقال من Habitify إلى HabitForge"
 description: "الانتقال من Habitify إلى HabitForge: تبقى الساعة وMac والتذكيرات المرتبطة بالعادات هناك. يصبح التذكير إشارة تكتبها، ووضع Off إيقافًا مؤقتًا."
 sidebar_label: "من Habitify"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

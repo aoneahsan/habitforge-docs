@@ -4,7 +4,7 @@ title: "Переезд из HabitNow в HabitForge"
 description: "Переезд из HabitNow в HabitForge: переезжают только привычки, а делам, календарю и таймерам нужно другое место. Сделайте копию, а привычки добавьте заново."
 sidebar_label: "Из HabitNow"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - переезд в habitforge

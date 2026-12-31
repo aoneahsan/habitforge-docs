@@ -4,7 +4,7 @@ title: "De Loop Habit Tracker a HabitForge"
 description: "Pasarte de Loop Habit Tracker a HabitForge: entrar con Google reemplaza una app sin cuenta. Guarda el CSV, agrega tus hábitos y compara cuerda y puntaje."
 sidebar_label: Desde Loop Habit Tracker
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge

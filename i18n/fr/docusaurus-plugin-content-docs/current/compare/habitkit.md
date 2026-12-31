@@ -4,7 +4,7 @@ title: "Passer de HabitKit à HabitForge"
 description: "Passer de HabitKit à HabitForge : d’une application sans compte ni témoin à une connexion Google et un profil public, que vous pouvez fermer. Commencez par là."
 sidebar_label: "Depuis HabitKit"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - passer à habitforge

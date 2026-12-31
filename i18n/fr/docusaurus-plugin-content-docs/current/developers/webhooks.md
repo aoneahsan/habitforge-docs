@@ -36,7 +36,7 @@ Chaque message contient les mêmes champs que ceux que l’API renvoie pour cet 
 
 ## Que contient une requête ? {#what-does-a-request-carry}
 
-HabitForge suit [Standard Webhooks](https://www.standardwebhooks.com/). Chaque requête porte `webhook-id` (le même à chaque nouvel essai : servez-vous-en pour ignorer une répétition), `webhook-timestamp` (en secondes depuis 1970) et `webhook-signature` (`v1,` suivi d’un HMAC-SHA256 en base64 ; plusieurs pendant le remplacement d’un secret).
+HabitForge suit <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>. Chaque requête porte `webhook-id` (le même à chaque nouvel essai : servez-vous-en pour ignorer une répétition), `webhook-timestamp` (en secondes depuis 1970) et `webhook-signature` (`v1,` suivi d’un HMAC-SHA256 en base64 ; plusieurs pendant le remplacement d’un secret).
 
 Le secret de signature commence par `whsec_`. Vous pouvez le revoir selon la même [règle des dix minutes](./authentication.md#can-you-see-a-key-again) qu’une clé. Après un remplacement, les deux secrets signent pendant 24 heures.
 

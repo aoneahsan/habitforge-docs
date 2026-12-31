@@ -4,7 +4,7 @@ title: 从 Streaks 搬到 HabitForge
 description: "从 Streaks 搬到 HabitForge：在 iPhone 上你会失去小组件和 Apple 健康，改用网页应用。哪些人不应该搬，以及怎样把最多 24 项任务一一带过来。"
 sidebar_label: 从 Streaks 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

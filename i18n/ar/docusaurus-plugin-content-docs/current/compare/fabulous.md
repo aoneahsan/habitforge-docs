@@ -4,7 +4,7 @@ title: "الانتقال من Fabulous إلى HabitForge"
 description: "الانتقال من Fabulous إلى HabitForge: لا مدرّب هنا. حوّل ما تفعله دون توجيه إلى عادات، ويصوغ الذكاء الاصطناعي الكلمات حين تطلب ذلك منه فقط."
 sidebar_label: "من Fabulous"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

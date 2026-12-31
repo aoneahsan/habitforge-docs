@@ -4,7 +4,7 @@ title: "Mudar do HabitNow para o HabitForge"
 description: "Mudar do HabitNow para o HabitForge: só vêm os hábitos; tarefas, calendário e cronômetros precisam de outra casa. Faça o backup e adicione o resto de novo."
 sidebar_label: De HabitNow
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

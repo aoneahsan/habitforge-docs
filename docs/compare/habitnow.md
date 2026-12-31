@@ -4,7 +4,7 @@ title: Moving from HabitNow to HabitForge
 description: "Moving from HabitNow to HabitForge: only habits come; tasks, calendar and timers need another home. Make the backup, skip the one-off tasks, re-add the rest."
 sidebar_label: From HabitNow
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

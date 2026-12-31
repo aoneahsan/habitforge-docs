@@ -4,7 +4,7 @@ title: 从 Fabulous 搬到 HabitForge
 description: "从 Fabulous 搬到 HabitForge：这里没有教练。把那些没人提醒你也仍在做的日常步骤变成习惯；只有在你要求时，AI 才会草拟文字，保存与否由你决定。"
 sidebar_label: 从 Fabulous 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

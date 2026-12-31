@@ -4,7 +4,7 @@ title: HabitKitからHabitForgeへの乗り換え
 description: "HabitKitからHabitForgeへ移る手順です。アカウントなし、見る人なしから、Googleログインと公開プロフィールへ変わります。まず公開範囲を決めてください。"
 sidebar_label: HabitKitから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

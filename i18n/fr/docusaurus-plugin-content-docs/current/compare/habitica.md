@@ -4,7 +4,7 @@ title: "Passer de Habitica à HabitForge"
 description: "Passer de Habitica à HabitForge : groupe, équipement et quêtes restent là-bas. Quelles habitudes apporter, comment les trier en trois types, et les faits."
 sidebar_label: "Depuis Habitica"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - passer à habitforge
@@ -22,7 +22,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 ## Est-ce le jeu qui compte ? {#is-the-game-the-point}
 
-Restez si c’est grâce au jeu que ça marche. Rien ici ne remplace l’avatar ou les quêtes, et le code source de Habitica est ouvert alors que le nôtre ne l’est pas. Son Group Plan est aussi au prix du groupe ; le nôtre est au prix par place.
+Restez si c’est grâce au jeu que ça marche. Rien ici ne remplace l’avatar ou les quêtes, et le code source de Habitica est ouvert alors que le nôtre ne l’est pas.
 
 Venez si vous avez commencé à remarquer que vous vous occupez du personnage plus que de l’habitude. Vous avez le déclencheur, la routine et la récompense écrits sur chaque habitude, et une corde qui montre sa solidité. Avant de décider, lisez [ce que HabitForge ne fait pas](./index.md#what-habitforge-does-not-do) : pas d’application iOS, pas de widgets, pas de synchronisation avec la santé.
 

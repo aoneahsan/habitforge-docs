@@ -4,7 +4,7 @@ title: "Pasarte de Streaks a HabitForge"
 description: "Pasarte de Streaks a HabitForge: en un iPhone pierdes los widgets y Apple Health, y usas la app web. A quién no le conviene, y cómo traer 24 tareas."
 sidebar_label: Desde Streaks
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge

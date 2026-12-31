@@ -4,7 +4,7 @@ title: HabitNowからHabitForgeへの乗り換え
 description: "HabitNowからHabitForgeへ移る手順です。移せるのは習慣だけで、タスク、カレンダー、タイマーには別の置き場所が要ります。バックアップを作り、習慣を登録し直します。"
 sidebar_label: HabitNowから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

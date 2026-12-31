@@ -5,7 +5,7 @@ description: दूसरे आदत ट्रैकर से HabitForge प�
 sidebar_label: सारी गाइड
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना

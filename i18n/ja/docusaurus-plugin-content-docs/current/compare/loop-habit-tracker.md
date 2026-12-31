@@ -4,7 +4,7 @@ title: Loop Habit Trackerから乗り換える
 description: "Loop Habit Trackerから移る手順です。アカウント不要から、Googleログインに変わります。CSVを保管して習慣を登録し直し、ロープとスコアを比べます。"
 sidebar_label: Loop Habit Trackerから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

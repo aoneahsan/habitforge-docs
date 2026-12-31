@@ -4,7 +4,7 @@ title: "Mudar do HabitKit para o HabitForge"
 description: "Mudar do HabitKit para o HabitForge: de um app sem conta e sem plateia para um login com o Google e um perfil público, que você pode desligar logo no início."
 sidebar_label: De HabitKit
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

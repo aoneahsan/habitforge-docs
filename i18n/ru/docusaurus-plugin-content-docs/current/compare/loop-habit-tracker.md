@@ -4,7 +4,7 @@ title: "Переезд из Loop Habit Tracker в HabitForge"
 description: "Переезд из Loop Habit Tracker в HabitForge: вместо приложения без аккаунта — вход через Google. Сохраните CSV, привычки добавьте и сравните верёвку с оценкой."
 sidebar_label: "Из Loop Habit Tracker"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - переезд в habitforge

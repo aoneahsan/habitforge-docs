@@ -40,7 +40,7 @@ Cada conteúdo traz os mesmos campos que a API devolve para aquele registro, e n
 
 ## O que vem em uma requisição? {#what-does-a-request-carry}
 
-O HabitForge segue o [Standard Webhooks](https://www.standardwebhooks.com/). Cada requisição traz `webhook-id` (o
+O HabitForge segue o <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>. Cada requisição traz `webhook-id` (o
 mesmo em cada nova tentativa: use-o para ignorar uma repetição), `webhook-timestamp` (segundos desde 1970) e
 `webhook-signature` (`v1,` e um HMAC-SHA256 em base64; mais de uma durante a troca do segredo).
 

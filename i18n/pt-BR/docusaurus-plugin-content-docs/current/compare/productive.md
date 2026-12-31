@@ -4,7 +4,7 @@ title: "Mudar do Productive para o HabitForge"
 description: "Mudar do Productive para o HabitForge: modelos prontos e lembretes por local ficam para trás. Escreva os seus hábitos ou deixe a IA fazer um rascunho."
 sidebar_label: De Productive
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

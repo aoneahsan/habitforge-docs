@@ -4,7 +4,7 @@ title: FabulousからHabitForgeへの乗り換え
 description: "FabulousからHabitForgeへ移る手順です。コーチはいません。言われなくても続いている部分を習慣にします。AIが文章を下書きするのは、頼んだときだけです。"
 sidebar_label: Fabulousから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

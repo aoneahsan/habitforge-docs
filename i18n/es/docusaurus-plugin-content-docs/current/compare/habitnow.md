@@ -4,7 +4,7 @@ title: "Pasarte de HabitNow a HabitForge"
 description: "Pasarte de HabitNow a HabitForge: solo vienen los hábitos; tareas, calendario y temporizadores necesitan otro lugar. Haz la copia y agrega los demás a mano."
 sidebar_label: Desde HabitNow
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge

@@ -4,7 +4,7 @@ title: "HabitKit से HabitForge पर आना: पूरी गाइड"
 description: "HabitKit से HabitForge पर आना: बिना खाते और बिना किसी के देखे चलने वाले ऐप से Google साइन इन और सार्वजनिक प्रोफ़ाइल तक, जो बंद हो सकती है। वह पहले करें।"
 sidebar_label: HabitKit से
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना

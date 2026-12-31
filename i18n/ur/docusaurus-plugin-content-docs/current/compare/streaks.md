@@ -4,7 +4,7 @@ title: "Streaks سے HabitForge پر منتقل ہونا"
 description: "Streaks سے HabitForge پر: iPhone پر وجیٹ اور Apple Health چھوٹ جاتے ہیں اور ویب ایپ چلانی ہوتی ہے۔ کسے نہیں آنا چاہیے، اور 24 کام ساتھ کیسے لائیں۔"
 sidebar_label: "Streaks سے"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

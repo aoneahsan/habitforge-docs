@@ -4,7 +4,7 @@ title: 从 HabitKit 搬到 HabitForge
 description: "从 HabitKit 搬到 HabitForge：从没有账户、没有人看着，变成 Google 登录和一份可以关闭的公开个人资料。登录之后，请先设置可见范围，再添加习惯。"
 sidebar_label: 从 HabitKit 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

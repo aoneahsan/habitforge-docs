@@ -36,7 +36,7 @@ Webhookの対象は、自分のアカウントです。ほかの人と共有し�
 
 ## リクエストの中身 {#what-does-a-request-carry}
 
-HabitForgeは[Standard Webhooks](https://www.standardwebhooks.com/)に従います。どのリクエストにも、`webhook-id`（再送でも同じ値なので、重複を無視するために使います）、`webhook-timestamp`（1970年からの秒数）、`webhook-signature`（`v1,`とBase64のHMAC-SHA256。シークレットの切り替え中は複数）が付きます。
+HabitForgeは<a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>に従います。どのリクエストにも、`webhook-id`（再送でも同じ値なので、重複を無視するために使います）、`webhook-timestamp`（1970年からの秒数）、`webhook-signature`（`v1,`とBase64のHMAC-SHA256。シークレットの切り替え中は複数）が付きます。
 
 署名シークレットは`whsec_`で始まります。キーと同じ[10分のルール](./authentication.md#can-you-see-a-key-again)で、もう一度見ることができます。切り替えると、24時間は両方のシークレットで署名します。
 

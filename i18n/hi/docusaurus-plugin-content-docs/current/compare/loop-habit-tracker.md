@@ -4,7 +4,7 @@ title: Loop Habit Tracker से HabitForge पर आना
 description: "Loop Habit Tracker से HabitForge पर आना: बिना खाते वाले ऐप की जगह Google साइन इन। CSV सँभालें, आदतें फिर जोड़ें, और रस्सी को Loop के स्कोर से मिलाएँ।"
 sidebar_label: Loop Habit Tracker से
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना

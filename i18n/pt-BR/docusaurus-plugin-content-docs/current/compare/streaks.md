@@ -4,7 +4,7 @@ title: "Mudar do Streaks para o HabitForge"
 description: "Mudar do Streaks para o HabitForge: no iPhone você perde os widgets e o Apple Health e usa o app web. Quem não deve mudar, e como trazer as 24 tarefas."
 sidebar_label: De Streaks
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

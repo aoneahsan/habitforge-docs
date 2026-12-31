@@ -4,7 +4,7 @@ title: "Переезд из Streaks в HabitForge"
 description: "Переезд из Streaks в HabitForge: на iPhone вы потеряете виджеты и Apple Health и перейдёте в веб-приложение. Кому не стоит и как перенести до 24 задач."
 sidebar_label: "Из Streaks"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - переезд в habitforge

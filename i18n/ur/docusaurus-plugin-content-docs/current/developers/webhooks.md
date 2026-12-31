@@ -36,7 +36,7 @@ topics:
 
 ## درخواست میں کیا ہوتا ہے؟ {#what-does-a-request-carry}
 
-HabitForge، [Standard Webhooks](https://www.standardwebhooks.com/) پر چلتا ہے۔ ہر درخواست میں `webhook-id` ہوتا ہے (ہر دوبارہ کوشش پر وہی: اس سے دہرایا ہوا پیغام پہچان کر چھوڑ دیں)، `webhook-timestamp` (1970 سے اب تک کے سیکنڈ) اور `webhook-signature` (`v1,` اور base64 میں HMAC-SHA256، خفیہ کلید بدلنے کے دوران ایک سے زیادہ)۔
+HabitForge، <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a> پر چلتا ہے۔ ہر درخواست میں `webhook-id` ہوتا ہے (ہر دوبارہ کوشش پر وہی: اس سے دہرایا ہوا پیغام پہچان کر چھوڑ دیں)، `webhook-timestamp` (1970 سے اب تک کے سیکنڈ) اور `webhook-signature` (`v1,` اور base64 میں HMAC-SHA256، خفیہ کلید بدلنے کے دوران ایک سے زیادہ)۔
 
 دستخط کی خفیہ کلید `whsec_` سے شروع ہوتی ہے۔ اسے رسائی کی کلید والے ہی [دس منٹ کے اصول](./authentication.md#can-you-see-a-key-again) پر دوبارہ دیکھا جا سکتا ہے۔ بدلنے پر 24 گھنٹے تک دونوں خفیہ کلیدوں سے دستخط ہوتے ہیں۔
 

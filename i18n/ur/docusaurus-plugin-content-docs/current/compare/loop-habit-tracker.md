@@ -4,7 +4,7 @@ title: "Loop Habit Tracker سے HabitForge پر آنا"
 description: "Loop Habit Tracker سے HabitForge پر: بغیر اکاؤنٹ کی ایپ کی جگہ Google سائن اِن۔ CSV سنبھال لیں، عادتیں پھر سے شامل کریں، اور رسی کو Loop کے اسکور سے ملائیں۔"
 sidebar_label: "Loop Habit Tracker سے"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

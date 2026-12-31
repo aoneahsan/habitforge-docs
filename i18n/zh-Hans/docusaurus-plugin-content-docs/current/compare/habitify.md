@@ -4,7 +4,7 @@ title: 从 Habitify 搬到 HabitForge
 description: "从 Habitify 搬到 HabitForge：手表、Mac 和叠加提醒会留在原处。把每条叠加提醒写成提示，把 Off mode 换成暂停，再为一天选定一个提醒时间。"
 sidebar_label: 从 Habitify 搬来
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge

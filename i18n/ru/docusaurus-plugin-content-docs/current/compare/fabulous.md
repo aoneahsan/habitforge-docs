@@ -4,7 +4,7 @@ title: "Переезд из Fabulous в HabitForge"
 description: "Переезд из Fabulous в HabitForge: наставника здесь нет. Превратите в привычки то, что вы и так делаете без подсказки; ИИ набросает слова, только если попросить."
 sidebar_label: "Из Fabulous"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - переезд в habitforge

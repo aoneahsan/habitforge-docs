@@ -4,7 +4,7 @@ title: Moving from Habitify to HabitForge
 description: "Moving from Habitify to HabitForge: watch, Mac and stacked reminders stay behind. Turn each stacked reminder into a written cue and Off mode into pause."
 sidebar_label: From Habitify
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

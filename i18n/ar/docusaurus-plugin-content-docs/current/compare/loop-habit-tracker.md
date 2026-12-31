@@ -4,7 +4,7 @@ title: "الانتقال من Loop Habit Tracker إلى HabitForge"
 description: "الانتقال من Loop Habit Tracker إلى HabitForge: من تطبيق بلا حساب إلى تسجيل دخول باستخدام Google. احفظ ملف CSV، وأضف عاداتك، وقارن الحبل بالدرجة."
 sidebar_label: "من Loop Habit Tracker"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

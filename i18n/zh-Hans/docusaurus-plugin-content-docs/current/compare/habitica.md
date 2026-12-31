@@ -4,7 +4,7 @@ title: 从 Habitica 搬到 HabitForge
 description: "从 Habitica 搬到 HabitForge：队伍、装备和任务都会留在原处。该带走哪些习惯，怎样把它们分成养成、戒除和保持三类，以及两款应用各自页面上写明的事实。"
 sidebar_label: 从 Habitica 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge
@@ -22,7 +22,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 ## 游戏是重点吗？ {#is-the-game-the-point}
 
-如果正是游戏让它对你有效，请留下。这里没有什么能代替角色或任务；Habitica 是开源的，我们不是。它的小组方案按小组计价，我们的按席位计价。
+如果正是游戏让它对你有效，请留下。这里没有什么能代替角色或任务；Habitica 是开源的，我们不是。
 
 如果你开始发现自己照顾角色多过照顾习惯，那就过来。每个习惯都写有提示、惯常行为和奖赏，还有一根显示习惯有多牢固的绳子。决定之前，请先看看 [HabitForge 不做什么](./index.md#what-habitforge-does-not-do)：没有 iOS 应用，没有小组件，也没有健康数据同步。
 

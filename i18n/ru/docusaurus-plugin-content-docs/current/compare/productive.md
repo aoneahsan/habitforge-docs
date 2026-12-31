@@ -4,7 +4,7 @@ title: "Переезд из Productive в HabitForge"
 description: "Переезд из Productive в HabitForge: библиотека шаблонов и напоминания по месту останутся там. Напишите привычки сами или с черновиком ИИ, а паузы сохраните."
 sidebar_label: "Из Productive"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - переезд в habitforge

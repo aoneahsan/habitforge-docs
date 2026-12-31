@@ -36,7 +36,7 @@ Webhook 只涉及你自己的账户。共享的内容（家庭、好友、挑战
 
 ## 请求携带什么？ {#what-does-a-request-carry}
 
-HabitForge 遵循 [Standard Webhooks](https://www.standardwebhooks.com/)。每个请求都有 `webhook-id`（每次重试都相同，可用来忽略重复）、`webhook-timestamp`（自 1970 年起的秒数）和 `webhook-signature`（`v1,` 加上 base64 编码的 HMAC-SHA256；更换密钥期间会有多个）。
+HabitForge 遵循 <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>。每个请求都有 `webhook-id`（每次重试都相同，可用来忽略重复）、`webhook-timestamp`（自 1970 年起的秒数）和 `webhook-signature`（`v1,` 加上 base64 编码的 HMAC-SHA256；更换密钥期间会有多个）。
 
 签名密钥以 `whsec_` 开头。你可以按照与访问密钥相同的[十分钟规则](./authentication.md#can-you-see-a-key-again)再次查看它。更换密钥后的 24 小时内，会同时用两个密钥签名。
 

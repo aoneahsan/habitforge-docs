@@ -4,7 +4,7 @@ title: "Productive سے HabitForge پر منتقل ہونا"
 description: "Productive سے HabitForge پر: ٹیمپلیٹ اور جگہ والی یاد دہانیاں وہیں رہ جاتی ہیں۔ اپنی عادت خود لکھیں یا AI سے مسودہ بنوائیں، اور رکی ہوئی عادت رکی رہنے دیں۔"
 sidebar_label: "Productive سے"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

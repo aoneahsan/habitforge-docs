@@ -4,7 +4,7 @@ title: "الانتقال من Productive إلى HabitForge"
 description: "الانتقال من Productive إلى HabitForge: تبقى مكتبة العادات الجاهزة والتذكيرات المرتبطة بالمكان هناك. اكتب عاداتك بنفسك أو بمسودة ذكاء اصطناعي."
 sidebar_label: "من Productive"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

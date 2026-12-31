@@ -4,7 +4,7 @@ title: "HabitNow سے HabitForge پر منتقل ہونا"
 description: "HabitNow سے HabitForge پر: صرف عادتیں آتی ہیں، کاموں، کیلنڈر اور ٹائمر کو کوئی اور جگہ چاہیے۔ بیک اپ بنائیں، ایک بار کے کام چھوڑیں، باقی پھر سے شامل کریں۔"
 sidebar_label: "HabitNow سے"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

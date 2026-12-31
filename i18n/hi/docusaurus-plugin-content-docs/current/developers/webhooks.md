@@ -40,7 +40,7 @@ topics:
 
 ## अनुरोध में क्या होता है? {#what-does-a-request-carry}
 
-HabitForge [Standard Webhooks](https://www.standardwebhooks.com/) पर चलता है। हर अनुरोध में `webhook-id` होता है (हर
+HabitForge <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a> पर चलता है। हर अनुरोध में `webhook-id` होता है (हर
 दोबारा कोशिश में वही: दोहराए संदेश को छोड़ने के लिए इसे इस्तेमाल करें), `webhook-timestamp` (1970 से गिने सेकंड) और
 `webhook-signature` (`v1,` और base64 में HMAC-SHA256; सीक्रेट बदलते समय एक से ज़्यादा)।
 

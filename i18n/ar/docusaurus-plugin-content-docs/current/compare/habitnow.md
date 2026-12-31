@@ -4,7 +4,7 @@ title: "الانتقال من HabitNow إلى HabitForge"
 description: "الانتقال من HabitNow إلى HabitForge: العادات وحدها تنتقل، وتحتاج المهام والتقويم والمؤقتات إلى مكان آخر. خذ نسخة احتياطية ثم أضف عاداتك من جديد."
 sidebar_label: "من HabitNow"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

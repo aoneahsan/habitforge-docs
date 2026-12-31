@@ -896,9 +896,9 @@
         },
         {
           "plan": "Premium",
-          "amount": 4.17,
+          "amount": 49.99,
           "currency": "USD",
-          "period": "month",
+          "period": "year",
           "note": "Habitify Pro Yearly is $49.99 on the App Store (US), about $4.17 a month; Monthly is $8.99. Its own pricing page fills prices in by visitor region",
           "source": "https://apps.apple.com/us/app/habitify-habit-tracker/id1111447047",
           "checkedOn": "2026-12-31"

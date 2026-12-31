@@ -4,7 +4,7 @@ title: "Переезд из HabitKit в HabitForge"
 description: "Переезд из HabitKit в HabitForge: вместо приложения без аккаунта и зрителей — вход через Google и открытый профиль. Его можно закрыть, с этого и начните."
 sidebar_label: "Из HabitKit"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - переезд в habitforge

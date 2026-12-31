@@ -4,7 +4,7 @@ title: Moving from Streaks to HabitForge
 description: "Moving from Streaks to HabitForge: on an iPhone you lose the widgets and Apple Health and use the web app. Who should not move, and how to bring 24 tasks over."
 sidebar_label: From Streaks
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - moving to habitforge

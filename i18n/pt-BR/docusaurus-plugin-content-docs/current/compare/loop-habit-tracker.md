@@ -4,7 +4,7 @@ title: "Mudar do Loop Habit Tracker para o HabitForge"
 description: "Mudar do Loop Habit Tracker para o HabitForge: o login com o Google substitui um app sem conta. Guarde o CSV, adicione os hábitos e compare a corda."
 sidebar_label: De Loop Habit Tracker
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

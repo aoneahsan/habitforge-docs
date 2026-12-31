@@ -4,7 +4,7 @@ title: ProductiveからHabitForgeへの乗り換え
 description: "ProductiveからHabitForgeへ移る手順です。習慣のテンプレートと場所のリマインダーは移せません。自分で書くかAIに下書きを頼み、休んでいる習慣は一時停止にします。"
 sidebar_label: Productiveから
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

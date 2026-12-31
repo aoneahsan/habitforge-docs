@@ -4,7 +4,7 @@ title: "Pasarte de HabitKit a HabitForge"
 description: "Pasarte de HabitKit a HabitForge: de no tener cuenta ni público a entrar con Google y un perfil público que puedes apagar. Haz eso antes que nada."
 sidebar_label: Desde HabitKit
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge

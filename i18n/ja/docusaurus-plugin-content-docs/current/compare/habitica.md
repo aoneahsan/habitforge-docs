@@ -4,7 +4,7 @@ title: HabiticaからHabitForgeへの乗り換え
 description: "HabiticaからHabitForgeへ移る手順です。パーティー、装備、クエストは移せません。どの習慣を連れていくか、「身につける」「やめる」「続ける」への分け方を説明します。"
 sidebar_label: Habiticaから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え
@@ -22,7 +22,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 
 ## ゲームが目的かどうか {#is-the-game-the-point}
 
-ゲームだから続いているなら、そのままお使いください。アバターやクエストの代わりになるものはなく、Habiticaのソースは公開されていますが、私たちのソースは公開していません。Habiticaのグループプランはグループ単位の料金で、HabitForgeは1席単位です。
+ゲームだから続いているなら、そのままお使いください。アバターやクエストの代わりになるものはなく、Habiticaのソースは公開されていますが、私たちのソースは公開していません。
 
 習慣よりもキャラクターの世話をしていると気づき始めたなら、移る時期かもしれません。習慣ごとに、きっかけ、ルーティン、ごほうびを書くことができ、どれだけ強いかをロープが示します。決める前に[HabitForgeにないもの](./index.md#what-habitforge-does-not-do)をお読みください。iOSアプリ、ウィジェット、健康データとの同期はありません。
 

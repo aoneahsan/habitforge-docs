@@ -4,7 +4,7 @@ title: "Pasarte de Habitify a HabitForge"
 description: "Pasarte de Habitify a HabitForge: el reloj, la Mac y los recordatorios encadenados se quedan allá. Vuelve cada recordatorio una señal, y Off mode, una pausa."
 sidebar_label: Desde Habitify
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge

@@ -5,7 +5,7 @@ description: "عادتوں کی دوسری ایپس سے HabitForge پر آنے 
 sidebar_label: "سب رہنما"
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

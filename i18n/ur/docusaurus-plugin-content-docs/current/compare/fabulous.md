@@ -4,7 +4,7 @@ title: "Fabulous سے HabitForge پر منتقل ہونا"
 description: "Fabulous سے HabitForge پر: یہاں کوئی کوچ نہیں۔ معمول کا جو حصہ بن کہے نبھ رہا ہے اسے عادت بنا لیں۔ AI الفاظ کا مسودہ صرف آپ کے کہنے پر بناتا ہے۔"
 sidebar_label: "Fabulous سے"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

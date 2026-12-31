@@ -5,7 +5,7 @@ description: ほかの習慣トラッカーからHabitForgeへ移る手順を、
 sidebar_label: すべてのガイド
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え

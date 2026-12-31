@@ -36,7 +36,7 @@ topics:
 
 ## ما الذي يحمله الطلب؟ {#what-does-a-request-carry}
 
-يتبع HabitForge معيار [Standard Webhooks](https://www.standardwebhooks.com/). في كل طلب `webhook-id` (واحد في كل المحاولات، فاستبعد به الطلب المكرر)، و`webhook-timestamp` (الثواني منذ 1970)، و`webhook-signature` (وهو `v1,` ثم HMAC-SHA256 بترميز base64، ويكون أكثر من واحد أثناء تغيير السر).
+يتبع HabitForge معيار <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>. في كل طلب `webhook-id` (واحد في كل المحاولات، فاستبعد به الطلب المكرر)، و`webhook-timestamp` (الثواني منذ 1970)، و`webhook-signature` (وهو `v1,` ثم HMAC-SHA256 بترميز base64، ويكون أكثر من واحد أثناء تغيير السر).
 
 يبدأ سر التوقيع بـ `whsec_`. ويمكنك رؤيته مرة أخرى وفق [قاعدة الدقائق العشر](./authentication.md#can-you-see-a-key-again) نفسها التي للمفتاح. وبعد تغيير السر تُوقَّع الطلبات بالسرّين معًا مدة 24 ساعة.
 

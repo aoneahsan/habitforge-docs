@@ -4,7 +4,7 @@ title: "الانتقال من Streaks إلى HabitForge"
 description: "الانتقال من Streaks إلى HabitForge: على iPhone تخسر الأدوات وApple Health وتستخدم تطبيق الويب. لمن لا يناسبه الانتقال، وكيف تنقل حتى 24 مهمة."
 sidebar_label: "من Streaks"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge

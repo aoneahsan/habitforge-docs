@@ -4,7 +4,7 @@ title: "Habitify سے HabitForge پر منتقل ہونا"
 description: "Habitify سے HabitForge پر: گھڑی، Mac اور ایک دوسرے سے جڑی یاد دہانیاں وہیں رہ جاتی ہیں۔ جڑی یاد دہانی کو لکھا ہوا اشارہ بنائیں، اور Off موڈ کی جگہ عادت روکیں۔"
 sidebar_label: "Habitify سے"
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge پر منتقل ہونا

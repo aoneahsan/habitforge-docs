@@ -5,7 +5,7 @@ description: "Des guides pas à pas pour passer d’un autre suivi d’habitudes
 sidebar_label: "Tous les guides"
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - passer à habitforge

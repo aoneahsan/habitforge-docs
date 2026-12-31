@@ -5,7 +5,7 @@ description: "Guias passo a passo para mudar de outros apps de hábitos para o H
 sidebar_label: Todos os guias
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge

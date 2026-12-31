@@ -36,7 +36,7 @@ topics:
 
 ## Что передаётся в запросе? {#what-does-a-request-carry}
 
-HabitForge следует [Standard Webhooks](https://www.standardwebhooks.com/). В каждом запросе есть `webhook-id` (одинаковый при всех повторах: по нему отбрасывайте повторный запрос), `webhook-timestamp` (секунды с 1970 года) и `webhook-signature` (`v1,` и HMAC-SHA256 в base64; во время смены секрета их больше одного).
+HabitForge следует <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>. В каждом запросе есть `webhook-id` (одинаковый при всех повторах: по нему отбрасывайте повторный запрос), `webhook-timestamp` (секунды с 1970 года) и `webhook-signature` (`v1,` и HMAC-SHA256 в base64; во время смены секрета их больше одного).
 
 Секрет для подписи начинается с `whsec_`. Увидеть его снова можно по тому же [правилу десяти минут](./authentication.md#can-you-see-a-key-again), что и ключ. После смены секрета запросы ещё 24 часа подписываются обоими.
 

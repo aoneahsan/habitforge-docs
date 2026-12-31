@@ -98,8 +98,8 @@ export function docsFeedItems(allContent: AllContent): FeedItem[] {
         return [{
           title: doc.title,
           description: doc.description,
-          // A doc with `slug: /` gets the permalink `/docs/`, which 404s on this host (trailingSlash: false serves
-          // `/docs`). Use the address the page is really served at, as sitemap.xml does.
+          // Kept without its closing slash, because the item's `guid` is this address and a reader would show every
+          // item again if it changed. The `link` gets the slash the page is served with (`trailingSlash: true`).
           permalink: doc.permalink.length > 1 ? doc.permalink.replace(/\/+$/, '') : doc.permalink,
           updatedAt,
         }];
@@ -164,7 +164,7 @@ function renderFeed(
       const permalink = new URL(item.permalink, site.siteUrl).toString();
       return `    <item>
       <title>${xml(item.title)}</title>
-      <link>${xml(permalink)}</link>
+      <link>${xml(permalink.replace(/\/*$/, '/'))}</link>
       <guid isPermaLink="true">${xml(permalink)}</guid>
       <pubDate>${item.updatedAt.toUTCString()}</pubDate>
       <description><![CDATA[${cdata(item.description)}]]></description>

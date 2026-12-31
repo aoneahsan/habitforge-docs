@@ -4,7 +4,7 @@ title: "Passer de Fabulous à HabitForge"
 description: "Passer de Fabulous à HabitForge : pas de coach ici. Faites des habitudes de la routine que vous tenez déjà ; l’IA ne propose des mots que si vous le demandez."
 sidebar_label: "Depuis Fabulous"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - passer à habitforge

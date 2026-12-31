@@ -4,7 +4,7 @@ title: "HabitNow से HabitForge पर आना: पूरी गाइड"
 description: "HabitNow से HabitForge पर आना: सिर्फ़ आदतें आती हैं; काम, कैलेंडर और टाइमर को दूसरी जगह चाहिए। बैकअप लें, एक बार वाले काम छोड़ें, बाकी फिर जोड़ें।"
 sidebar_label: HabitNow से
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना
