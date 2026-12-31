@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/zh-Hans/</link>
     <description><![CDATA[一款习惯追踪器，把你的坚持画成一根看着它变粗的绳子，身边还有其他人在编自己的那一根。]]></description>
     <language>zh-Hans</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>按天编号的习惯模板</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[按编号的日子跟随一门课程或日常安排。选择模板，说明你在第几天，勾选每天要做的内容，也可以把自己的模板提交给我们。已完成的日子和勾选都会保留在你的账户中。]]></description>
+    </item>
     <item>
       <title>HabitForge 更新日志，最新的在前</title>
       <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[HabitForge 的新内容，最新的在前：按编号日子跟随课程的模板、AI 草稿和 Speak、银行卡付款、页面导览，以及在这些之前的全新重建和早期版本的历史。]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[编辑习惯的内容，离开期间将它暂停，或永久删除它。暂停会保留历史和积分，恢复后连续天数从零重新开始；删除则会永久移除习惯和它的全部记录，无法撤销。]]></description>
-    </item>
-    <item>
-      <title>按天编号的习惯模板</title>
-      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[按编号的日子跟随一门课程或日常安排。选择模板，说明你在第几天，勾选每天要做的内容，也可以把自己的模板提交给我们。已完成的日子和勾选都会保留在你的账户中。]]></description>
     </item>
     <item>
       <title>HabitForge 的隐私与条款摘要</title>

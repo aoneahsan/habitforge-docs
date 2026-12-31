@@ -2508,6 +2508,8 @@ If the connection drops while the page is open, ticks and finished days are kept
 
 For a course, a book or a routine that is not on the list, open Templates and press Send a template .
 
+Put your course here explains the whole of it for somebody deciding: what we ask for, how we read it, what happens next and what stays yours. It has an email button too, for asking without an account.
+
 Type the days, one line each, with ; between two things on the same day. A colon puts one thing under another. Pasting from a spreadsheet works: each row becomes a day.
 
 ```
@@ -2530,6 +2532,8 @@ We read every template before it goes on the list. The bell tells you what we de
 
 A template's page shows its name, who wrote it, how many days it has and the topics it covers. The full list of days opens when you start, because it belongs to whoever wrote it. If that is you and you want the page corrected or taken down, write to us from the page itself.
 
+The course page also shows what the timetable is like, all 180 days as one picture, and what its author can ask us to change.
+
 ## Where to next
 
 - Check-ins and streaks : what one day counts as.
@@ -2539,7 +2543,7 @@ A template's page shows its name, who wrote it, how many days it has and the top
 - Privacy and terms : what is stored, and what deleting your account removes.
 
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -2568,6 +2572,12 @@ How to get help with HabitForge: the in-app contact form, email the author, or o
 Source: https://habitforge-docs.aoneahsan.com/docs/reference/changelog/
 
 What is new in HabitForge, latest first. These notes mirror the app's release notes, so what you read here matches what shipped.
+
+## Web — 2026-12-31 — The Arabic course has a full page, and there is a page on offering yours
+
+Arabic Language: The Complete Course now says what is good about the course: one new lesson a day and never two, four kinds of practice for each, and all 180 days in one picture. It ends with what its author can ask us to change.
+
+Put your course here is new. It explains how a course, a book or a routine gets on the list, and what stays with the person who made it.
 
 ## Web — 2026-12-23 — Undo works while the Speak sheet is open
 
@@ -2770,7 +2780,7 @@ step before the public track. The web app installs to your home screen in the me
 - Get started — try the latest release.
 
 Edit this page
-Last updated on Dec 23, 2026
+Last updated on Dec 31, 2026
 
 ---
 

@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/es/</link>
     <description><![CDATA[Una app de hábitos que dibuja tu constancia como una cuerda que ves engrosarse, con otras personas que hacen la suya a tu lado.]]></description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/es/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Plantillas de hábitos con días numerados</title>
+      <link>https://habitforge-docs.aoneahsan.com/es/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/es/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Sigue un curso o una rutina por sus días numerados. Elige una plantilla, di en qué día vas, marca lo que pide cada día o envíanos una plantilla tuya.]]></description>
+    </item>
     <item>
       <title>Registro de cambios de HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/es/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/es/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Lo nuevo en HabitForge, lo más reciente primero: plantillas con días numerados, borradores con IA y Speak, pagos con tarjeta, y la reconstrucción de la app.]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/es/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Edita los detalles de un hábito, páusalo mientras no estás o elimínalo para siempre. Pausar conserva tu historial; eliminar quita el hábito de forma permanente.]]></description>
-    </item>
-    <item>
-      <title>Plantillas de hábitos con días numerados</title>
-      <link>https://habitforge-docs.aoneahsan.com/es/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/es/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Sigue un curso o una rutina por sus días numerados. Elige una plantilla, di en qué día vas, marca lo que pide cada día o envíanos una plantilla tuya.]]></description>
     </item>
     <item>
       <title>Privacidad y términos de HabitForge</title>

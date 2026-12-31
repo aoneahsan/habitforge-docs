@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/pt-BR/</link>
     <description><![CDATA[Um app de hábitos que desenha a sua constância como uma corda que você vê engrossar, com outras pessoas fazendo a delas ao seu lado.]]></description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/pt-BR/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modelos de hábito com dias numerados</title>
+      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Siga um curso ou uma rotina pelos dias numerados. Escolha um modelo, diga em que dia está, marque o que cada dia pede ou envie um modelo seu para a lista.]]></description>
+    </item>
     <item>
       <title>Registro de mudanças do HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Novidades do HabitForge, da mais recente para a mais antiga: modelos com dias numerados, rascunhos de IA e Speak, pagamento com cartão e o que veio antes disso.]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Edite os detalhes de um hábito, pause enquanto estiver fora ou exclua de vez. Pausar mantém o seu histórico; excluir remove o hábito de forma permanente.]]></description>
-    </item>
-    <item>
-      <title>Modelos de hábito com dias numerados</title>
-      <link>https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/pt-BR/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Siga um curso ou uma rotina pelos dias numerados. Escolha um modelo, diga em que dia está, marque o que cada dia pede ou envie um modelo seu para a lista.]]></description>
     </item>
     <item>
       <title>Privacidade e termos do HabitForge</title>

@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/fr/</link>
     <description><![CDATA[Un suivi d’habitudes qui dessine votre régularité comme une corde que vous voyez s’épaissir, avec d’autres personnes qui construisent la leur à côté de vous.]]></description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/fr/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modèles d’habitude avec des jours numérotés</title>
+      <link>https://habitforge-docs.aoneahsan.com/fr/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Suivez un cours ou une routine par ses jours numérotés. Choisissez un modèle, dites à quel jour vous en êtes, cochez ce qu’il demande, ou envoyez le vôtre.]]></description>
+    </item>
     <item>
       <title>Journal des modifications de HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/fr/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Les nouveautés de HabitForge, de la plus récente à la plus ancienne : modèles à jours numérotés, brouillons de l’IA et Speak, paiement par carte, et avant.]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Modifiez les détails d’une habitude, mettez-la en pause pendant une absence ou supprimez-la pour de bon. La pause garde l’historique, la suppression l’efface.]]></description>
-    </item>
-    <item>
-      <title>Modèles d’habitude avec des jours numérotés</title>
-      <link>https://habitforge-docs.aoneahsan.com/fr/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Suivez un cours ou une routine par ses jours numérotés. Choisissez un modèle, dites à quel jour vous en êtes, cochez ce qu’il demande, ou envoyez le vôtre.]]></description>
     </item>
     <item>
       <title>Confidentialité et conditions, en résumé</title>

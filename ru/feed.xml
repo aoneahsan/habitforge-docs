@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/ru/</link>
     <description><![CDATA[Трекер привычек, который рисует ваше постоянство верёвкой: она толстеет у вас на глазах, а рядом другие люди вьют свои.]]></description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ru/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Шаблоны привычек с пронумерованными днями</title>
+      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Идите по курсу или распорядку по пронумерованным дням. Выберите шаблон, укажите, какой у вас день, отмечайте его пункты или пришлите нам свой собственный.]]></description>
+    </item>
     <item>
       <title>Журнал изменений трекера HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/ru/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Что нового в HabitForge, сначала свежее: шаблоны для курсов с пронумерованными днями, черновики ИИ и Speak, оплата картой, пересборка и то, что было раньше.]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Измените привычку, приостановите её на время отъезда или удалите насовсем. Пауза сохраняет историю, а удаление убирает привычку без возможности вернуть.]]></description>
-    </item>
-    <item>
-      <title>Шаблоны привычек с пронумерованными днями</title>
-      <link>https://habitforge-docs.aoneahsan.com/ru/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ru/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Идите по курсу или распорядку по пронумерованным дням. Выберите шаблон, укажите, какой у вас день, отмечайте его пункты или пришлите нам свой собственный.]]></description>
     </item>
     <item>
       <title>Приватность и условия HabitForge</title>

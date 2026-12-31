@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/ur/</link>
     <description><![CDATA[عادتوں کی ایسی ایپ جو آپ کی باقاعدگی کو رسی بنا کر دکھاتی ہے، جو آپ کے سامنے موٹی ہوتی ہے، اور ساتھ دوسرے لوگ اپنی اپنی بنا رہے ہوتے ہیں۔]]></description>
     <language>ur</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ur/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ٹیمپلیٹ: نمبر والے دنوں پر چلنے والی عادت</title>
+      <link>https://habitforge-docs.aoneahsan.com/ur/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[کورس یا معمول اس کے نمبر والے دنوں سے کریں۔ ٹیمپلیٹ چنیں، بتائیں کہ آپ کا کون سا دن ہے، ہر دن کی چیزوں پر نشان لگائیں، یا اپنا ٹیمپلیٹ ہمیں بھیجیں۔]]></description>
+    </item>
     <item>
       <title>HabitForge میں کیا بدلا، نیا پہلے</title>
       <link>https://habitforge-docs.aoneahsan.com/ur/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[HabitForge میں نیا کیا ہے، تازہ سب سے پہلے: نمبر والے دنوں کے ٹیمپلیٹ، AI کے مسودے اور Speak، کارڈ سے ادائیگی، اور ان سے پہلے کی نئی تعمیر اور تاریخ۔]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[عادت کی تفصیل بدلیں، کچھ دن کا ناغہ ہو تو اسے روک دیں، یا ہمیشہ کے لیے حذف کریں۔ روکنے سے آپ کی تاریخ رہتی ہے، حذف کرنے سے عادت ہمیشہ کے لیے جاتی ہے۔]]></description>
-    </item>
-    <item>
-      <title>ٹیمپلیٹ: نمبر والے دنوں پر چلنے والی عادت</title>
-      <link>https://habitforge-docs.aoneahsan.com/ur/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[کورس یا معمول اس کے نمبر والے دنوں سے کریں۔ ٹیمپلیٹ چنیں، بتائیں کہ آپ کا کون سا دن ہے، ہر دن کی چیزوں پر نشان لگائیں، یا اپنا ٹیمپلیٹ ہمیں بھیجیں۔]]></description>
     </item>
     <item>
       <title>HabitForge کی رازداری اور شرائط کا خلاصہ</title>

@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/hi/</link>
     <description><![CDATA[आदत ट्रैकर जो आपकी निरंतरता को मोटी होती रस्सी की तरह दिखाता है, और जहाँ दूसरे लोग पास ही अपनी रस्सी बना रहे हैं।]]></description>
     <language>hi</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/hi/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>गिने हुए दिनों वाले आदत के टेम्पलेट</title>
+      <link>https://habitforge-docs.aoneahsan.com/hi/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[किसी कोर्स या दिनचर्या पर उसके गिने हुए दिनों से चलें। टेम्पलेट चुनें, बताएँ कि आप किस दिन पर हैं, हर दिन के काम पर निशान लगाएँ, या अपना टेम्पलेट हमें भेजें।]]></description>
+    </item>
     <item>
       <title>HabitForge में बदलावों की सूची, नया पहले</title>
       <link>https://habitforge-docs.aoneahsan.com/hi/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[HabitForge में नया क्या है, नया पहले: गिने हुए दिनों वाले कोर्स के टेम्पलेट, AI के मसौदे और Speak, कार्ड से भुगतान, और उनसे पहले का नया निर्माण और इतिहास।]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[आदत की जानकारी एडिट करें, बाहर रहने पर उसे रोकें, या हमेशा के लिए मिटा दें। रोकने से इतिहास बना रहता है; मिटाने से आदत हमेशा के लिए हट जाती है।]]></description>
-    </item>
-    <item>
-      <title>गिने हुए दिनों वाले आदत के टेम्पलेट</title>
-      <link>https://habitforge-docs.aoneahsan.com/hi/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[किसी कोर्स या दिनचर्या पर उसके गिने हुए दिनों से चलें। टेम्पलेट चुनें, बताएँ कि आप किस दिन पर हैं, हर दिन के काम पर निशान लगाएँ, या अपना टेम्पलेट हमें भेजें।]]></description>
     </item>
     <item>
       <title>HabitForge की गोपनीयता और शर्तें</title>

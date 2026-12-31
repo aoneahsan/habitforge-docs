@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/ar/</link>
     <description><![CDATA[تطبيق لتتبّع العادات يرسم التزامك حبلًا تراه يغلظ، ومعك آخرون يفتلون حبالهم بجانبك.]]></description>
     <language>ar</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>قوالب العادات بأيام مرقّمة</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[اتبع دورة أو برنامجًا بأيامه المرقّمة. اختر قالبًا، وحدد اليوم الذي أنت فيه، وأنجز ما في كل يوم، أو أرسل إلينا قالبًا كتبته أنت لنقرأه وننشره.]]></description>
+    </item>
     <item>
       <title>سجل التغييرات في HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[ما الجديد في HabitForge، الأحدث أولًا: قوالب للدورات بأيامها المرقّمة، ومسودات الذكاء الاصطناعي وSpeak، والدفع بالبطاقة، وإعادة البناء، وما سبقها.]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[عدّل تفاصيل عادة، أو أوقفها مؤقتًا في غيابك، أو احذفها نهائيًا. الإيقاف المؤقت يحفظ سجلك، والحذف يزيل العادة وسجلها إلى الأبد ولا رجعة فيه.]]></description>
-    </item>
-    <item>
-      <title>قوالب العادات بأيام مرقّمة</title>
-      <link>https://habitforge-docs.aoneahsan.com/ar/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[اتبع دورة أو برنامجًا بأيامه المرقّمة. اختر قالبًا، وحدد اليوم الذي أنت فيه، وأنجز ما في كل يوم، أو أرسل إلينا قالبًا كتبته أنت لنقرأه وننشره.]]></description>
     </item>
     <item>
       <title>الخصوصية والشروط في HabitForge</title>

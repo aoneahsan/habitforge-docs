@@ -5,13 +5,20 @@
     <link>https://habitforge-docs.aoneahsan.com/ja/</link>
     <description><![CDATA[続ける力を、太くなっていくロープとして描く習慣トラッカー。隣では、ほかの人も自分のロープを育てています。]]></description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ja/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>番号付きの日がある習慣テンプレート</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[コースやルーティンを、番号付きの日に沿って進めます。テンプレートを選び、今が何日目かを伝え、その日の分にチェックを付けます。自分のものを送ることもできます。]]></description>
+    </item>
     <item>
       <title>HabitForgeの変更履歴（新しい順）</title>
       <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[HabitForgeの変更を新しい順に載せています。番号付きの日があるテンプレート、AIの下書きとSpeak、カードでの支払い、その前の作り直しとそれまでの歩み。]]></description>
     </item>
     <item>
@@ -160,13 +167,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/manage</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[習慣の内容を編集する、離れている間は一時停止する、完全に削除する、の3つを説明します。一時停止なら履歴は残り、削除すると習慣は元に戻せません。]]></description>
-    </item>
-    <item>
-      <title>番号付きの日がある習慣テンプレート</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[コースやルーティンを、番号付きの日に沿って進めます。テンプレートを選び、今が何日目かを伝え、その日の分にチェックを付けます。自分のものを送ることもできます。]]></description>
     </item>
     <item>
       <title>HabitForgeのプライバシーと規約の要点</title>
