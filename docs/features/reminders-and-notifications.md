@@ -1,11 +1,11 @@
 ---
 id: reminders-and-notifications
 title: Reminders and notifications
-description: 'An in-app bell tells you what happened while you were away, and your own device raises the reminders: one a day, and one per habit on the days it is due.'
+description: 'An in-app bell says what happened while you were away, and your own device raises the reminders: one a day, and one or more for a habit on the days it is due.'
 sidebar_label: Reminders and notifications
 sidebar_position: 5
 last_update:
-  date: 2026-09-01
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - notifications
@@ -55,7 +55,7 @@ weekdays only for a weekday one, and just the days you picked for anything else.
   has stopped counting would be worse than silence.
 - **The same switch governs it.** Turning *Daily reminders* off in Settings turns every per-habit reminder off
   too — there is no second place to look.
-- **One nudge a day at most, per habit**, and turning any of them off never affects your streak.
+- **One nudge at each time you set.** **Add another time** gives a habit a second or a third, and turning any of them off never affects your streak.
 
 ## Email {#email}
 

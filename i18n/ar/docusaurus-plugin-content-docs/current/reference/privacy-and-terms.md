@@ -5,7 +5,7 @@ description: "أين تقرأ سياسة الخصوصية وشروط HabitForge�
 sidebar_label: "الخصوصية والشروط"
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الخصوصية
@@ -38,7 +38,7 @@ keywords:
 
 ## التصدير والحذف {#export-and-deletion}
 
-- **صدّر** بياناتك من الإعدادات.
+- **صدّر** بياناتك من الإعدادات: كل شيء في ملف واحد، أو [إنجازاتك المسجَّلة في جدول بيانات](../habits/manage.md#save-your-check-ins-as-a-spreadsheet).
 - **احذف حسابك** من الإعدادات أو من [صفحة حذف الحساب](https://habitforge.aoneahsan.com/delete-account). يزيل الحذف عاداتك وتسجيلاتك ومنشوراتك في المجتمع وملفك الشخصي. والقالب الذي أرسلته ونشرناه يبقى دون اسمك. ولا يمكن التراجع عن الحذف.
 
 ## إلى أين بعد ذلك {#where-to-next}

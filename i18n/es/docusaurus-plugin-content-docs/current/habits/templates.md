@@ -31,6 +31,14 @@ La primera es [Arabic Language: The Complete Course](https://habitforge.aoneahsa
 
 Cuenta como un hábito de tu plan. Páusala, cámbiale el nombre o [elimínala](./manage.md) como cualquier otro.
 
+## En un hábito que ya tienes {#on-a-habit-you-have}
+
+Una plantilla puede ponerse en un hábito que ya sigues. Abre el hábito y presiona **Elegir una plantilla**. Antes de cambiar nada, la página dice qué cambia y qué se queda: el nombre, el ciclo, el horario, el recordatorio, todos los registros y la racha se quedan.
+
+- **Cambiarla** deja apartada la actual en el día al que habías llegado.
+- **Quitarla** saca los días numerados y deja el hábito como estaba.
+- **Retomarla** te deja elegir: seguir desde el día en que la dejaste o empezar otra vez.
+
 ## Síguela día por día {#follow-it-day-by-day}
 
 Hoy muestra el día en que vas debajo del nombre del hábito. Ábrelo para ver todo lo que pide ese día.

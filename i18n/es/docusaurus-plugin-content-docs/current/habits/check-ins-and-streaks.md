@@ -1,11 +1,11 @@
 ---
 id: check-ins-and-streaks
 title: "Registros y rachas en HabitForge"
-description: "Un registro le dice a HabitForge que hoy hiciste un hábito. Los registros seguidos forman una racha y dan puntos, y tu racha más larga se conserva siempre."
+description: "Un registro le dice a HabitForge que hiciste un hábito. Cómo se cuentan las rachas, cómo corregir ayer u omitir un día, y por qué se conserva la más larga."
 sidebar_label: Registros y rachas
 sidebar_position: 2
 last_update:
-  date: 2026-09-01
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - hábitos
@@ -28,7 +28,19 @@ keywords:
 3. La racha del hábito sube, se suman los puntos y la [cuerda](./rope-strength.md) se hace un poco más fuerte.
 4. Si fallas un día que tocaba, la racha vuelve a cero y la cuerda empieza a deshilacharse.
 
-Las rachas cuentan días seguidos de los que marca el horario, así que un hábito de entre semana no se corta por saltarte un fin de semana que no tocaba.
+Las rachas cuentan días seguidos de los que marca el horario, así que un hábito de entre semana no se corta por saltarte un fin de semana que no tocaba. En un hábito de cierto número de días por semana cuenta cualquier día, y la racha solo se corta cuando a una semana le faltan días.
+
+## Corrige un día, u omítelo {#correct-a-day-or-skip-one}
+
+Abre un hábito para ver su mes y presiona un día. Hoy y los dos días anteriores todavía se pueden cambiar; después, el día queda cerrado.
+
+- **Cumplido** o **No cumplido**, para un registro que olvidaste o uno que marcaste por error. Cuando ayer quedó sin marcar, Hoy te lo dice y te lo abre.
+- **Omitido**, para un viaje, una enfermedad o un gimnasio cerrado. Un día omitido no suma nada a la racha ni la corta.
+- **Una nota** de hasta 200 caracteres. Nadie más la ve.
+
+## Hábitos que cuentas o mides {#habits-you-count-or-measure}
+
+Un hábito puede tener una meta del día, como 8 vasos o 20 páginas. Escribe la cantidad en su página y cámbiala conforme avanza el día. El día queda cumplido cuando llegas a la meta.
 
 ## Tu racha más larga se conserva {#your-longest-streak-is-kept}
 
@@ -52,5 +64,6 @@ Los registros dan puntos que se acumulan entre todos tus hábitos. Los puntos su
 
 - [Fuerza de la cuerda](./rope-strength.md): la imagen detrás de la racha.
 - [Niveles y puntos](./levels-and-points.md): cómo los puntos se vuelven un nivel.
+- [Administrar hábitos](./manage.md): qué más hay en la página de un hábito.
 - [Logros](../features/achievements.md): las cuatro duraciones de racha que desbloquean uno, de 7 días a 365.
 - [Estadísticas](../features/analytics.md): tu semana de un vistazo.

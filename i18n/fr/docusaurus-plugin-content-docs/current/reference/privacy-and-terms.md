@@ -5,7 +5,7 @@ description: "Où lire la politique de confidentialité et les conditions de Hab
 sidebar_label: "Confidentialité et conditions"
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - confidentialité
@@ -38,7 +38,7 @@ Ce sont les pages de l’application qui font foi. Si quelque chose diffère ici
 
 ## Export et suppression {#export-and-deletion}
 
-- **Exportez** vos données depuis les Réglages.
+- **Exportez** vos données depuis les Réglages : tout dans un seul fichier, ou [vos pointages dans un tableur](../habits/manage.md#save-your-check-ins-as-a-spreadsheet).
 - **Supprimez votre compte** depuis les Réglages ou la [page de suppression du compte](https://habitforge.aoneahsan.com/delete-account). La suppression retire vos habitudes, vos pointages, vos publications dans la communauté et votre profil. Un modèle que vous avez envoyé et que nous avons publié reste, sans votre nom. La suppression est irréversible.
 
 ## Et ensuite {#where-to-next}

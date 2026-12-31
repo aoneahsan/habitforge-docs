@@ -20,6 +20,21 @@ keywords:
 
 **Lo nuevo en HabitForge, lo más reciente primero.** Estas notas siguen las notas de versión de la app, así que lo que lees aquí coincide con lo que salió.
 
+## Web, 2026-12-31: cada hábito tiene su propia página {#web--2026-12-31--every-habit-has-its-own-page}
+
+Presiona el nombre de un hábito para abrirla. Su cuerda, sus días, su ciclo y su plantilla están en una sola página, y desde ahí se edita cada parte.
+
+- **Días:** corrige hoy y los dos días anteriores, omite un día sin cortar la racha o déjate una nota.
+- **Horarios y metas:** un día sí y otro no, o cierto número de días por semana. Un hábito puede tener una cantidad que alcanzar, como 8 vasos, y más de un recordatorio.
+- **Plantillas:** pon una en un hábito que ya sigues, cámbiala o quítala. Vuelve más tarde y sigue desde el día en que la dejaste.
+- **Lo que escribes** en el ciclo conserva sus negritas, sus listas y sus párrafos.
+- **La lista** puede mostrar el mes completo. Un hábito que ya no necesitas seguir se puede terminar en vez de eliminar.
+- **Para llevar contigo:** la cuerda como imagen, y tus registros en un CSV.
+
+Speak está ahora en una barra pequeña en la parte inferior de la pantalla, que puedes ocultar. La app de Android tendrá todo esto en su próxima versión.
+
+Detalles: [Administrar hábitos](../habits/manage.md).
+
 ## Web, 2026-12-31: el curso de árabe tiene su página completa, y otra explica cómo ofrecer el tuyo {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
 
 [Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) dice ahora qué tiene de bueno el curso: una lección nueva al día y nunca dos, cuatro formas de practicar cada una, y los 180 días en una imagen. Termina con lo que su autor puede pedirnos que cambiemos.

@@ -1,11 +1,11 @@
 ---
 id: create
 title: Create a habit
-description: Create a habit with a name, category, kind and schedule, plus the optional cue, routine, reward, craving and investment fields from The Power of Habit.
+description: Create a habit with a name and a schedule, start from a ready one, count or measure it, and write the cue, routine and reward that help it hold.
 sidebar_label: Create a habit
 sidebar_position: 1
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habits
@@ -18,16 +18,23 @@ keywords:
 
 # Create a habit
 
-**A habit in HabitForge is something you want to build, break, or maintain, tracked on a schedule you choose.** Creating one is a single form: give it a name and a schedule, and optionally describe the behaviour using the habit-loop fields.
+**A habit in HabitForge is something you want to build, break, or maintain, tracked on a schedule you choose.** A name and its days are enough to save. The rest of the form is there when you want it.
 
 ## The basics {#the-basics}
 
 - **Name** — what the habit is, in plain words. "Drink water after waking" is clearer than "Be healthy".
-- **Category** — used to group and colour your habits.
-- **Type** — *build* a new habit, *break* an old one, or *maintain* one you already have.
-- **Schedule** — how often the habit should happen (for example daily, or specific days of the week).
+- **Schedule** — every day, weekdays, weekends, the days you pick, every other day, or a number of days a week. With the last one any days count.
 
 That is enough to save. The habit appears on your dashboard, ready for its first check-in.
+
+Not sure how to word it? Press one of the ready habits at the top, such as *Ten minutes reading*. It fills in the form, and you can change every line before you save.
+
+## Make it hold {#make-it-hold}
+
+- **Type** — *build* a new habit, *break* an old one, or *maintain* one you already have.
+- **Category** — used to group and colour your habits.
+- **Count or measure it** — a goal for the day and what it is made of, such as 20 pages. The day is kept when you reach it.
+- **Reminder** — [one time or several](../features/reminders-and-notifications.md) on the days it is due.
 
 Following a course, a book or a routine that says what to do on each day? [Start from a template](./templates.md) and the habit brings its numbered days with it.
 
@@ -41,7 +48,7 @@ HabitForge is built around the cue → routine → reward loop from Charles Duhi
 - **Craving** — why you want it.
 - **Investment** — what you put in to make it stick.
 
-These fields are optional, but filling in a concrete **cue** and **reward** tends to keep a habit alive longer than the name alone.
+The answers keep their bold, their lists and their paragraphs. These fields are optional, but filling in a concrete **cue** and **reward** tends to keep a habit alive longer than the name alone.
 
 ## Tips {#tips}
 

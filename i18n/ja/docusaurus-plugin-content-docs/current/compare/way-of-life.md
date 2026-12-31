@@ -4,7 +4,7 @@ title: Way of LifeからHabitForgeへの乗り換え
 description: "Way of LifeからHabitForgeへ移る手順です。AndroidでCSVかJSONを書き出し、赤い習慣は「やめる」の習慣に、日記のメモは習慣のきっかけに移します。"
 sidebar_label: Way of Lifeから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え
@@ -31,7 +31,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 1. **Androidで、データをCSVかJSONで書き出します**。ファイルは残しておいてください。HabitForgeでは読み込めませんが、何年分もの記録が入っています。
 2. **[Googleでログインします](../getting-started.md)**。
 3. **習慣を1つずつ登録し直します**。赤を付けていたものは、ここでは「**やめる**」の習慣です。[習慣を作る](../habits/create.md)をご覧ください。
-4. **日記のいちばん良いメモを、きっかけに写します**。いちばんよく引き金になっていたものを書いたメモを選んでください。その1文が、きっかけです。
+4. **日記のいちばん良いメモを、きっかけに写します**。いちばんよく引き金になっていたものを書いたメモを選んでください。その1文が、きっかけです。新しいメモは、習慣のページで、その日に直接書きます。
 5. **[毎日のリマインダー](../features/reminders-and-notifications.md)を設定します**。Appleの端末で使っていたウィジェット、Siri、ショートカットの代わりです。
 6. **最初の1週間は、色とロープを比べないでください**。ロープは[1本の糸から始まり](../habits/rope-strength.md)、Way of Lifeのグラフには何年分もの記録があります。
 

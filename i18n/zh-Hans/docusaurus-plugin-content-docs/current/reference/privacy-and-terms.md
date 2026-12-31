@@ -5,7 +5,7 @@ description: 在哪里阅读 HabitForge 的隐私政策和服务条款，登录�
 sidebar_label: 隐私与条款
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 隐私
@@ -38,7 +38,7 @@ keywords:
 
 ## 导出和删除 {#export-and-deletion}
 
-- 从“设置”中**导出**你的数据。
+- 从“设置”中**导出**你的数据：全部内容放在一个文件里，或者[把打卡保存为电子表格](../habits/manage.md#save-your-check-ins-as-a-spreadsheet)。
 - 从“设置”或[删除账户页面](https://habitforge.aoneahsan.com/delete-account)**删除账户**。删除会移除你的习惯、打卡、社区帖子和个人资料。你提交并由我们发布的模板会保留，但不带你的名字。删除无法撤销。
 
 ## 接下来 {#where-to-next}

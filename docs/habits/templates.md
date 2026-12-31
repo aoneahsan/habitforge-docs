@@ -31,6 +31,14 @@ The first one is [Arabic Language: The Complete Course](https://habitforge.aonea
 
 It counts as one habit on your plan. Pause it, rename it or [delete it](./manage.md) like any other.
 
+## On a habit you have {#on-a-habit-you-have}
+
+A template can go onto a habit you already keep. Open the habit and press **Choose a template**. Before anything changes, the page says what will change and what will stay: the name, the loop, the schedule, the reminder, every check-in and the run all stay.
+
+- **Change it** puts the present one aside on the day you had reached.
+- **Remove it** takes the numbered days off and leaves the habit as it was.
+- **Come back to it** and choose: go on from the day you left, or start again.
+
 ## Follow it day by day {#follow-it-day-by-day}
 
 Today shows the day you are on under the habit's name. Open it to see everything that day asks for.

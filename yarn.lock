@@ -3204,17 +3204,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/noto-sans-jp@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "@fontsource-variable/noto-sans-jp@npm:6.0.1"
-  checksum: 10c0/6701090272982da91ddce25328228e7c392aa7b45c487f8c61285e4c65be7fe82f629606b7516afae9a3d26dc9d286bf6fe8d9269e4a3452352fd00088634dde
+"@fontsource-variable/noto-sans-jp@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "@fontsource-variable/noto-sans-jp@npm:6.0.2"
+  checksum: 10c0/49fc58e94813e2f8e0d721722fd95a6d7bee45b3421bef42ce0bf7be3f1d4642b03418a7c2146ea425d2638ede78980cdebcab7c6d2176674eb3d5e1c1f287cf
   languageName: node
   linkType: hard
 
-"@fontsource-variable/noto-sans-sc@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "@fontsource-variable/noto-sans-sc@npm:6.0.1"
-  checksum: 10c0/c10967fdb92f4ec1ac9141b42b24612399e1fc78d56f5cb0fb84e95df4d66508da366a32e8e6be665e8ea78c20d1702b67d7617352ed8511a3d4c72d3bc9a80f
+"@fontsource-variable/noto-sans-sc@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "@fontsource-variable/noto-sans-sc@npm:6.0.2"
+  checksum: 10c0/0d7009481c3d78fd381260b10d9119f6162bd5a818ff5510b055735dde9974fd184b35eda04b9285a8ac7b39ff80a832b8475333978b62c2459202cc3501b7af
   languageName: node
   linkType: hard
 
@@ -7788,8 +7788,8 @@ __metadata:
     "@fontsource-variable/noto-nastaliq-urdu": "npm:^6.0.1"
     "@fontsource-variable/noto-sans-arabic": "npm:^6.0.1"
     "@fontsource-variable/noto-sans-devanagari": "npm:^6.0.1"
-    "@fontsource-variable/noto-sans-jp": "npm:^6.0.1"
-    "@fontsource-variable/noto-sans-sc": "npm:^6.0.1"
+    "@fontsource-variable/noto-sans-jp": "npm:^6.0.2"
+    "@fontsource-variable/noto-sans-sc": "npm:^6.0.2"
     "@mdx-js/react": "npm:^3.2.0"
     "@types/node": "npm:^26.6.12"
     "@types/react": "npm:^19.3.4"

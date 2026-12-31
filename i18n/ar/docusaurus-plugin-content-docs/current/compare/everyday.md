@@ -4,7 +4,7 @@ title: "الانتقال من everyday إلى HabitForge"
 description: "الانتقال من everyday إلى HabitForge: لا لوحة في كل تبويب جديد ولا تذكير بالبريد. اكتب قائمة عاداتك وأضفها من جديد، وتوقع أن الفوات ينسّل الحبل."
 sidebar_label: "من everyday"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - الانتقال إلى habitforge
@@ -31,7 +31,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 1. **اكتب قائمة بكل ما على لوحتك.** لا تذكر الصفحات التي قرأناها تصديرًا.
 2. **[سجّل الدخول باستخدام Google](../getting-started.md).**
 3. **أضف العادات من جديد، ومع كل منها إشارتها إن كنت تعرفها.** [إنشاء عادة](../habits/create.md).
-4. **بدل تخطي اليوم، الإيقاف المؤقت.** تخطي يوم في everyday يشبه [عادة موقوفة](../habits/manage.md) هنا.
+4. **تخطي اليوم موجود هنا أيضًا.** افتح العادة، واضغط اليوم، واختر [متجاوَز](../habits/check-ins-and-streaks.md#correct-a-day-or-skip-one). وللانقطاع الأطول [أوقفها مؤقتًا](../habits/manage.md).
 5. **توقع أن يبدو أول يوم فائت مختلفًا.** السلسلة المنقطعة تعود إلى الصفر. أما الحبل [فيتنسّل ويحتفظ بما فعلته](../habits/rope-strength.md).
 6. **أبقِ الإضافة أسبوعًا آخر**، ما دام الحبل خيطًا فقط.
 

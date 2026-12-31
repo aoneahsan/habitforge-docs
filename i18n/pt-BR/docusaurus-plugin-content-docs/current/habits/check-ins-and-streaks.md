@@ -1,11 +1,11 @@
 ---
 id: check-ins-and-streaks
 title: "Check-ins e sequências de hábitos"
-description: "Um check-in diz ao HabitForge que você fez um hábito hoje. Check-ins seguidos formam uma sequência e rendem pontos, e a sua maior sequência fica guardada."
+description: "Um check-in diz ao HabitForge que você fez um hábito. Como as sequências são contadas, como corrigir ontem ou pular um dia, e por que a maior fica guardada."
 sidebar_label: Check-ins e sequências
 sidebar_position: 2
 last_update:
-  date: 2026-09-01
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - hábitos
@@ -28,7 +28,19 @@ keywords:
 3. A sua sequência no hábito sobe, os pontos entram e a [corda](./rope-strength.md) fica um pouco mais forte.
 4. Perca um dia previsto e a sequência volta a zero, e a corda começa a desfiar.
 
-As sequências contam dias previstos seguidos, então um hábito marcado para dias úteis não se rompe por causa de um fim de semana em que não estava previsto.
+As sequências contam dias previstos seguidos, então um hábito marcado para dias úteis não se rompe por causa de um fim de semana em que não estava previsto. Em um hábito de alguns dias por semana, valem quaisquer dias, e a sequência só se rompe quando a semana termina com menos dias do que você definiu.
+
+## Corrigir um dia, ou pular um {#correct-a-day-or-skip-one}
+
+Abra um hábito para ver o mês dele e toque em um dia. Hoje e os dois dias anteriores ainda podem ser mudados; depois disso, o dia fecha.
+
+- **Cumprido** ou **Não cumprido**, para um check-in que você esqueceu ou marcou sem querer. Quando ontem ficou sem marcação, Hoje avisa e abre o dia para você.
+- **Pulado**, para viagem, doença ou academia fechada. Um dia pulado não soma nada à sequência e não quebra nada.
+- **Uma nota** de até 200 caracteres. Ninguém mais vê.
+
+## Hábitos que você conta ou mede {#habits-you-count-or-measure}
+
+Um hábito pode ter uma meta do dia, como 8 copos ou 20 páginas. Escreva a quantidade na página dele e mude o número ao longo do dia. O dia está cumprido quando você chega à meta.
 
 ## Sua maior sequência fica guardada {#your-longest-streak-is-kept}
 
@@ -52,5 +64,6 @@ Os check-ins rendem pontos, que se acumulam em todos os seus hábitos. Os pontos
 
 - [Força da corda](./rope-strength.md): o desenho por trás da sequência.
 - [Níveis e pontos](./levels-and-points.md): como os pontos viram um nível.
+- [Administrar hábitos](./manage.md): o que mais há na página de um hábito.
 - [Conquistas](../features/achievements.md): as quatro durações de sequência que desbloqueiam uma, de 7 a 365 dias.
 - [Análises](../features/analytics.md): a sua semana de relance.

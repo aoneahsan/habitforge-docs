@@ -5,7 +5,7 @@ description: "Dónde leer la política de privacidad y los términos de HabitFor
 sidebar_label: Privacidad y términos
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - privacidad
@@ -38,7 +38,7 @@ Las páginas de la app son la fuente de referencia. Si algo de aquí difiere de 
 
 ## Exportar y eliminar {#export-and-deletion}
 
-- **Exporta** tus datos desde Configuración.
+- **Exporta** tus datos desde Configuración: todo en un solo archivo, o [tus registros en una hoja de cálculo](../habits/manage.md#save-your-check-ins-as-a-spreadsheet).
 - **Elimina tu cuenta** desde Configuración o desde la [página para eliminar la cuenta](https://habitforge.aoneahsan.com/delete-account). La eliminación quita tus hábitos, tus registros, tus publicaciones en la comunidad y tu perfil. Una plantilla que enviaste y que publicamos se queda, sin tu nombre. No se puede deshacer.
 
 ## Qué sigue {#where-to-next}

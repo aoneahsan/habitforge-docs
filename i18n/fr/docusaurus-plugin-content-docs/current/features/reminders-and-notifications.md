@@ -1,11 +1,11 @@
 ---
 id: reminders-and-notifications
 title: "Rappels et notifications de HabitForge"
-description: "Une cloche dit ce qui s’est passé en votre absence, et votre appareil affiche les rappels : un par jour, et un par habitude les jours où elle est prévue."
+description: "Une cloche dit ce qui s’est passé en votre absence, et votre appareil affiche les rappels : un par jour, un ou plusieurs par habitude les jours où elle est prévue."
 sidebar_label: "Rappels et notifications"
 sidebar_position: 5
 last_update:
-  date: 2026-09-01
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - notifications
@@ -45,7 +45,7 @@ Chaque habitude peut avoir son propre rappel. Ouvrez l’habitude, activez **Me 
 - **Il porte le nom de l’habitude** : un coup d’œil à l’écran verrouillé vous dit donc de quoi il s’agit.
 - **Mettre l’habitude en pause l’arrête.** Une habitude en pause n’est pas prévue, et vous relancer pour une chose que l’application elle-même a cessé de compter serait pire que le silence.
 - **Le même interrupteur le commande.** Couper *Rappels quotidiens* dans les Réglages coupe aussi tous les rappels d’habitude : il n’y a pas de second endroit où regarder.
-- **Un rappel par jour au plus, par habitude**, et en couper un n’a jamais d’effet sur votre série.
+- **Un rappel à chaque heure choisie.** **Ajouter une autre heure** en donne un deuxième ou un troisième à une habitude, et en couper un n’a jamais d’effet sur votre série.
 
 ## E-mail {#email}
 

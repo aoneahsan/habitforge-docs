@@ -1,11 +1,11 @@
 ---
 id: create
 title: "Crear un hábito nuevo en HabitForge"
-description: "Crea un hábito con nombre, categoría, tipo y horario, más los campos opcionales de señal, rutina, recompensa, deseo e inversión, tomados de The Power of Habit."
+description: "Crea un hábito con nombre y horario, parte de uno ya listo, cuéntalo o mídelo, y escribe la señal, la rutina y la recompensa que lo ayudan a aguantar."
 sidebar_label: Crear un hábito
 sidebar_position: 1
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - hábitos
@@ -18,16 +18,23 @@ keywords:
 
 # Crear un hábito
 
-**En HabitForge, un hábito es algo que quieres crear, dejar o mantener, y que sigues con el horario que elijas.** Crearlo es un solo formulario: ponle nombre y horario y, si quieres, describe la conducta con los campos del ciclo del hábito.
+**En HabitForge, un hábito es algo que quieres crear, dejar o mantener, y que sigues con el horario que elijas.** Con un nombre y sus días ya se puede guardar. El resto del formulario está ahí para cuando lo quieras.
 
 ## Lo básico {#the-basics}
 
 - **Nombre**: qué es el hábito, en palabras sencillas. “Tomar agua al despertar” es más claro que “Cuidarme más”.
-- **Categoría**: sirve para agrupar tus hábitos y darles color.
-- **Tipo**: *crear* un hábito nuevo, *dejar* uno viejo o *mantener* uno que ya tienes.
-- **Horario**: cada cuánto debe ocurrir el hábito (por ejemplo, todos los días o ciertos días de la semana).
+- **Horario**: todos los días, entre semana, los fines de semana, los días que elijas, un día sí y otro no, o cierto número de días por semana. Con este último cuenta cualquier día.
 
 Con eso basta para guardar. El hábito aparece en tu panel, listo para su primer registro.
+
+¿No sabes cómo escribirlo? Presiona uno de los hábitos listos de arriba, como *Diez minutos de lectura*. Llena el formulario por ti, y puedes cambiar cada línea antes de guardar.
+
+## Haz que aguante {#make-it-hold}
+
+- **Tipo**: *crear* un hábito nuevo, *dejar* uno viejo o *mantener* uno que ya tienes.
+- **Categoría**: sirve para agrupar tus hábitos y darles color.
+- **Contarlo o medirlo**: una meta del día y de qué es, como 20 páginas. El día queda cumplido cuando llegas a ella.
+- **Recordatorio**: [una hora o varias](../features/reminders-and-notifications.md), los días que toca.
 
 ¿Sigues un curso, un libro o una rutina que dice qué hacer cada día? [Empieza desde una plantilla](./templates.md) y el hábito trae consigo sus días numerados.
 
@@ -41,7 +48,7 @@ HabitForge gira en torno al ciclo de señal → rutina → recompensa de *The Po
 - **Deseo**: por qué la quieres.
 - **Inversión**: lo que pones de tu parte para que se quede.
 
-Estos campos son opcionales, pero escribir una **señal** y una **recompensa** concretas suele mantener vivo un hábito más tiempo que el nombre solo.
+Las respuestas conservan sus negritas, sus listas y sus párrafos. Estos campos son opcionales, pero escribir una **señal** y una **recompensa** concretas suele mantener vivo un hábito más tiempo que el nombre solo.
 
 ## Consejos {#tips}
 

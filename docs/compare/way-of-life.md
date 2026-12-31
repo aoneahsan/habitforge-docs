@@ -4,7 +4,7 @@ title: Moving from Way of Life to HabitForge
 description: "Moving from Way of Life to HabitForge: export the CSV or JSON on Android, turn red habits into break habits, and move each diary note into the habit’s cue."
 sidebar_label: From Way of Life
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - moving to habitforge
@@ -31,7 +31,7 @@ Come over if the notes have turned into the useful part. Here the trigger lives 
 1. **On Android, export your data as CSV or JSON.** Keep the file. HabitForge cannot read it, but it holds your years.
 2. **[Sign in with Google](../getting-started.md).**
 3. **Re-add each habit.** Every one you were marking red is a **break** habit here. [Create a habit](../habits/create.md).
-4. **Copy your best diary note into the cue.** Pick the note that names what set it off most often. That sentence is the cue.
+4. **Copy your best diary note into the cue.** Pick the note that names what set it off most often. That sentence is the cue. New notes go on the day itself, on the habit’s page.
 5. **Set a [daily reminder](../features/reminders-and-notifications.md).** It stands in for the widgets, Siri and Shortcuts you had on Apple devices.
 6. **Do not compare colours with ropes in week one.** Your rope [starts as a thread](../habits/rope-strength.md); your Way of Life chart has years behind it.
 

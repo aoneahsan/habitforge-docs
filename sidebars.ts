@@ -86,6 +86,11 @@ const sidebars: SidebarsConfig = {
         'compare/strides',
         'compare/habitkit',
         'compare/everyday',
+        'compare/habit-tracker-daily-routine',
+        'compare/habit-tracker-innergrow',
+        'compare/habitbull',
+        'compare/habitbox',
+        'compare/habit-daily-tracker',
       ],
     },
     {

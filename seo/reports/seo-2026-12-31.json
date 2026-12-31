@@ -337,7 +337,7 @@
   "docs-build": {
    "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
    "pages": 500,
-   "of": 810,
+   "of": 860,
    "results": [
     {
      "id": "SEO-01",

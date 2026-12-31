@@ -5,7 +5,7 @@ description: HabitForgeのプライバシーポリシーと利用規約がある
 sidebar_label: プライバシーと規約
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - プライバシー
@@ -38,7 +38,7 @@ keywords:
 
 ## 書き出しと削除 {#export-and-deletion}
 
-- **データの書き出し**：「設定」からできます。
+- **データの書き出し**：「設定」からできます。すべてを1つのファイルにすることも、[チェックインを表計算ファイルで保存する](../habits/manage.md#save-your-check-ins-as-a-spreadsheet)こともできます。
 - **アカウントの削除**：「設定」か[アカウントの削除のページ](https://habitforge.aoneahsan.com/delete-account)からできます。習慣、チェックイン、コミュニティの投稿、プロフィールが削除されます。あなたが送り、私たちが公開したテンプレートは、名前なしで残ります。削除は取り消せません。
 
 ## 次に読むページ {#where-to-next}

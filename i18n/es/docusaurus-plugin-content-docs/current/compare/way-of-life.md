@@ -4,7 +4,7 @@ title: "Pasarte de Way of Life a HabitForge"
 description: "Pasarte de Way of Life a HabitForge: exporta el CSV o el JSON en Android, vuelve los hábitos en rojo hábitos de dejar y pasa cada nota del diario a la señal."
 sidebar_label: Desde Way of Life
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge
@@ -31,7 +31,7 @@ Ven si las notas se volvieron la parte útil. Aquí lo que lo provoca vive en el
 1. **En Android, exporta tus datos en CSV o JSON.** Guarda el archivo. HabitForge no puede leerlo, pero contiene tus años.
 2. **[Inicia sesión con Google](../getting-started.md).**
 3. **Agrega de nuevo cada hábito.** Todo el que marcabas en rojo es aquí un hábito de **dejar**. [Crear un hábito](../habits/create.md).
-4. **Copia tu mejor nota del diario en la señal.** Elige la nota que nombra lo que más veces lo provocó. Esa oración es la señal.
+4. **Copia tu mejor nota del diario en la señal.** Elige la nota que nombra lo que más veces lo provocó. Esa oración es la señal. Las notas nuevas van en el propio día, en la página del hábito.
 5. **Pon un [recordatorio diario](../features/reminders-and-notifications.md).** Ocupa el lugar de los widgets, Siri y Atajos que tenías en los dispositivos Apple.
 6. **No compares colores con cuerdas la primera semana.** Tu cuerda [empieza como un hilo](../habits/rope-strength.md); tu gráfica de Way of Life tiene años detrás.
 

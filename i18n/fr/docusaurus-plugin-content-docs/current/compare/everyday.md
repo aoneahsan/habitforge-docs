@@ -4,7 +4,7 @@ title: "Passer d’everyday à HabitForge"
 description: "Passer d’everyday à HabitForge : ni tableau dans chaque onglet ni rappels par e-mail ici. Notez vos habitudes, rajoutez-les, et un jour manqué s’effilochera."
 sidebar_label: "Depuis everyday"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - passer à habitforge
@@ -31,7 +31,7 @@ Si trois habitudes gratuites ne suffisent pas, la formule gratuite en contient i
 1. **Notez ce qu’il y a sur votre tableau.** Les pages que nous avons lues ne parlent pas d’export.
 2. **[Connectez-vous avec Google](../getting-started.md).**
 3. **Rajoutez-les avec un déclencheur chacune, si vous le connaissez.** [Créer une habitude](../habits/create.md).
-4. **La pause remplace les jours sautés.** Un jour sauté dans everyday ressemble à une [habitude en pause](../habits/manage.md) ici.
+4. **Les jours sautés existent ici aussi.** Ouvrez l’habitude, appuyez sur le jour et choisissez [Sauté](../habits/check-ins-and-streaks.md#correct-a-day-or-skip-one). Pour une coupure plus longue, [mettez-la en pause](../habits/manage.md).
 5. **Votre premier jour manqué n’aura pas la même tête.** Une chaîne qui se casse revient à rien. La corde [s’effiloche et garde ce que vous avez tenu](../habits/rope-strength.md).
 6. **Gardez l’extension une semaine**, tant que la corde n’est encore qu’un fil.
 

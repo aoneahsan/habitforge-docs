@@ -20,6 +20,21 @@ keywords:
 
 **Les nouveautés de HabitForge, de la plus récente à la plus ancienne.** Ces notes reprennent les notes de version de l’application : ce que vous lisez ici correspond donc à ce qui est sorti.
 
+## Web, 2026-12-31 : chaque habitude a sa propre page {#web--2026-12-31--every-habit-has-its-own-page}
+
+Appuyez sur le nom d’une habitude pour l’ouvrir. Sa corde, ses jours, sa boucle et son modèle sont sur une seule page, et chaque partie se modifie à partir de là.
+
+- **Les jours :** corrigez aujourd’hui et les deux jours d’avant, sautez un jour sans rompre la série, ou laissez-vous une note.
+- **Rythmes et objectifs :** un jour sur deux, ou un certain nombre de jours par semaine. Une habitude peut avoir une quantité à atteindre, comme 8 verres, et plus d’un rappel.
+- **Modèles :** ajoutez-en un à une habitude que vous tenez déjà, changez-en ou retirez-le. Revenez-y plus tard et continuez au jour où vous l’aviez laissé.
+- **Ce que vous écrivez** dans la boucle garde son gras, ses listes et ses paragraphes.
+- **La liste** peut montrer le mois entier. Une habitude dont vous n’avez plus besoin peut être terminée au lieu d’être supprimée.
+- **À emporter :** la corde en image, et vos pointages en CSV.
+
+Speak se trouve maintenant dans une petite barre en bas de l’écran, que vous pouvez masquer. L’application Android aura tout cela dans sa prochaine version.
+
+Pour en savoir plus : [Gérer une habitude](../habits/manage.md).
+
 ## Web, 2026-12-31 : le cours d’arabe a sa page complète, et une autre explique comment proposer le vôtre {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
 
 [Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) dit maintenant ce que le cours a de bon : une nouvelle leçon par jour et jamais deux, quatre façons de travailler chacune, et les 180 jours en une image. Elle se termine par ce que son auteur peut nous demander de changer.

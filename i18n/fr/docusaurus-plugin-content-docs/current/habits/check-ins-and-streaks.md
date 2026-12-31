@@ -1,11 +1,11 @@
 ---
 id: check-ins-and-streaks
 title: "Pointages et séries d’une habitude"
-description: "Un pointage dit à HabitForge que l’habitude est faite. Les pointages qui se suivent font une série et des points ; votre plus longue série est toujours gardée."
+description: "Un pointage dit que l’habitude est faite. Comment se compte une série, comment corriger hier ou sauter un jour, et pourquoi votre plus longue série est gardée."
 sidebar_label: "Pointages et séries"
 sidebar_position: 2
 last_update:
-  date: 2026-09-01
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitudes
@@ -28,7 +28,19 @@ keywords:
 3. Sa série augmente, des points s’ajoutent, et la [corde](./rope-strength.md) devient un peu plus solide.
 4. Manquez un jour prévu et la série revient à zéro : la corde commence à s’effilocher.
 
-Une série compte les jours prévus qui se suivent : une habitude prévue en semaine n’est donc pas rompue par un week-end où elle n’était pas prévue.
+Une série compte les jours prévus qui se suivent : une habitude prévue en semaine n’est donc pas rompue par un week-end où elle n’était pas prévue. Pour une habitude à faire un certain nombre de jours par semaine, tous les jours comptent, et la série ne se rompt que si une semaine se termine sans le compte.
+
+## Corriger un jour, ou en sauter un {#correct-a-day-or-skip-one}
+
+Ouvrez une habitude pour voir son mois, puis appuyez sur un jour. Aujourd’hui et les deux jours d’avant peuvent encore être changés ; ensuite, le jour est clos.
+
+- **Tenu** ou **Non tenu**, pour un pointage oublié ou fait par erreur. Quand rien n’est noté hier, Aujourd’hui vous le dit et vous ouvre ce jour.
+- **Sauté**, pour un voyage, une maladie ou une salle de sport fermée. Un jour sauté n’ajoute rien à la série et ne casse rien.
+- **Une note** de 200 caractères au plus. Personne d’autre ne la voit.
+
+## Les habitudes que vous comptez ou mesurez {#habits-you-count-or-measure}
+
+Une habitude peut avoir un objectif du jour, comme 8 verres ou 20 pages. Écrivez la quantité sur sa page, et changez-la au fil de la journée. Le jour est tenu quand vous atteignez l’objectif.
 
 ## Votre plus longue série est gardée {#your-longest-streak-is-kept}
 
@@ -50,5 +62,6 @@ Les pointages rapportent des points qui s’additionnent sur toutes vos habitude
 
 - [Solidité de la corde](./rope-strength.md) : l’image derrière la série.
 - [Niveaux et points](./levels-and-points.md) : comment les points deviennent un niveau.
+- [Gérer une habitude](./manage.md) : ce qu’il y a d’autre sur la page d’une habitude.
 - [Succès](../features/achievements.md) : les quatre longueurs de série qui en débloquent un, de 7 à 365 jours.
 - [Analyses](../features/analytics.md) : votre semaine en un coup d’œil.

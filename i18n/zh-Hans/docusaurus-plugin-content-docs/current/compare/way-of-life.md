@@ -4,7 +4,7 @@ title: 从 Way of Life 搬到 HabitForge
 description: "从 Way of Life 搬到 HabitForge：在 Android 上导出 CSV 或 JSON，把标红的习惯变成戒除类习惯，并把日记里最有用的那句话写进习惯的提示栏。"
 sidebar_label: 从 Way of Life 搬来
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 搬到 habitforge
@@ -31,7 +31,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 1. **在 Android 上，将数据导出为 CSV 或 JSON。** 保留这个文件。HabitForge 无法读取它，但里面有你多年的记录。
 2. **[用 Google 登录](../getting-started.md)。**
 3. **重新添加每个习惯。** 你原来标为红色的，在这里都是**戒除**类习惯。见[创建习惯](../habits/create.md)。
-4. **把最好的一条日记抄进提示栏。** 选出最常说中起因的那一条，那句话就是提示。
+4. **把最好的一条日记抄进提示栏。** 选出最常说中起因的那一条，那句话就是提示。新的备注写在当天，就在习惯的页面上。
 5. **设置[每日提醒](../features/reminders-and-notifications.md)。** 它代替你在 Apple 设备上使用的小组件、Siri 和快捷指令。
 6. **第一周不要拿颜色和绳子比较。** 绳子[从一根细线开始](../habits/rope-strength.md)，而你的 Way of Life 图表背后有好几年。
 

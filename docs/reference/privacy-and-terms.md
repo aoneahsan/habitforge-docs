@@ -5,7 +5,7 @@ description: Where to read HabitForge's privacy policy and terms, how sign-in an
 sidebar_label: Privacy & terms
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - privacy
@@ -38,7 +38,7 @@ The in-app pages are the source of truth. If anything here differs from them, fo
 
 ## Export and deletion {#export-and-deletion}
 
-- **Export** your data from Settings.
+- **Export** your data from Settings: everything as one file, or [your check-ins as a spreadsheet](../habits/manage.md#save-your-check-ins-as-a-spreadsheet).
 - **Delete your account** from Settings or the [delete-account page](https://habitforge.aoneahsan.com/delete-account). Deletion removes your habits, check-ins, community posts, and profile. A template you sent that we published stays, without your name. It cannot be undone.
 
 ## Where to next {#where-to-next}

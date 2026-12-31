@@ -4,7 +4,7 @@ title: Moving from everyday to HabitForge
 description: "Moving from everyday to HabitForge: no new-tab board or email reminders here. Write down your board's habits, re-add them, and expect a missed day to fray."
 sidebar_label: From everyday
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - moving to habitforge
@@ -31,7 +31,7 @@ If three free habits is not enough, the free plan here holds 30. You also get th
 1. **Write down what is on your board.** The pages we read do not mention an export.
 2. **[Sign in with Google](../getting-started.md).**
 3. **Re-add them with a cue each, if you know it.** [Create a habit](../habits/create.md).
-4. **Use pause where you used skip days.** A skipped day on everyday is close to a [paused habit](../habits/manage.md) here.
+4. **Skip days work here too.** Open the habit, press the day and choose [Skipped](../habits/check-ins-and-streaks.md#correct-a-day-or-skip-one). For a longer break, [pause it](../habits/manage.md).
 5. **Get ready for your first miss to look different.** A chain goes back to nothing when it breaks. The rope [frays and keeps what you kept](../habits/rope-strength.md).
 6. **Keep the extension for a week** while the rope is still a thread.
 

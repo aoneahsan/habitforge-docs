@@ -31,6 +31,14 @@ Le premier est [Arabic Language: The Complete Course](https://habitforge.aoneahs
 
 Il compte pour une habitude dans votre formule. Mettez-le en pause, renommez-le ou [supprimez-le](./manage.md) comme n’importe quelle autre.
 
+## Sur une habitude que vous avez déjà {#on-a-habit-you-have}
+
+Un modèle peut s’ajouter à une habitude que vous tenez déjà. Ouvrez l’habitude et appuyez sur **Choisir un modèle**. Avant tout changement, la page dit ce qui va changer et ce qui va rester : le nom, la boucle, le rythme, le rappel, tous les pointages et la série restent.
+
+- **Changer de modèle** met l’actuel de côté, au jour où vous en étiez.
+- **Le retirer** enlève les jours numérotés et laisse l’habitude comme elle était.
+- **Revenez-y** et choisissez : continuer au jour où vous l’aviez laissé, ou recommencer au début.
+
 ## Le suivre jour après jour {#follow-it-day-by-day}
 
 Aujourd’hui affiche le jour où vous en êtes, sous le nom de l’habitude. Ouvrez-le pour voir tout ce que ce jour demande.

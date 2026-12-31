@@ -1,11 +1,11 @@
 ---
 id: create
 title: "Créer une habitude dans HabitForge"
-description: "Créez une habitude avec un nom, une catégorie, un type et un rythme, plus la boucle facultative de The Power of Habit : déclencheur, routine et récompense."
+description: "Créez une habitude avec un nom et un rythme, partez d’une toute prête, comptez-la ou mesurez-la, et écrivez le déclencheur et la récompense qui la font tenir."
 sidebar_label: "Créer une habitude"
 sidebar_position: 1
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitudes
@@ -18,16 +18,23 @@ keywords:
 
 # Créer une habitude
 
-**Une habitude dans HabitForge est une chose que vous voulez créer, arrêter ou garder, suivie au rythme que vous choisissez.** En créer une tient en un seul formulaire : donnez-lui un nom et un rythme et, si vous le voulez, décrivez le comportement avec les champs de la boucle.
+**Une habitude dans HabitForge est une chose que vous voulez créer, arrêter ou garder, suivie au rythme que vous choisissez.** Un nom et ses jours suffisent pour enregistrer. Le reste du formulaire est là quand vous en voulez.
 
 ## L’essentiel {#the-basics}
 
 - **Nom** : ce qu’est l’habitude, en mots simples. « Boire un verre d’eau au réveil » est plus clair que « Être en bonne santé ».
-- **Catégorie** : elle sert à regrouper vos habitudes et à leur donner une couleur.
-- **Type** : une nouvelle habitude *à créer*, une ancienne *à arrêter*, ou une que vous avez déjà et qui est *à garder*.
-- **Rythme** : à quelle fréquence l’habitude doit avoir lieu (chaque jour, par exemple, ou certains jours de la semaine).
+- **Rythme** : tous les jours, en semaine, le week-end, les jours que vous choisissez, un jour sur deux, ou un certain nombre de jours par semaine. Dans ce dernier cas, tous les jours comptent.
 
 Cela suffit pour enregistrer. L’habitude apparaît sur votre tableau de bord, prête pour son premier pointage.
+
+Vous ne savez pas comment la formuler ? Appuyez sur une des habitudes toutes prêtes en haut, comme *Dix minutes de lecture*. Elle remplit le formulaire, et vous pouvez changer chaque ligne avant d’enregistrer.
+
+## La faire tenir {#make-it-hold}
+
+- **Type** : une nouvelle habitude *à créer*, une ancienne *à arrêter*, ou une que vous avez déjà et qui est *à garder*.
+- **Catégorie** : elle sert à regrouper vos habitudes et à leur donner une couleur.
+- **La compter ou la mesurer** : un objectif du jour et ce qu’il compte, comme 20 pages. Le jour est tenu quand vous l’atteignez.
+- **Rappel** : [à une heure ou à plusieurs](../features/reminders-and-notifications.md), les jours où elle est prévue.
 
 Vous suivez un cours, un livre ou une routine qui dit quoi faire chaque jour ? [Partez d’un modèle](./templates.md), et l’habitude apporte ses jours numérotés avec elle.
 
@@ -41,7 +48,7 @@ HabitForge est construit autour de la boucle déclencheur → routine → récom
 - **Envie** : pourquoi vous la voulez.
 - **Investissement** : ce que vous y mettez pour qu’elle tienne.
 
-Ces champs sont facultatifs, mais un **déclencheur** et une **récompense** concrets gardent en général une habitude en vie plus longtemps que le nom seul.
+Les réponses gardent leur gras, leurs listes et leurs paragraphes. Ces champs sont facultatifs, mais un **déclencheur** et une **récompense** concrets gardent en général une habitude en vie plus longtemps que le nom seul.
 
 ## Conseils {#tips}
 

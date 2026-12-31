@@ -4,7 +4,7 @@ title: everydayからHabitForgeへの乗り換え
 description: "everydayからHabitForgeへ移る手順です。新しいタブのボードもメールのリマインダーもありません。習慣を書き出して登録し直します。休んだ日はロープがほつれます。"
 sidebar_label: everydayから
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitforgeへの乗り換え
@@ -31,7 +31,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 1. **ボードにあるものを書き出します**。私たちが確認したページに、データの書き出しについての記載はありません。
 2. **[Googleでログインします](../getting-started.md)**。
 3. **習慣を登録し直し、わかるものにはきっかけを付けます**。[習慣を作る](../habits/create.md)をご覧ください。
-4. **スキップの日の代わりに一時停止を使います**。everydayのスキップした日に近いのは、[一時停止した習慣](../habits/manage.md)です。
+4. **スキップの日は、ここでも使えます**。習慣を開いて日を押し、[「スキップ」](../habits/check-ins-and-streaks.md#correct-a-day-or-skip-one)を選びます。もっと長く休むなら、[一時停止](../habits/manage.md)してください。
 5. **最初に休んだ日の見え方が違います**。鎖は切れると何もなくなります。ロープは[ほつれても、続けた分は残ります](../habits/rope-strength.md)。
 6. **ロープがまだ糸のうちは、拡張機能を1週間残しておきます**。
 

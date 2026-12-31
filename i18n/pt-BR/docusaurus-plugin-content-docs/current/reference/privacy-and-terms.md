@@ -5,7 +5,7 @@ description: "Onde ler a política de privacidade e os termos do HabitForge, com
 sidebar_label: Privacidade e termos
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - privacidade
@@ -38,7 +38,7 @@ As páginas do app são a fonte da verdade. Se algo aqui for diferente delas, si
 
 ## Exportação e exclusão {#export-and-deletion}
 
-- **Exporte** os seus dados em Configurações.
+- **Exporte** os seus dados em Configurações: tudo em um arquivo, ou [os seus check-ins em planilha](../habits/manage.md#save-your-check-ins-as-a-spreadsheet).
 - **Exclua a sua conta** em Configurações ou na [página de exclusão de conta](https://habitforge.aoneahsan.com/delete-account). A exclusão remove os seus hábitos, check-ins, posts na comunidade e perfil. Um modelo que você enviou e que nós publicamos permanece, sem o seu nome. Isso não pode ser desfeito.
 
 ## Para onde ir agora {#where-to-next}

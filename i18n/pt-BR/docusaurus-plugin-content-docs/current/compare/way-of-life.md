@@ -4,7 +4,7 @@ title: "Mudar do Way of Life para o HabitForge"
 description: "Mudar do Way of Life para o HabitForge: exporte CSV ou JSON no Android, passe os hábitos vermelhos para largar e leve a nota do diário para o gatilho."
 sidebar_label: De Way of Life
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - mudar para o habitforge
@@ -31,7 +31,7 @@ Venha se as notas viraram a parte útil. Aqui o que dispara o hábito fica nele 
 1. **No Android, exporte os seus dados em CSV ou JSON.** Guarde o arquivo. O HabitForge não consegue lê-lo, mas ele contém os seus anos.
 2. **[Entre com o Google](../getting-started.md).**
 3. **Adicione cada hábito de novo.** Cada um que você marcava de vermelho é aqui um hábito de **largar**. [Criar um hábito](../habits/create.md).
-4. **Copie a sua melhor nota do diário para o gatilho.** Escolha a que diz o que mais vezes o despertou. Essa frase é o gatilho.
+4. **Copie a sua melhor nota do diário para o gatilho.** Escolha a que diz o que mais vezes o despertou. Essa frase é o gatilho. As notas novas ficam no próprio dia, na página do hábito.
 5. **Defina um [lembrete diário](../features/reminders-and-notifications.md).** Ele fica no lugar dos widgets, da Siri e do Shortcuts que você tinha nos aparelhos da Apple.
 6. **Não compare cores com cordas na primeira semana.** A sua corda [começa como um fio](../habits/rope-strength.md); o seu gráfico no Way of Life tem anos atrás de si.
 

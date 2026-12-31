@@ -1,11 +1,11 @@
 ---
 id: reminders-and-notifications
 title: "Recordatorios y notificaciones de HabitForge"
-description: "La campana de la app te cuenta lo que pasó mientras no estabas, y tu dispositivo lanza los recordatorios: uno al día y uno por hábito los días que toca."
+description: "La campana de la app te cuenta lo que pasó mientras no estabas, y tu dispositivo lanza los recordatorios: uno al día, y uno o más por hábito los días que toca."
 sidebar_label: Recordatorios y notificaciones
 sidebar_position: 5
 last_update:
-  date: 2026-09-01
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - notificaciones
@@ -55,7 +55,7 @@ solo entre semana si es de entre semana, y únicamente los días que elegiste en
   dejó de contar sería peor que el silencio.
 - **Lo gobierna el mismo interruptor.** Apagar *Recordatorios diarios* en Configuración apaga también todos los recordatorios
   por hábito: no hay un segundo lugar donde mirar.
-- **Un aviso al día como máximo por hábito**, y apagar cualquiera de ellos nunca afecta tu racha.
+- **Un aviso a cada hora que pongas.** **Agregar otra hora** le da al hábito una segunda o una tercera, y apagar cualquiera de ellos nunca afecta tu racha.
 
 ## Correo {#email}
 

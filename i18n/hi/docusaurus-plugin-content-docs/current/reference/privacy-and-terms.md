@@ -5,7 +5,7 @@ description: HabitForge की गोपनीयता नीति और श�
 sidebar_label: गोपनीयता और शर्तें
 sidebar_position: 2
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - गोपनीयता
@@ -38,7 +38,7 @@ keywords:
 
 ## एक्सपोर्ट और मिटाना {#export-and-deletion}
 
-- **एक्सपोर्ट करें**: अपना डेटा सेटिंग से।
+- **एक्सपोर्ट करें**: अपना डेटा सेटिंग से, सब कुछ एक फ़ाइल में, या [अपने चेक-इन स्प्रेडशीट में](../habits/manage.md#save-your-check-ins-as-a-spreadsheet)।
 - **अपना खाता मिटाएँ**: सेटिंग या [खाता मिटाने के पेज](https://habitforge.aoneahsan.com/delete-account) से। मिटाने से आपकी आदतें, चेक-इन, समुदाय की पोस्ट और प्रोफ़ाइल हट जाती हैं। आपका भेजा और हमारा प्रकाशित किया टेम्पलेट आपके नाम के बिना रहता है। इसे वापस नहीं लिया जा सकता।
 
 ## आगे कहाँ {#where-to-next}

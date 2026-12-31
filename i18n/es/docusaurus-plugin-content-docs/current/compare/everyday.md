@@ -4,7 +4,7 @@ title: "Pasarte de everyday a HabitForge"
 description: "Pasarte de everyday a HabitForge: aquí no hay tablero en la pestaña nueva ni avisos por correo. Anota tus hábitos, agrégalos y verás que un fallo deshilacha."
 sidebar_label: Desde everyday
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - pasarte a habitforge
@@ -31,7 +31,7 @@ Si tres hábitos gratis no te alcanzan, aquí el plan gratis tiene 30. También 
 1. **Anota lo que hay en tu tablero.** Las páginas que leímos no mencionan una exportación.
 2. **[Inicia sesión con Google](../getting-started.md).**
 3. **Agrégalos de nuevo, cada uno con su señal, si la sabes.** [Crear un hábito](../habits/create.md).
-4. **Usa la pausa donde usabas días saltados.** Un día saltado en everyday se parece a un [hábito en pausa](../habits/manage.md) de aquí.
+4. **Aquí también puedes saltarte un día.** Abre el hábito, presiona el día y elige [Omitido](../habits/check-ins-and-streaks.md#correct-a-day-or-skip-one). Para un descanso más largo, [ponlo en pausa](../habits/manage.md).
 5. **Prepárate para que tu primer fallo se vea distinto.** Una cadena vuelve a nada cuando se rompe. La cuerda [se deshilacha y conserva lo que cumpliste](../habits/rope-strength.md).
 6. **Conserva la extensión una semana** mientras la cuerda todavía es un hilo.
 

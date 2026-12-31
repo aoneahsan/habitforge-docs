@@ -31,6 +31,14 @@ O primeiro é [Arabic Language: The Complete Course](https://habitforge.aoneahsa
 
 Ele conta como um hábito no seu plano. Pause, mude o nome ou [exclua](./manage.md) como qualquer outro.
 
+## Em um hábito que você já tem {#on-a-habit-you-have}
+
+Um modelo pode entrar em um hábito que você já cumpre. Abra o hábito e aperte **Escolher um modelo**. Antes de qualquer mudança, a página diz o que muda e o que fica: o nome, o ciclo, a agenda, o lembrete, todos os check-ins e a sequência ficam.
+
+- **Trocar** deixa de lado o modelo atual, no dia a que você chegou.
+- **Remover** tira os dias numerados e deixa o hábito como era.
+- **Volte a ele** e escolha: continuar do dia em que parou ou começar de novo.
+
 ## Siga dia a dia {#follow-it-day-by-day}
 
 Hoje mostra em que dia você está, abaixo do nome do hábito. Abra o hábito para ver tudo o que aquele dia pede.

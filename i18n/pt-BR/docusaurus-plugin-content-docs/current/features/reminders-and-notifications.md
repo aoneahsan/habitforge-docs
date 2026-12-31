@@ -1,11 +1,11 @@
 ---
 id: reminders-and-notifications
 title: "Lembretes e notificações do HabitForge"
-description: "Um sino no app conta o que aconteceu enquanto você estava fora, e o seu aparelho dispara os lembretes: um por dia e um por hábito, nos dias previstos."
+description: "Um sino no app conta o que aconteceu enquanto você estava fora, e o seu aparelho dispara os lembretes: um por dia, e um ou mais por hábito nos dias previstos."
 sidebar_label: Lembretes e notificações
 sidebar_position: 5
 last_update:
-  date: 2026-09-01
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - notificações
@@ -55,7 +55,7 @@ só nos dias úteis para um de dias úteis, e só nos dias que você escolheu pa
   parou de contar seria pior que o silêncio.
 - **A mesma chave manda nele.** Desligar *Lembretes diários* em Configurações desliga também todos os lembretes de
   hábito; não há um segundo lugar para conferir.
-- **No máximo um aviso por dia, por hábito**, e desligar qualquer um deles nunca afeta a sua sequência.
+- **Um aviso em cada horário que você definir.** **Adicionar outro horário** dá ao hábito um segundo ou um terceiro, e desligar qualquer um deles nunca afeta a sua sequência.
 
 ## E-mail {#email}
 

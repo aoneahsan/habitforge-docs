@@ -4,7 +4,7 @@ title: "everyday से HabitForge पर आना: पूरी गाइड"
 description: "everyday से HabitForge पर आना: यहाँ नए टैब वाला बोर्ड या ईमेल रिमाइंडर नहीं है। बोर्ड की आदतें लिख लें, फिर जोड़ें, और छूटे दिन पर रस्सी उधड़ेगी।"
 sidebar_label: everyday से
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - HabitForge पर आना
@@ -31,7 +31,7 @@ import { Facts } from '@site/src/components/RivalFacts';
 1. **बोर्ड पर जो है, उसे लिख लें।** हमने जो पेज पढ़े, उनमें एक्सपोर्ट का ज़िक्र नहीं है।
 2. **[Google से साइन इन करें](../getting-started.md)।**
 3. **उन्हें फिर जोड़ें, और संकेत पता हो तो साथ में लिखें।** [आदत बनाएँ](../habits/create.md)।
-4. **छोड़े हुए दिनों (skip days) की जगह रोकें।** everyday का छोड़ा हुआ दिन यहाँ की [रुकी हुई आदत](../habits/manage.md) के करीब है।
+4. **दिन छोड़ना यहाँ भी चलता है।** आदत खोलें, दिन दबाएँ और [छोड़ा गया](../habits/check-ins-and-streaks.md#correct-a-day-or-skip-one) चुनें। लंबी छुट्टी हो, तो [उसे रोकें](../habits/manage.md)।
 5. **पहली बार दिन छूटने पर यहाँ कुछ और दिखेगा।** सीधी गिनती टूटने पर शून्य हो जाती है। रस्सी [उधड़ती है और निभाए हुए दिन रखती है](../habits/rope-strength.md)।
 6. **एक्सटेंशन एक हफ़्ता और रखें**, जब तक रस्सी अभी धागा है।
 

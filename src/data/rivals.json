@@ -1320,6 +1320,510 @@
           "status": "not-stated"
         }
       }
+    },
+    {
+      "slug": "habit-tracker-daily-routine",
+      "name": "Habit Tracker: Daily Routine",
+      "officialUrl": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+      "lastChecked": "2026-12-31",
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "Free to download and use; no sign-up",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "plan": "Premium",
+          "amount": null,
+          "currency": "USD",
+          "period": "not-stated",
+          "note": "A subscription or a one-time lifetime purchase that unlocks more habits; the amount is not stated on the pages we checked",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        }
+      ],
+      "features": {
+        "loop-fields": {
+          "status": "not-stated"
+        },
+        "strength-visual": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        },
+        "miss-keeps-history": {
+          "status": "not-stated"
+        },
+        "break-habits": {
+          "status": "not-stated"
+        },
+        "pause-habit": {
+          "status": "partial",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        },
+        "reminders": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        },
+        "community": {
+          "status": "not-stated"
+        },
+        "web-app": {
+          "status": "not-stated"
+        },
+        "android": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        },
+        "ios": {
+          "status": "not-stated"
+        },
+        "offline": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        },
+        "data-export": {
+          "status": "not-stated"
+        },
+        "ai-help": {
+          "status": "not-stated"
+        },
+        "household-plan": {
+          "status": "not-stated"
+        },
+        "widgets": {
+          "status": "not-stated"
+        },
+        "health-sync": {
+          "status": "not-stated"
+        },
+        "free-tier": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.ksp.habittracker",
+          "checkedOn": "2026-12-31"
+        },
+        "open-source": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "habit-tracker-innergrow",
+      "name": "Habit Tracker (InnerGrow)",
+      "officialUrl": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+      "lastChecked": "2026-12-31",
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "Free with in-app purchases",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "plan": "Monthly Premium",
+          "amount": 4.99,
+          "currency": "USD",
+          "period": "month",
+          "note": "App Store in-app purchase list, US",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "plan": "Habit Premium Yearly",
+          "amount": 7.99,
+          "currency": "USD",
+          "period": "year",
+          "note": "The same list also shows Enhance Yourself at $9.99 and Habit Promo at $14.99 with no period named",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "plan": "Lifetime Member",
+          "amount": 17.99,
+          "currency": "USD",
+          "period": "one-time",
+          "note": "A Lifetime Family item is also listed at $12.99",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        }
+      ],
+      "features": {
+        "loop-fields": {
+          "status": "not-stated"
+        },
+        "strength-visual": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "miss-keeps-history": {
+          "status": "not-stated"
+        },
+        "break-habits": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "pause-habit": {
+          "status": "not-stated"
+        },
+        "reminders": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "community": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "web-app": {
+          "status": "not-stated"
+        },
+        "android": {
+          "status": "not-stated"
+        },
+        "ios": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "offline": {
+          "status": "not-stated"
+        },
+        "data-export": {
+          "status": "not-stated"
+        },
+        "ai-help": {
+          "status": "not-stated"
+        },
+        "household-plan": {
+          "status": "partial",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "widgets": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "health-sync": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "free-tier": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker/id1438388363",
+          "checkedOn": "2026-12-31"
+        },
+        "open-source": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "habitbull",
+      "name": "HabitBull",
+      "officialUrl": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+      "lastChecked": "2026-12-31",
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "Free with in-app purchases",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "plan": "Premium",
+          "amount": null,
+          "currency": "USD",
+          "period": "not-stated",
+          "note": "The amount is not stated on the pages we checked",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        }
+      ],
+      "features": {
+        "loop-fields": {
+          "status": "not-stated"
+        },
+        "strength-visual": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "miss-keeps-history": {
+          "status": "not-stated"
+        },
+        "break-habits": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "pause-habit": {
+          "status": "not-stated"
+        },
+        "reminders": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "community": {
+          "status": "not-stated"
+        },
+        "web-app": {
+          "status": "not-stated"
+        },
+        "android": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "ios": {
+          "status": "not-stated"
+        },
+        "offline": {
+          "status": "not-stated"
+        },
+        "data-export": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "ai-help": {
+          "status": "not-stated"
+        },
+        "household-plan": {
+          "status": "not-stated"
+        },
+        "widgets": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "health-sync": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "free-tier": {
+          "status": "yes",
+          "source": "https://play.google.com/store/apps/details?id=com.oristats.habitbull",
+          "checkedOn": "2026-12-31"
+        },
+        "open-source": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "habitbox",
+      "name": "HabitBox",
+      "officialUrl": "https://habitbox.app/",
+      "lastChecked": "2026-12-31",
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "2 active habits and 1 reminder per habit; charts included",
+          "source": "https://habitbox.app/",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "plan": "HabitBox Plus",
+          "amount": null,
+          "currency": "USD",
+          "period": "not-stated",
+          "note": "The site shows prices only in the app; the App Store lists Plus at $2.99, $5.00 and $15.00, Plus Unlimited at $19.99 and Plus Lifetime from $19.99 to $89.99 without stating periods",
+          "source": "https://apps.apple.com/us/app/habit-tracker-goal-planner/id6738211763",
+          "checkedOn": "2026-12-31"
+        }
+      ],
+      "features": {
+        "loop-fields": {
+          "status": "not-stated"
+        },
+        "strength-visual": {
+          "status": "yes",
+          "source": "https://habitbox.app/",
+          "checkedOn": "2026-12-31"
+        },
+        "miss-keeps-history": {
+          "status": "not-stated"
+        },
+        "break-habits": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker-goal-planner/id6738211763",
+          "checkedOn": "2026-12-31"
+        },
+        "pause-habit": {
+          "status": "not-stated"
+        },
+        "reminders": {
+          "status": "yes",
+          "source": "https://habitbox.app/",
+          "checkedOn": "2026-12-31"
+        },
+        "community": {
+          "status": "not-stated"
+        },
+        "web-app": {
+          "status": "no",
+          "source": "https://habitbox.app/blog/free-habit-tracker",
+          "checkedOn": "2026-12-31"
+        },
+        "android": {
+          "status": "yes",
+          "source": "https://habitbox.app/",
+          "checkedOn": "2026-12-31"
+        },
+        "ios": {
+          "status": "yes",
+          "source": "https://habitbox.app/",
+          "checkedOn": "2026-12-31"
+        },
+        "offline": {
+          "status": "not-stated"
+        },
+        "data-export": {
+          "status": "yes",
+          "source": "https://habitbox.app/",
+          "checkedOn": "2026-12-31"
+        },
+        "ai-help": {
+          "status": "not-stated"
+        },
+        "household-plan": {
+          "status": "not-stated"
+        },
+        "widgets": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-tracker-goal-planner/id6738211763",
+          "checkedOn": "2026-12-31"
+        },
+        "health-sync": {
+          "status": "not-stated"
+        },
+        "free-tier": {
+          "status": "yes",
+          "source": "https://habitbox.app/",
+          "checkedOn": "2026-12-31"
+        },
+        "open-source": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "habit-daily-tracker",
+      "name": "Habit — Daily Tracker",
+      "officialUrl": "https://habitdaily.app/",
+      "lastChecked": "2026-12-31",
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "Free to start, without advertising",
+          "source": "https://apps.apple.com/us/app/habit-daily-tracker/id1445651730",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "plan": "Habit Premium",
+          "amount": null,
+          "currency": "USD",
+          "period": "not-stated",
+          "note": "The App Store lists Habit Premium at $19.99 without stating a period, and an AppLife Annual Subscription at $29.99",
+          "source": "https://apps.apple.com/us/app/habit-daily-tracker/id1445651730",
+          "checkedOn": "2026-12-31"
+        }
+      ],
+      "features": {
+        "loop-fields": {
+          "status": "not-stated"
+        },
+        "strength-visual": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-daily-tracker/id1445651730",
+          "checkedOn": "2026-12-31"
+        },
+        "miss-keeps-history": {
+          "status": "not-stated"
+        },
+        "break-habits": {
+          "status": "yes",
+          "source": "https://habitdaily.app/",
+          "checkedOn": "2026-12-31"
+        },
+        "pause-habit": {
+          "status": "not-stated"
+        },
+        "reminders": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-daily-tracker/id1445651730",
+          "checkedOn": "2026-12-31"
+        },
+        "community": {
+          "status": "not-stated"
+        },
+        "web-app": {
+          "status": "not-stated"
+        },
+        "android": {
+          "status": "not-stated"
+        },
+        "ios": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-daily-tracker/id1445651730",
+          "checkedOn": "2026-12-31"
+        },
+        "offline": {
+          "status": "not-stated"
+        },
+        "data-export": {
+          "status": "not-stated"
+        },
+        "ai-help": {
+          "status": "not-stated"
+        },
+        "household-plan": {
+          "status": "not-stated"
+        },
+        "widgets": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-daily-tracker/id1445651730",
+          "checkedOn": "2026-12-31"
+        },
+        "health-sync": {
+          "status": "not-stated"
+        },
+        "free-tier": {
+          "status": "yes",
+          "source": "https://apps.apple.com/us/app/habit-daily-tracker/id1445651730",
+          "checkedOn": "2026-12-31"
+        },
+        "open-source": {
+          "status": "not-stated"
+        }
+      }
     }
   ]
 }

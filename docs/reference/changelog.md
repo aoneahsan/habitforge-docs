@@ -20,6 +20,21 @@ keywords:
 
 **What is new in HabitForge, latest first.** These notes mirror the app's release notes, so what you read here matches what shipped.
 
+## Web — 2026-12-31 — Every habit has its own page {#web--2026-12-31--every-habit-has-its-own-page}
+
+Press a habit's name to open it. Its rope, its days, its loop and its template are on one page, and each part can be edited from there.
+
+- **Days:** correct today and the two days before it, skip a day without breaking the run, or leave yourself a note.
+- **Schedules and goals:** every other day, or a number of days a week. A habit can have an amount to reach, such as 8 glasses, and more than one reminder.
+- **Templates:** put one on a habit you already keep, change it or take it off. Come back later and go on from the day you left.
+- **What you write** in the loop keeps its bold, its lists and its paragraphs.
+- **The list** can show the whole month. A habit you are done with can be finished instead of deleted.
+- **To take with you:** the rope as a picture, and your check-ins as a CSV.
+
+Speak now sits in a small bar at the bottom of the screen, which you can hide. The Android app gets all of this with its next release.
+
+Details: [Manage habits](../habits/manage.md).
+
 ## Web — 2026-12-31 — The Arabic course has a full page, and there is a page on offering yours {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
 
 [Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) now says what is good about the course: one new lesson a day and never two, four kinds of practice for each, and all 180 days in one picture. It ends with what its author can ask us to change.
