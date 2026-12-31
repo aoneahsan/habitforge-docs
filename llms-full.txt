@@ -544,7 +544,7 @@ To decide whether to move, start with the comparison page . These guides are for
 - Create a habit : every field on the form.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -716,7 +716,7 @@ A free plan | Partly ( thefabulous.co ) | Yes |
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1042,7 +1042,7 @@ Habitica turns your tasks into a retro role-playing game: an avatar to dress, a 
 
 ## Is the game the point?
 
-Stay if the game is why it works. Nothing here replaces the avatar or the quests, and Habitica’s source is open while ours is not. Its Group Plan is also priced per group; ours is per seat.
+Stay if the game is why it works. Nothing here replaces the avatar or the quests, and Habitica’s source is open while ours is not.
 
 Come over if you have started to notice that you look after the character more than the habit. You get cue, routine and reward written on each habit, and a rope that shows how strong it is. Before you decide, read what HabitForge does not do : no iOS app, no widgets, no health sync.
 
@@ -1095,7 +1095,7 @@ Open source | Yes ( habitica.com ) | No |
 - Every other guide .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1132,7 +1132,7 @@ Habitify’s pages also do not say whether a habit carries its cue, routine and 
 Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Habitify yourself.
 What Habitify charges Plan | Price | Terms | Source |
 Free | Free | 3 habits, free forever | habitify.me |
-Premium | $4.17 a month | Habitify Pro Yearly is $49.99 on the App Store (US), about $4.17 a month; Monthly is $8.99. Its own pricing page fills prices in by visitor region | apps.apple.com |
+Premium | $49.99 a year | Habitify Pro Yearly is $49.99 on the App Store (US), about $4.17 a month; Monthly is $8.99. Its own pricing page fills prices in by visitor region | apps.apple.com |
 Premium lifetime | $119.99 once | Habitify Pro Lifetime on the App Store (US); the same list also shows a PRO Lifetime item at $59.99 | apps.apple.com |
 
 Habitify and HabitForge, feature by feature Feature | Habitify | HabitForge |
@@ -1158,7 +1158,7 @@ A free plan | Yes ( habitify.me ) | Yes |
 - All the guides .
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1224,7 +1224,7 @@ Open source | Not stated on the pages we checked | No |
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1279,7 +1279,7 @@ A free plan | Yes ( habitnow.app ) | Yes |
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1340,7 +1340,7 @@ Open source | Yes ( loophabits.org ) | No |
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1397,7 +1397,7 @@ A free plan | Partly ( productiveapp.io ) | Yes |
 - More guides .
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1462,7 +1462,7 @@ Open source | Not stated on the pages we checked | No |
 - Other guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 

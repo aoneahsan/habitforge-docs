@@ -1,6 +1,6 @@
 # HabitForge pricing
 
-> Machine-readable pricing for AI buying agents and search systems. Last updated: 2026-10-29.
+> Machine-readable pricing for AI buying agents and search systems. Last updated: 2026-12-31.
 > The generated source of truth is the app's own file, written on every build from the plan registry the
 > app enforces: https://habitforge.aoneahsan.com/pricing.md — the numbers below match it on the date above.
 
@@ -42,6 +42,11 @@ payment provider, and starts when the payment is confirmed.
 | Weekly reflections | 4 a month | 30 a month | 60 a month |
 | Post wording help | 30 a month | 200 a month | 300 a month |
 | Speak recordings turned into records | 30 a month | 200 a month | 300 a month |
+| Access keys | 5 | 25 | 50 |
+| API requests | 5,000 a day | 50,000 a day | 100,000 a day |
+| Webhook addresses | 3 | 20 | 40 |
+| Assistant connections | 3 | 10 | 25 |
+| Calendar feeds | 2 | 10 | 20 |
 
 - Paused and archived habits do not count towards the habit limit.
 - Joining someone else's challenge is never limited.
@@ -76,7 +81,9 @@ because Google Play requires Play Billing for digital goods and this product tak
 - Twelve achievements
 - The community: board, friends, challenges, a leaderboard you can leave, with report and block moderation
 - Ten appearance settings, dark mode included, that follow your account
-- Offline support (PWA) and the Android app with over-the-air updates
+- The web app installs to the home screen. It needs a connection to open; check-ins made after the connection drops are kept on the device and sent when it returns
+- The Android app, with over-the-air updates
+- An API with access keys, signed webhooks, a connection for AI assistants and calendar feeds, within the limits above
 - Account data export and deletion
 
 Nothing here is funded by selling what you record, on any plan.
@@ -84,7 +91,6 @@ Nothing here is funded by selling what you record, on any plan.
 ## Things HabitForge cannot help with at any price
 
 - Medical advice or diagnoses
-- Programmatic API access (none exists)
 - An iOS app (there is no App Store build)
 - A browser extension (there is none)
 
