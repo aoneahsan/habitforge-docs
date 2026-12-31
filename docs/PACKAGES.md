@@ -1,11 +1,17 @@
 # Packages — HabitForge docs
 
-**Last Updated:** 2026-12-22
+**Last Updated:** 2026-12-31
 
-Node 26.14.0 (`.nvmrc`, `engines.node >=26.14.0`), Yarn 4.19.0 (`packageManager`), `npmMinimalAgeGate: 0`.
+Node 26.15.1 (`.nvmrc`, `engines.node >=26.15.1`), Yarn 4.19.0 (`packageManager`), `npmMinimalAgeGate: 0`.
 Direct packages match the latest stable registry releases. Compatible transitive resolutions were refreshed with
 `yarn up -R '*'`. This file is excluded from the published site
 (`docusaurus.config.ts` → docs `exclude`).
+
+**2026-12-31, held: `rtlcss` `~4.5.0`** (in `resolutions`). 4.6.0 leaves the theme's own styles unmirrored in Arabic and Urdu, without an error: the
+back-to-top button, tags and icon gaps. It was live for a few minutes that evening and was taken back. The build now fails on it (`mirrorProblem` in
+`plugins/seo-contract.mts`). **Lift it** when a build with the newest `rtlcss` passes that check.
+
+**2026-12-31:** five more `resolutions` close advisories in the build tools (`tinypool`, `serialize-javascript` twice, `uuid`, `websocket-driver`). Drop each one when Docusaurus asks for that version itself.
 
 **2026-12-22:** five typefaces joined for the languages our own faces do not draw (`@fontsource-variable/noto-sans-sc`,
 `-jp`, `-devanagari`, `-arabic`, `noto-nastaliq-urdu`), each fetched only by its language's pages. TypeScript moved to 7.1,

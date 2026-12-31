@@ -11774,9 +11774,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rtlcss@npm:^4.1.0":
-  version: 4.6.0
-  resolution: "rtlcss@npm:4.6.0"
+"rtlcss@npm:~4.5.0":
+  version: 4.5.0
+  resolution: "rtlcss@npm:4.5.0"
   dependencies:
     escalade: "npm:^3.1.1"
     picocolors: "npm:^1.0.0"
@@ -11784,7 +11784,7 @@ __metadata:
     strip-json-comments: "npm:^3.1.1"
   bin:
     rtlcss: bin/rtlcss.js
-  checksum: 10c0/eaacf2f16df20a96dcd1369fe9bf414b129246ec5f7caf7ef84e7e12f04dde6bdc88310d2856e8e6287b1eaaeba2bbf96202b0c27a3f51193c54adb6cb25b86e
+  checksum: 10c0/36774d833f30ec5afd9b05b142b22068eb2b0a7a912badf1ed8531c8247156ebb95b45e93e8f07313fb9d0b9b7e4712e408cb253c79cbb650d75b24c46ad04e6
   languageName: node
   linkType: hard
 

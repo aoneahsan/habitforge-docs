@@ -12,6 +12,7 @@
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
  * - Every page carries the publisher graph (Person, Zaions, the app with every plan) and the visible "More from Zaions"
  *   band, `/ecosystem/` lists the roster without it, and the home page meets its floor (`seo-contract-pages.mts`).
+ * - Arabic and Urdu ship mirrored theme styles: the back-to-top button stands on the left (`mirrorProblem`).
  * - No client bundle names a local absolute path or a path inside a private repository (`build/assets/js/*.js`).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
@@ -128,6 +129,20 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip, pricingMd
   return problems.map((problem) => `${prefix || '/'} ${problem}`);
 }
 
+/**
+ * Checks that a right-to-left language got the mirrored theme styles. `rtlcss` 4.6.0 left the theme's own modules as they
+ * were, without an error (31 December 2026); the back-to-top button is one of them.
+ *
+ * @param outDir - the locale's output folder
+ * @returns the problem, or null when the styles are mirrored
+ */
+export function mirrorProblem(outDir: string): string | null {
+  const cssDir = path.join(outDir, 'assets', 'css');
+  const css = existsSync(cssDir) ? readdirSync(cssDir).filter((name) => name.endsWith('.css')).map((name) => readFileSync(path.join(cssDir, name), 'utf8')).join('') : '';
+  const button = /\.backToTopButton_\w+\{([^}]*)\}/.exec(css)?.[1] ?? '';
+  return /(?:^|;)left:/.test(button) && !/(?:^|;)right:/.test(button) ? null : 'the theme styles are not mirrored for a right-to-left language (docs/PACKAGES.md, rtlcss)';
+}
+
 /** One language's words, over all its files. */
 function wordsOf(siteDir: string, locale: string): PageWords {
   const said = readFolder(path.join(siteDir, 'src', 'words', locale));
@@ -157,6 +172,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (leak) problems.push(`assets/js/${name}: names the private path "${leak[0]}"`);
   }
   for (const locale of builtLocales) {
+    const unmirrored = ['ar', 'ur'].includes(locale) ? mirrorProblem(path.join(buildDir, locale)) : null;
+    if (unmirrored) problems.push(`/${locale} ${unmirrored}`);
     problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, redirects: [], skip: new Set(), pricingMd, words: wordsOf(siteDir, locale), alternates}));
   }
   if (problems.length > 0) {
