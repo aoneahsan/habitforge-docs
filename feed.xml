@@ -8,6 +8,97 @@
     <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Moving from Do Habits to HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/do-habits</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/do-habits</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from Do Habits to HabitForge: keep the CSV, turn several-times-a-day goals into an amount for the day, and use pause where you used vacation mode.]]></description>
+    </item>
+    <item>
+      <title>Moving from everyday to HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/everyday</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/everyday</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from everyday to HabitForge: no new-tab board or email reminders here. Write down your board's habits, re-add them, and expect a missed day to fray.]]></description>
+    </item>
+    <item>
+      <title>From Habit — Daily Tracker to HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/habit-daily-tracker</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/habit-daily-tracker</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from Habit — Daily Tracker to HabitForge: a plain iPhone tick list becomes a rope on the web and Android. What to do with reminders, quotes and widgets.]]></description>
+    </item>
+    <item>
+      <title>From Habit Tracker: Daily Routine</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-daily-routine</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-daily-routine</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from Habit Tracker: Daily Routine to HabitForge: your records leave the phone for an account. What stays behind, what you gain, and the order to do it.]]></description>
+    </item>
+    <item>
+      <title>From InnerGrow&apos;s Habit Tracker</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-innergrow</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-innergrow</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from InnerGrow's Habit Tracker to HabitForge: Apple Health, widgets and the focus timer stay behind. Targets, diary notes and group habits have a place.]]></description>
+    </item>
+    <item>
+      <title>Moving from HabitBox to HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/habitbox</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/habitbox</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from HabitBox to HabitForge: thirty free habits and a web app, in exchange for an account. How to bring your habits over, and what becomes of the tiles.]]></description>
+    </item>
+    <item>
+      <title>Moving from HabitBull to HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/habitbull</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/habitbull</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from HabitBull to HabitForge: number goals and loose schedules come with you, widgets and Google Fit do not. Export the CSV first, then add them by hand.]]></description>
+    </item>
+    <item>
+      <title>Moving from Strides to HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/strides</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/strides</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from Strides to HabitForge: dated targets stay behind. Bring daily and weekly habits, mark the bad ones as break, and use a challenge for a partner.]]></description>
+    </item>
+    <item>
+      <title>Moving from Way of Life to HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/compare/way-of-life</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/way-of-life</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Moving from Way of Life to HabitForge: export the CSV or JSON on Android, turn red habits into break habits, and move each diary note into the habit’s cue.]]></description>
+    </item>
+    <item>
+      <title>Reminders and notifications</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/features/reminders-and-notifications</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/reminders-and-notifications</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[An in-app bell says what happened while you were away, and your own device raises the reminders: one a day, and one or more for a habit on the days it is due.]]></description>
+    </item>
+    <item>
+      <title>Check-ins and streaks</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/habits/check-ins-and-streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/habits/check-ins-and-streaks</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[A check-in tells HabitForge you did a habit. How runs are counted, how to correct yesterday or skip a day, and why your longest streak stays when a run breaks.]]></description>
+    </item>
+    <item>
+      <title>Create a habit</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/habits/create</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/habits/create</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Create a habit with a name and a schedule, start from a ready one, count or measure it, and write the cue, routine and reward that help it hold.]]></description>
+    </item>
+    <item>
+      <title>Manage habits</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/habits/manage</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/habits/manage</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Each habit has its own page: its rope, its days, its loop and its template. Edit it there, pause it, finish it or delete it, and save your check-ins as a CSV.]]></description>
+    </item>
+    <item>
       <title>Habit templates with numbered days</title>
       <link>https://habitforge-docs.aoneahsan.com/docs/habits/templates</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/habits/templates</guid>
@@ -20,6 +111,13 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/reference/changelog</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[What is new in HabitForge, latest first: templates for courses with numbered days, AI drafts and Speak, card payments, and the rebuild and history before them.]]></description>
+    </item>
+    <item>
+      <title>Privacy and terms</title>
+      <link>https://habitforge-docs.aoneahsan.com/docs/reference/privacy-and-terms</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/reference/privacy-and-terms</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Where to read HabitForge's privacy policy and terms, how sign-in and data work, and how to export or delete your account. Sign-in is Google-only.]]></description>
     </item>
     <item>
       <title>Moving from Habitify to HabitForge</title>
@@ -41,20 +139,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Step-by-step guides for moving to HabitForge from other habit trackers, each with a dated table of prices and features and the sources behind it.]]></description>
-    </item>
-    <item>
-      <title>Moving from Do Habits to HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/compare/do-habits</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/do-habits</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Moving from Do Habits to HabitForge: keep the CSV, turn several-times-a-day goals into one daily check-in, and use pause where you used vacation mode.]]></description>
-    </item>
-    <item>
-      <title>Moving from everyday to HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/compare/everyday</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/everyday</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Moving from everyday to HabitForge: no new-tab board or email reminders here. Write down your board's habits, re-add them, and expect a missed day to fray.]]></description>
     </item>
     <item>
       <title>Moving from Fabulous to HabitForge</title>
@@ -99,20 +183,6 @@
       <description><![CDATA[Moving from Streaks to HabitForge: on an iPhone you lose the widgets and Apple Health and use the web app. Who should not move, and how to bring 24 tasks over.]]></description>
     </item>
     <item>
-      <title>Moving from Strides to HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/compare/strides</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/strides</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Moving from Strides to HabitForge: dated targets stay behind. Bring daily and weekly habits, mark the bad ones as break, and use a challenge for a partner.]]></description>
-    </item>
-    <item>
-      <title>Moving from Way of Life to HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/compare/way-of-life</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/compare/way-of-life</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Moving from Way of Life to HabitForge: export the CSV or JSON on Android, turn red habits into break habits, and move each diary note into the habit’s cue.]]></description>
-    </item>
-    <item>
       <title>Achievements</title>
       <link>https://habitforge-docs.aoneahsan.com/docs/features/achievements</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/achievements</guid>
@@ -153,27 +223,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/getting-started</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Open HabitForge in any browser, sign in with Google, and create your first habit. Sign-in is Google only, and the Android app is on Google Play.]]></description>
-    </item>
-    <item>
-      <title>Create a habit</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/habits/create</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/habits/create</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Create a habit with a name, category, kind and schedule, plus the optional cue, routine, reward, craving and investment fields from The Power of Habit.]]></description>
-    </item>
-    <item>
-      <title>Manage habits</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/habits/manage</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/habits/manage</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Edit a habit's details, pause it while you are away, or delete it for good. Pausing keeps your history; deleting removes the habit permanently.]]></description>
-    </item>
-    <item>
-      <title>Privacy and terms</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/reference/privacy-and-terms</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/reference/privacy-and-terms</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Where to read HabitForge's privacy policy and terms, how sign-in and data work, and how to export or delete your account. Sign-in is Google-only.]]></description>
     </item>
     <item>
       <title>Developers: API, MCP, webhooks, two-step</title>
@@ -307,20 +356,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/community</guid>
       <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[HabitForge's community adds a board, challenges, friends and a leaderboard, with report and block tools. A new profile is visible by default; you can change it.]]></description>
-    </item>
-    <item>
-      <title>Reminders and notifications</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/features/reminders-and-notifications</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/features/reminders-and-notifications</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[An in-app bell tells you what happened while you were away, and your own device raises the reminders: one a day, and one per habit on the days it is due.]]></description>
-    </item>
-    <item>
-      <title>Check-ins and streaks</title>
-      <link>https://habitforge-docs.aoneahsan.com/docs/habits/check-ins-and-streaks</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/docs/habits/check-ins-and-streaks</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[A check-in tells HabitForge you did a habit today. Consecutive check-ins build a streak and earn points, and your longest streak is kept even when a run breaks.]]></description>
     </item>
     <item>
       <title>Levels and points</title>

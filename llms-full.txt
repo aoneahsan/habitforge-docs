@@ -521,6 +521,11 @@ To decide whether to move, start with the comparison page . These guides are for
 - Moving from Strides · last checked 31 December 2026
 - Moving from HabitKit · last checked 31 December 2026
 - Moving from everyday · last checked 31 December 2026
+- Moving from Habit Tracker: Daily Routine · last checked 31 December 2026
+- Moving from Habit Tracker (InnerGrow) · last checked 31 December 2026
+- Moving from HabitBull · last checked 31 December 2026
+- Moving from HabitBox · last checked 31 December 2026
+- Moving from Habit — Daily Tracker · last checked 31 December 2026
 
 ## What HabitForge does not do
 
@@ -547,11 +552,11 @@ Last updated on Dec 20, 2026
 
 Source: https://habitforge-docs.aoneahsan.com/docs/compare/do-habits/
 
-Do Habits is an iPhone tracker for goals you can log several times a day, with Apple Health and a vacation mode. HabitForge counts one check-in per habit per day, on the web and Android.
+Do Habits is an iPhone tracker for goals you can log several times a day, with Apple Health and a vacation mode. HabitForge keeps one line per habit per day, with an amount if you want one, on the web and Android.
 
 ## Many logs a day, or one
 
-If you log the same habit five times a day, or you need Apple Health and your iPhone widgets, stay. HabitForge has no iOS app, no widgets and no health sync ( the full list ).
+If you tap the same habit five times a day and like it that way, or you need Apple Health and your iPhone widgets, stay. HabitForge has no iOS app, no widgets and no health sync ( the full list ).
 
 If the free three habits ran out, the free plan here holds 30. You also get a web and Android app, a rope where Do Habits has a chain, and friends and challenges around it.
 
@@ -561,7 +566,7 @@ If the free three habits ran out, the free plan here holds 30. You also get a we
 
 - Sign in with Google .
 
-- Rethink every multi-log goal. “Drink water, 8 times” becomes one habit you check in once, when the day’s water is done. Create a habit .
+- Turn every multi-log goal into an amount. “Drink water, 8 times” becomes one habit with a goal of 8 glasses. You write the number for the day, and the day is kept at 8. Create a habit .
 
 - Use pause for vacation mode. Pausing a habit keeps its history; the current run starts again when you resume.
 
@@ -597,14 +602,14 @@ Open source | Not stated on the pages we checked | No |
 
 ## Next
 
-- Check-ins and streaks : why one check-in a day.
+- Check-ins and streaks : how a day and an amount are counted.
 
 - Do Habits beside HabitForge .
 
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -628,7 +633,7 @@ If three free habits is not enough, the free plan here holds 30. You also get th
 
 - Re-add them with a cue each, if you know it. Create a habit .
 
-- Use pause where you used skip days. A skipped day on everyday is close to a paused habit here.
+- Skip days work here too. Open the habit, press the day and choose Skipped . For a longer break, pause it .
 
 - Get ready for your first miss to look different. A chain goes back to nothing when it breaks. The rope frays and keeps what you kept .
 
@@ -660,7 +665,7 @@ A free plan | Yes ( everyday.app ) | Yes |
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -712,6 +717,320 @@ A free plan | Partly ( thefabulous.co ) | Yes |
 
 Edit this page
 Last updated on Dec 20, 2026
+
+---
+
+# Moving from Habit — Daily Tracker to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habit-daily-tracker/
+
+Habit — Daily Tracker is a simple iPhone list with streaks, graphs and a quote on each habit. HabitForge runs in a browser and on Android, and draws a rope where that app counts a streak.
+
+## On an iPhone, think twice
+
+If you mark habits done from the notification, or put a reminder off for an hour, stay. HabitForge has no iOS app and no widgets , and its reminders only open the app.
+
+Come over if you are moving to Android or work at a computer, if a missed day should fray a rope and not end a chain, or if you want friends and challenges.
+
+## Bringing your habits
+
+- Take screenshots of your graphs. The pages we read do not mention an export, and nothing can be brought across by file.
+
+- Sign in with Google . On an iPhone, add HabitForge to the home screen from the browser.
+
+- Add each habit by hand. Create a habit .
+
+- Put the quote where it does some work. If it is why you started, write it under Craving on that habit.
+
+- Choose reminder times you can act on at once. There is no button to put one off, so pick the hour when you are free.
+
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Habit — Daily Tracker yourself.
+What Habit — Daily Tracker charges Plan | Price | Terms | Source |
+Free | Free | Free to start, without advertising | apps.apple.com |
+Habit Premium | Amount not stated | The App Store lists Habit Premium at $19.99 without stating a period, and an AppLife Annual Subscription at $29.99 | apps.apple.com |
+
+Habit — Daily Tracker and HabitForge, feature by feature Feature | Habit — Daily Tracker | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( apps.apple.com ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Yes ( habitdaily.app ) | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( apps.apple.com ) | Yes |
+Friends, challenges or a feed | Not stated on the pages we checked | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Not stated on the pages we checked | Yes |
+iOS app | Yes ( apps.apple.com ) | No |
+Check in offline | Not stated on the pages we checked | Yes |
+Export your data | Not stated on the pages we checked | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Yes ( apps.apple.com ) | No |
+Health or wearable sync | Not stated on the pages we checked | No |
+A free plan | Yes ( apps.apple.com ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks : what a day counts as.
+
+- Habit — Daily Tracker beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 31, 2026
+
+---
+
+# Moving from Habit Tracker: Daily Routine to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-daily-routine/
+
+Habit Tracker: Daily Routine is a plain Android tracker with no sign-up: a list, a tick, a month calendar. HabitForge needs a Google sign-in and works in a browser as well.
+
+## What you give up
+
+If you like that nothing leaves your phone and there is no account to make, stay. HabitForge keeps your records on our servers so that they open on every device you sign in on. It has no home screen widgets and no iOS app either.
+
+Come over if you want the same habits at your desk, a rope that shows how strong each one is, a place to write what sets it off, and friends or challenges around it.
+
+## Bringing your habits
+
+- Leave the old app installed for now. Its pages do not mention an export, so its calendar is your only record of the days before today.
+
+- Sign in with Google .
+
+- Go down your list and add each habit. If you picked yours from that app’s ready-made list, look at the ready habits at the top of our form first.
+
+- Set the same reminder time on each habit you had one for. How reminders work .
+
+- Finish habits instead of archiving them. A finished habit leaves Today and keeps its rope.
+
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Habit Tracker: Daily Routine yourself.
+What Habit Tracker: Daily Routine charges Plan | Price | Terms | Source |
+Free | Free | Free to download and use; no sign-up | play.google.com |
+Premium | Amount not stated | A subscription or a one-time lifetime purchase that unlocks more habits; the amount is not stated on the pages we checked | play.google.com |
+
+Habit Tracker: Daily Routine and HabitForge, feature by feature Feature | Habit Tracker: Daily Routine | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( play.google.com ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Not stated on the pages we checked | Yes |
+Pause a habit and come back | Partly ( play.google.com ) | Yes |
+Reminders | Yes ( play.google.com ) | Yes |
+Friends, challenges or a feed | Not stated on the pages we checked | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Yes ( play.google.com ) | Yes |
+iOS app | Not stated on the pages we checked | No |
+Check in offline | Yes ( play.google.com ) | Yes |
+Export your data | Not stated on the pages we checked | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Not stated on the pages we checked | No |
+Health or wearable sync | Not stated on the pages we checked | No |
+A free plan | Yes ( play.google.com ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks : what a day counts as.
+
+- Habit Tracker: Daily Routine beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 31, 2026
+
+---
+
+# Moving from Habit Tracker by InnerGrow to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-innergrow/
+
+InnerGrow’s Habit Tracker lives on Apple devices: Apple Health fills habits in, and widgets sit on the Lock Screen. HabitForge runs in the browser and on Android, and every check-in is one you make.
+
+## Apple Health decides it
+
+If your steps, water and sleep tick themselves off, stay. HabitForge has no health sync, no widgets and no iOS app , and no mood log or focus timer.
+
+Come over if you are leaving Apple devices, or if you want the reason written on the habit: its cue, its routine and its reward, beside a rope that shows how it is holding.
+
+## Bringing your habits
+
+- Write down your targets before you go, with their units. Each becomes a goal for the day , such as 8 glasses or 30 minutes.
+
+- Sign in with Google in Safari, or on your Android phone.
+
+- Leave out what Apple Health was counting, unless you are glad to write the number yourself.
+
+- Turn a group habit into a challenge. The others need accounts, and then a challenge works on any device.
+
+- Keep the diary going in day notes. Open a habit, press the day and write a line . Only you can read it.
+
+- Mark a habit you are quitting as break. Then write down what sets it off.
+
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check Habit Tracker (InnerGrow) yourself.
+What Habit Tracker (InnerGrow) charges Plan | Price | Terms | Source |
+Free | Free | Free with in-app purchases | apps.apple.com |
+Monthly Premium | $4.99 a month | App Store in-app purchase list, US | apps.apple.com |
+Habit Premium Yearly | $7.99 a year | The same list also shows Enhance Yourself at $9.99 and Habit Promo at $14.99 with no period named | apps.apple.com |
+Lifetime Member | $17.99 once | A Lifetime Family item is also listed at $12.99 | apps.apple.com |
+
+Habit Tracker (InnerGrow) and HabitForge, feature by feature Feature | Habit Tracker (InnerGrow) | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( apps.apple.com ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Yes ( apps.apple.com ) | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( apps.apple.com ) | Yes |
+Friends, challenges or a feed | Yes ( apps.apple.com ) | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Not stated on the pages we checked | Yes |
+iOS app | Yes ( apps.apple.com ) | No |
+Check in offline | Not stated on the pages we checked | Yes |
+Export your data | Not stated on the pages we checked | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Partly ( apps.apple.com ) | Yes |
+Home screen widgets | Yes ( apps.apple.com ) | No |
+Health or wearable sync | Yes ( apps.apple.com ) | No |
+A free plan | Yes ( apps.apple.com ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks : what a day counts as.
+
+- Habit Tracker by InnerGrow beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 31, 2026
+
+---
+
+# Moving from HabitBox to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habitbox/
+
+HabitBox is a tile for every day on your phone, with neither an account nor advertising, free for two habits. HabitForge is free for thirty, on the web and Android, and it needs an account.
+
+## An account for more room
+
+If your habits belong on your phone and nowhere else, stay. HabitBox asks for no account, has widgets, and can sync to your own iCloud. HabitForge does none of those , and it shows our other products in a small space of their own.
+
+Come over if you keep running into the limit of two, you want to check in from a computer, or you want other people beside you.
+
+## Bringing your habits
+
+- Make a backup in HabitBox if your plan includes it. HabitForge cannot read the file, but it holds your history.
+
+- Sign in with Google , then choose who can see your profile . A new one is public until you change it.
+
+- Add your habits, and the ones you left out for lack of room. Start with three or four all the same. Create a habit .
+
+- Look for the grid under The month. The habit list can show one line for each habit and one mark for each day.
+
+- Correct a day the same way, by pressing it. Here a day closes after two more .
+
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitBox yourself.
+What HabitBox charges Plan | Price | Terms | Source |
+Free | Free | 2 active habits and 1 reminder per habit; charts included | habitbox.app |
+HabitBox Plus | Amount not stated | The site shows prices only in the app; the App Store lists Plus at $2.99, $5.00 and $15.00, Plus Unlimited at $19.99 and Plus Lifetime from $19.99 to $89.99 without stating periods | apps.apple.com |
+
+HabitBox and HabitForge, feature by feature Feature | HabitBox | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( habitbox.app ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Yes ( apps.apple.com ) | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( habitbox.app ) | Yes |
+Friends, challenges or a feed | Not stated on the pages we checked | Yes |
+Web app | No ( habitbox.app ) | Yes |
+Android app | Yes ( habitbox.app ) | Yes |
+iOS app | Yes ( habitbox.app ) | No |
+Check in offline | Not stated on the pages we checked | Yes |
+Export your data | Yes ( habitbox.app ) | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Yes ( apps.apple.com ) | No |
+Health or wearable sync | Not stated on the pages we checked | No |
+A free plan | Yes ( habitbox.app ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks : what a day counts as.
+
+- HabitBox beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 31, 2026
+
+---
+
+# Moving from HabitBull to HabitForge
+
+Source: https://habitforge-docs.aoneahsan.com/docs/compare/habitbull/
+
+HabitBull is a long-running Android tracker with number goals, loose schedules and many reminders a day. Most of that has a place in HabitForge. Its widgets and Google Fit do not.
+
+## What fits and what does not
+
+If you check in from the home screen or the lock screen, or Google Fit fills in your numbers, stay. HabitForge has no widgets and no health sync .
+
+Come over if you want your habits in a browser too, the cue and the reward written on each one, a rope in place of a percentage, and people to do it with.
+
+## Bringing your habits
+
+- Export the CSV from HabitBull. HabitForge cannot read it. Keep it as your record and as the list to work from.
+
+- Sign in with Google .
+
+- Add the yes or no habits first. For twice a week, choose Some days a week ; for every second day, Every other day . Create a habit .
+
+- Give the number habits a goal for the day. A goal for a whole week or month has no match here, so divide it or leave it out.
+
+- Set only the reminders you act on. A habit can have several times , but not a repeat inside a time window.
+
+Last checked 31 December 2026. Prices and features change, so every fact links to the page it came from. Check HabitBull yourself.
+What HabitBull charges Plan | Price | Terms | Source |
+Free | Free | Free with in-app purchases | play.google.com |
+Premium | Amount not stated | The amount is not stated on the pages we checked | play.google.com |
+
+HabitBull and HabitForge, feature by feature Feature | HabitBull | HabitForge |
+Cue, routine and reward written on each habit | Not stated on the pages we checked | Yes |
+A picture of the habit beyond a streak number | Yes ( play.google.com ) | Yes |
+A missed day leaves the kept days in place | Not stated on the pages we checked | Yes |
+Habits you want to stop | Yes ( play.google.com ) | Yes |
+Pause a habit and come back | Not stated on the pages we checked | Yes |
+Reminders | Yes ( play.google.com ) | Yes |
+Friends, challenges or a feed | Not stated on the pages we checked | Yes |
+Web app | Not stated on the pages we checked | Yes |
+Android app | Yes ( play.google.com ) | Yes |
+iOS app | Not stated on the pages we checked | No |
+Check in offline | Not stated on the pages we checked | Yes |
+Export your data | Yes ( play.google.com ) | Yes |
+AI drafts and reflections | Not stated on the pages we checked | Yes |
+A per-seat household plan | Not stated on the pages we checked | Yes |
+Home screen widgets | Yes ( play.google.com ) | No |
+Health or wearable sync | Yes ( play.google.com ) | No |
+A free plan | Yes ( play.google.com ) | Yes |
+Open source | Not stated on the pages we checked | No |
+
+## Next
+
+- Check-ins and streaks : what a day counts as.
+
+- HabitBull beside HabitForge .
+
+- All the guides .
+
+Edit this page
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1151,7 +1470,7 @@ Last updated on Dec 20, 2026
 
 Source: https://habitforge-docs.aoneahsan.com/docs/compare/strides/
 
-Strides tracks numbers and dated targets as well as habits, with a pace that tells you whether you are on track. HabitForge tracks whether you showed up, so “12 books by June” has no place here.
+Strides tracks numbers and dated targets as well as habits, with a pace that tells you whether you are on track. HabitForge tracks each day, with an amount if you want one, so “20 pages a day” fits and “12 books by June” does not.
 
 ## Targets or habits
 
@@ -1165,7 +1484,7 @@ Come over if the habits were always the part that mattered: the cue, routine and
 
 - Sign in with Google .
 
-- Bring only the daily and weekly habits. Leave the dated goals and the number trackers behind. A bad habit you tracked is break here. Create a habit .
+- Bring only the daily and weekly habits. Leave the dated goals behind. A number you want to reach each day can come: give the habit a goal for the day. A bad habit you tracked is break here. Create a habit .
 
 - Replace your accountability partner with a challenge. On Strides that runs through iCloud on Apple devices. Here, a challenge works between anyone with an account, on Android or the web.
 
@@ -1205,7 +1524,7 @@ Open source | Not stated on the pages we checked | No |
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1229,7 +1548,7 @@ Come over if the notes have turned into the useful part. Here the trigger lives 
 
 - Re-add each habit. Every one you were marking red is a break habit here. Create a habit .
 
-- Copy your best diary note into the cue. Pick the note that names what set it off most often. That sentence is the cue.
+- Copy your best diary note into the cue. Pick the note that names what set it off most often. That sentence is the cue. New notes go on the day itself, on the habit’s page.
 
 - Set a daily reminder . It stands in for the widgets, Siri and Shortcuts you had on Apple devices.
 
@@ -1261,7 +1580,7 @@ A free plan | Yes ( apps.apple.com ) | Yes |
 - All the guides .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -1755,7 +2074,7 @@ HabitForge ships light and dark themes plus a customiser for appearance, accent 
 
 ## 📄️Reminders and notifications
 
-An in-app bell tells you what happened while you were away, and your own device raises the reminders: one a day, and one per habit on the days it is due.
+An in-app bell says what happened while you were away, and your own device raises the reminders: one a day, and one or more for a habit on the days it is due.
 
 ## 📄️Tours & how it works
 
@@ -2010,7 +2329,7 @@ has stopped counting would be worse than silence.
 - The same switch governs it. Turning Daily reminders off in Settings turns every per-habit reminder off
 too — there is no second place to look.
 
-- One nudge a day at most, per habit , and turning any of them off never affects your streak.
+- One nudge at each time you set. Add another time gives a habit a second or a third, and turning any of them off never affects your streak.
 
 ## Email
 
@@ -2035,7 +2354,7 @@ two; emails about your account’s security and access keys always arrive.
 - Privacy and terms — what is collected and why.
 
 Edit this page
-Last updated on Sep 1, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -2199,11 +2518,11 @@ Create a habit or start one from a template, check in, and read what the rope sa
 
 ## 📄️Create a habit
 
-Create a habit with a name, category, kind and schedule, plus the optional cue, routine, reward, craving and investment fields from The Power of Habit.
+Create a habit with a name and a schedule, start from a ready one, count or measure it, and write the cue, routine and reward that help it hold.
 
 ## 📄️Check-ins & streaks
 
-A check-in tells HabitForge you did a habit today. Consecutive check-ins build a streak and earn points, and your longest streak is kept even when a run breaks.
+A check-in tells HabitForge you did a habit. How runs are counted, how to correct yesterday or skip a day, and why your longest streak stays when a run breaks.
 
 ## 📄️Rope strength
 
@@ -2215,7 +2534,7 @@ Points come from check-ins and achievements across all your habits, and enough o
 
 ## 📄️Manage habits
 
-Edit a habit's details, pause it while you are away, or delete it for good. Pausing keeps your history; deleting removes the habit permanently.
+Each habit has its own page: its rope, its days, its loop and its template. Edit it there, pause it, finish it or delete it, and save your check-ins as a CSV.
 
 ## 📄️Templates
 
@@ -2239,7 +2558,21 @@ A check-in is how you tell HabitForge you did a habit. Each day a habit is due, 
 
 - Miss a due day and the streak resets — the rope starts to fray.
 
-Streaks count consecutive on-schedule days, so a habit scheduled for weekdays is not broken by skipping a weekend it was not due.
+Streaks count consecutive on-schedule days, so a habit scheduled for weekdays is not broken by skipping a weekend it was not due. For a habit you do a number of days a week, any days count, and the run breaks only when a week ends short.
+
+## Correct a day, or skip one
+
+Open a habit to see its month, then press a day. Today and the two days before it can still be changed; after that a day is closed.
+
+- Kept or Not kept , for a check-in you forgot or one you pressed by mistake. When yesterday has nothing marked, Today says so and opens it for you.
+
+- Skipped for travel, illness, or a gym that is shut. A skipped day adds nothing to the run and breaks nothing.
+
+- A note of up to 200 characters. Nobody else sees it.
+
+## Habits you count or measure
+
+A habit can have a goal for the day, such as 8 glasses or 20 pages. Write the amount on its page, and change it as the day goes on. The day is kept when you reach the goal.
 
 ## Your longest streak is kept
 
@@ -2267,12 +2600,14 @@ Check-ins earn points that accumulate across all your habits. Points raise your 
 
 - Levels and points — how points become a level.
 
+- Manage habits — what else is on a habit's page.
+
 - Achievements — the four streak lengths that unlock one, from 7 days to 365.
 
 - Analytics — your week at a glance.
 
 Edit this page
-Last updated on Sep 1, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -2280,19 +2615,27 @@ Last updated on Sep 1, 2026
 
 Source: https://habitforge-docs.aoneahsan.com/docs/habits/create/
 
-A habit in HabitForge is something you want to build, break, or maintain, tracked on a schedule you choose. Creating one is a single form: give it a name and a schedule, and optionally describe the behaviour using the habit-loop fields.
+A habit in HabitForge is something you want to build, break, or maintain, tracked on a schedule you choose. A name and its days are enough to save. The rest of the form is there when you want it.
 
 ## The basics
 
 - Name — what the habit is, in plain words. "Drink water after waking" is clearer than "Be healthy".
 
-- Category — used to group and colour your habits.
+- Schedule — every day, weekdays, weekends, the days you pick, every other day, or a number of days a week. With the last one any days count.
+
+That is enough to save. The habit appears on your dashboard, ready for its first check-in.
+
+Not sure how to word it? Press one of the ready habits at the top, such as Ten minutes reading . It fills in the form, and you can change every line before you save.
+
+## Make it hold
 
 - Type — build a new habit, break an old one, or maintain one you already have.
 
-- Schedule — how often the habit should happen (for example daily, or specific days of the week).
+- Category — used to group and colour your habits.
 
-That is enough to save. The habit appears on your dashboard, ready for its first check-in.
+- Count or measure it — a goal for the day and what it is made of, such as 20 pages. The day is kept when you reach it.
+
+- Reminder — one time or several on the days it is due.
 
 Following a course, a book or a routine that says what to do on each day? Start from a template and the habit brings its numbered days with it.
 
@@ -2310,7 +2653,7 @@ HabitForge is built around the cue → routine → reward loop from Charles Duhi
 
 - Investment — what you put in to make it stick.
 
-These fields are optional, but filling in a concrete cue and reward tends to keep a habit alive longer than the name alone.
+The answers keep their bold, their lists and their paragraphs. These fields are optional, but filling in a concrete cue and reward tends to keep a habit alive longer than the name alone.
 
 ## Tips
 
@@ -2331,7 +2674,7 @@ These fields are optional, but filling in a concrete cue and reward tends to kee
 - Manage habits — edit, pause, or delete.
 
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -2390,7 +2733,19 @@ Last updated on Sep 1, 2026
 
 Source: https://habitforge-docs.aoneahsan.com/docs/habits/manage/
 
-Every habit has a menu for changing it after you create it: edit, pause, or delete. Open a habit's menu (the ⋮ button on its card) to choose one.
+Every habit has a page of its own, and everything you can do to it is there. Press a habit's name on Today or in the list to open it. The page has its own address, so you can bookmark it.
+
+## What is on the page
+
+- Its rope , with the check-in button beside it. Rope as a picture saves an image to share, with the habit's name or without it.
+
+- Its days , a month at a time. Press one to read it, correct it or skip it .
+
+- The loop , its schedule, its goal and its reminder, each with an edit link that brings you back here.
+
+- Its template , if it follows a course. Put one on, change it or take it off at any time.
+
+To see every habit at once, choose The month in the list: one line for each habit, one mark for each day.
 
 ## Edit
 
@@ -2399,6 +2754,14 @@ Change a habit's name, category, type, schedule, or any of the habit-loop fields
 ## Pause
 
 Pausing takes a habit off your daily list without losing your history. Use it when a habit does not apply for a while — travel, illness, a season change. Its history and points stay intact, and you can resume it any time. A paused habit is not counted as missed while it is paused. Resuming does start the run again from zero , so a pause protects what you have already earned rather than the streak you were on.
+
+## Finish
+
+For a habit you no longer need to track, because it now happens by itself or the course is over. It leaves Today and moves to Finished with its rope as it is. You can take it up again later.
+
+## Save your check-ins as a spreadsheet
+
+In Settings, under Account , press Save the CSV . The file has one line for each check-in: the date, the habit, its category, the amount and your note. It opens in Excel, Numbers or Google Sheets.
 
 ## Delete
 
@@ -2410,7 +2773,7 @@ Deleting removes the habit and its history permanently, including your place in 
 
 - Edit the schedule rather than starting over. Changing days keeps the habit's history and rope.
 
-- Delete to declutter. If a habit no longer fits your life, removing it keeps your dashboard focused.
+- Finish rather than delete. A finished habit is out of the way and its history stays.
 
 ## Where to next
 
@@ -2421,7 +2784,7 @@ Deleting removes the habit and its history permanently, including your place in 
 - Account and data — deleting your whole account.
 
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -2485,6 +2848,16 @@ The first one is Arabic Language: The Complete Course , 180 days that follow the
 - Press the start button. This step takes an account.
 
 It counts as one habit on your plan. Pause it, rename it or delete it like any other.
+
+## On a habit you have
+
+A template can go onto a habit you already keep. Open the habit and press Choose a template . Before anything changes, the page says what will change and what will stay: the name, the loop, the schedule, the reminder, every check-in and the run all stay.
+
+- Change it puts the present one aside on the day you had reached.
+
+- Remove it takes the numbered days off and leaves the habit as it was.
+
+- Come back to it and choose: go on from the day you left, or start again.
 
 ## Follow it day by day
 
@@ -2572,6 +2945,26 @@ How to get help with HabitForge: the in-app contact form, email the author, or o
 Source: https://habitforge-docs.aoneahsan.com/docs/reference/changelog/
 
 What is new in HabitForge, latest first. These notes mirror the app's release notes, so what you read here matches what shipped.
+
+## Web — 2026-12-31 — Every habit has its own page
+
+Press a habit's name to open it. Its rope, its days, its loop and its template are on one page, and each part can be edited from there.
+
+- Days: correct today and the two days before it, skip a day without breaking the run, or leave yourself a note.
+
+- Schedules and goals: every other day, or a number of days a week. A habit can have an amount to reach, such as 8 glasses, and more than one reminder.
+
+- Templates: put one on a habit you already keep, change it or take it off. Come back later and go on from the day you left.
+
+- What you write in the loop keeps its bold, its lists and its paragraphs.
+
+- The list can show the whole month. A habit you are done with can be finished instead of deleted.
+
+- To take with you: the rope as a picture, and your check-ins as a CSV.
+
+Speak now sits in a small bar at the bottom of the screen, which you can hide. The Android app gets all of this with its next release.
+
+Details: Manage habits .
 
 ## Web — 2026-12-31 — The Arabic course has a full page, and there is a page on offering yours
 
@@ -2812,7 +3205,7 @@ The in-app pages are the source of truth. If anything here differs from them, fo
 
 ## Export and deletion
 
-- Export your data from Settings.
+- Export your data from Settings: everything as one file, or your check-ins as a spreadsheet .
 
 - Delete your account from Settings or the delete-account page . Deletion removes your habits, check-ins, community posts, and profile. A template you sent that we published stays, without your name. It cannot be undone.
 
@@ -2825,7 +3218,7 @@ The in-app pages are the source of truth. If anything here differs from them, fo
 - Manage habits — pause or delete individual habits.
 
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 31, 2026
 
 ---
 

@@ -8,6 +8,97 @@
     <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ja/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Do HabitsからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/do-habits</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/do-habits</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Do HabitsからHabitForgeへ移る手順です。CSVを保管し、1日に何度も記録する目標を1日の量に変え、休暇モードの代わりに一時停止を使います。]]></description>
+    </item>
+    <item>
+      <title>everydayからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/everyday</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/everyday</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[everydayからHabitForgeへ移る手順です。新しいタブのボードもメールのリマインダーもありません。習慣を書き出して登録し直します。休んだ日はロープがほつれます。]]></description>
+    </item>
+    <item>
+      <title>Habit — Daily TrackerからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habit-daily-tracker</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habit-daily-tracker</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Habit — Daily TrackerからHabitForgeへ移る手順です。iPhoneのシンプルなチェックリストが、WebとAndroidのロープになります。リマインダー、名言、ウィジェットをどうするかも説明します。]]></description>
+    </item>
+    <item>
+      <title>Habit Tracker: Daily RoutineからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habit-tracker-daily-routine</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habit-tracker-daily-routine</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Habit Tracker: Daily RoutineからHabitForgeへ移る手順です。記録の置き場所は、スマホの中からアカウントに変わります。移せないもの、得られるもの、進める順番をまとめました。]]></description>
+    </item>
+    <item>
+      <title>Habit Tracker by InnerGrowからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habit-tracker-innergrow</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habit-tracker-innergrow</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[InnerGrowのHabit TrackerからHabitForgeへ移る手順です。ヘルスケア、ウィジェット、集中タイマーは移せません。目標、日記のメモ、グループの習慣には置き場所があります。]]></description>
+    </item>
+    <item>
+      <title>HabitBoxからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitbox</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitbox</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitBoxからHabitForgeへ移る手順です。アカウントが必要になる代わりに、無料で30件の習慣とWebアプリが使えます。習慣の移し方と、タイルのマス目の代わりになるものを説明します。]]></description>
+    </item>
+    <item>
+      <title>HabitBullからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitbull</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/habitbull</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitBullからHabitForgeへ移る手順です。数値の目標とゆるやかな予定は移せますが、ウィジェットとGoogle Fitは移せません。先にCSVを書き出し、習慣は手で登録します。]]></description>
+    </item>
+    <item>
+      <title>StridesからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/strides</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/strides</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[StridesからHabitForgeへ移る手順です。期日のある目標は移せません。毎日と毎週の習慣を移し、悪い習慣は「やめる」にして、見守り役の代わりにチャレンジを使います。]]></description>
+    </item>
+    <item>
+      <title>Way of LifeからHabitForgeへの乗り換え</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/way-of-life</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/way-of-life</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Way of LifeからHabitForgeへ移る手順です。AndroidでCSVかJSONを書き出し、赤い習慣は「やめる」の習慣に、日記のメモは習慣のきっかけに移します。]]></description>
+    </item>
+    <item>
+      <title>リマインダーと通知：ベルと端末のお知らせ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/reminders-and-notifications</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/reminders-and-notifications</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[離れている間のことはアプリ内のベルが、リマインダーはお使いの端末が知らせます。リマインダーには、1日1回のものと、習慣の予定の日に1回以上届くものがあります。]]></description>
+    </item>
+    <item>
+      <title>チェックインと連続記録のしくみ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/check-ins-and-streaks</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/check-ins-and-streaks</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[チェックインは、習慣を達成したと伝えることです。連続記録の数え方、昨日の記録の直し方、1日をスキップする方法、途切れても最長の連続記録が残る理由を説明します。]]></description>
+    </item>
+    <item>
+      <title>習慣を作る：名前、予定、習慣ループ</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/create</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/create</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[名前と予定だけで習慣を作れます。用意された習慣から始める方法、数や量で記録する方法、長続きを助けるきっかけ、ルーティン、ごほうびの書き方も説明します。]]></description>
+    </item>
+    <item>
+      <title>習慣を管理する：編集、一時停止、削除</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/manage</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/manage</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[習慣には、それぞれ専用のページがあります。ロープ、日ごとの記録、ループ、テンプレートがそろい、編集、一時停止、終了、削除もここからです。チェックインはCSVで保存できます。]]></description>
+    </item>
+    <item>
       <title>番号付きの日がある習慣テンプレート</title>
       <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/templates</guid>
@@ -20,6 +111,13 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/changelog</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[HabitForgeの変更を新しい順に載せています。番号付きの日があるテンプレート、AIの下書きとSpeak、カードでの支払い、その前の作り直しとそれまでの歩み。]]></description>
+    </item>
+    <item>
+      <title>HabitForgeのプライバシーと規約の要点</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/privacy-and-terms</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/privacy-and-terms</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[HabitForgeのプライバシーポリシーと利用規約がある場所、ログインとデータの扱い、書き出しとアカウントの削除の方法です。ログイン方法はGoogleだけです。]]></description>
     </item>
     <item>
       <title>HabitifyからHabitForgeへの乗り換え</title>
@@ -41,20 +139,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[ほかの習慣トラッカーからHabitForgeへ移る手順を、アプリごとに説明します。どのガイドにも、日付の付いた料金と機能の表と、その出典を載せています。]]></description>
-    </item>
-    <item>
-      <title>Do HabitsからHabitForgeへの乗り換え</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/do-habits</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/do-habits</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Do HabitsからHabitForgeへ移る手順です。CSVを保管し、1日に何度も記録する目標を1日1回のチェックインにまとめ、休暇モードの代わりに一時停止を使います。]]></description>
-    </item>
-    <item>
-      <title>everydayからHabitForgeへの乗り換え</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/everyday</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/everyday</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[everydayからHabitForgeへ移る手順です。新しいタブのボードもメールのリマインダーもありません。習慣を書き出して登録し直します。休んだ日はロープがほつれます。]]></description>
     </item>
     <item>
       <title>FabulousからHabitForgeへの乗り換え</title>
@@ -99,20 +183,6 @@
       <description><![CDATA[StreaksからHabitForgeへ移る手順です。iPhoneではWebアプリになり、ウィジェットとヘルスケア連携はなくなります。24件のタスクの移し方も説明します。]]></description>
     </item>
     <item>
-      <title>StridesからHabitForgeへの乗り換え</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/strides</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/strides</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[StridesからHabitForgeへ移る手順です。期日のある目標は移せません。毎日と毎週の習慣を移し、悪い習慣は「やめる」にして、見守り役の代わりにチャレンジを使います。]]></description>
-    </item>
-    <item>
-      <title>Way of LifeからHabitForgeへの乗り換え</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/way-of-life</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/compare/way-of-life</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Way of LifeからHabitForgeへ移る手順です。AndroidでCSVかJSONを書き出し、赤い習慣は「やめる」の習慣に、日記のメモは習慣のきっかけに移します。]]></description>
-    </item>
-    <item>
       <title>実績：12個すべての条件とポイント</title>
       <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/achievements</link>
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/achievements</guid>
@@ -153,27 +223,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/getting-started</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[どのブラウザでもHabitForgeを開き、Googleでログインして、最初の習慣を作るまでの手順です。AndroidアプリはGoogle Playにあります。]]></description>
-    </item>
-    <item>
-      <title>習慣を作る：名前、予定、習慣ループ</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/create</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/create</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[習慣を作るときの入力欄を説明します。名前、カテゴリー、種類、予定と、The Power of Habitにもとづく任意の欄（きっかけ、ルーティン、ごほうび、欲求、投資）です。]]></description>
-    </item>
-    <item>
-      <title>習慣を管理する：編集、一時停止、削除</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/manage</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/manage</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[習慣の内容を編集する、離れている間は一時停止する、完全に削除する、の3つを説明します。一時停止なら履歴は残り、削除すると習慣は元に戻せません。]]></description>
-    </item>
-    <item>
-      <title>HabitForgeのプライバシーと規約の要点</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/reference/privacy-and-terms</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/reference/privacy-and-terms</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[HabitForgeのプライバシーポリシーと利用規約がある場所、ログインとデータの扱い、書き出しとアカウントの削除の方法です。ログイン方法はGoogleだけです。]]></description>
     </item>
     <item>
       <title>開発者向け：API、MCP、Webhook</title>
@@ -307,20 +356,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/community</guid>
       <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[掲示板、チャレンジ、友だち、ランキングと、通報やブロックの方法を説明します。新しいプロフィールは初めから公開されていますが、設定でいつでも変えられます。]]></description>
-    </item>
-    <item>
-      <title>リマインダーと通知：ベルと端末のお知らせ</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/features/reminders-and-notifications</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/features/reminders-and-notifications</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[離れている間のことはアプリ内のベルが、リマインダーはお使いの端末が知らせます。リマインダーには、1日1回のものと、予定の日に届く習慣ごとのものがあります。]]></description>
-    </item>
-    <item>
-      <title>チェックインと連続記録のしくみ</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/habits/check-ins-and-streaks</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/habits/check-ins-and-streaks</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[チェックインは、今日その習慣を達成したと伝えることです。続けると連続記録が伸び、ポイントが付きます。途切れても、最長の連続記録は消えずに残ります。]]></description>
     </item>
     <item>
       <title>レベルとポイント：鍛冶場の10段階</title>
