@@ -5,7 +5,7 @@ description: Follow a course or a routine by its numbered days. Choose a templat
 sidebar_label: Templates
 sidebar_position: 6
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habits
@@ -48,6 +48,8 @@ If the connection drops while the page is open, ticks and finished days are kept
 
 For a course, a book or a routine that is not on the list, open Templates and press **Send a template**.
 
+[Put your course here](https://habitforge.aoneahsan.com/templates/offer-yours) explains the whole of it for somebody deciding: what we ask for, how we read it, what happens next and what stays yours. It has an email button too, for asking without an account.
+
 Type the days, one line each, with `;` between two things on the same day. A colon puts one thing under another. Pasting from a spreadsheet works: each row becomes a day.
 
 ```text
@@ -65,6 +67,8 @@ We read every template before it goes on the list. The bell tells you what we de
 ## What everybody can see {#what-everybody-can-see}
 
 A template's page shows its name, who wrote it, how many days it has and the topics it covers. The full list of days opens when you start, because it belongs to whoever wrote it. If that is you and you want the page corrected or taken down, write to us from the page itself.
+
+The course page also shows what the timetable is like, all 180 days as one picture, and what its author can ask us to change.
 
 ## Where to next {#where-to-next}
 

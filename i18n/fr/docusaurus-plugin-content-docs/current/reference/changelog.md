@@ -5,7 +5,7 @@ description: "Les nouveautés de HabitForge, de la plus récente à la plus anci
 sidebar_label: "Journal des modifications"
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - journal des modifications
@@ -19,6 +19,12 @@ keywords:
 # Journal des modifications
 
 **Les nouveautés de HabitForge, de la plus récente à la plus ancienne.** Ces notes reprennent les notes de version de l’application : ce que vous lisez ici correspond donc à ce qui est sorti.
+
+## Web, 2026-12-31 : le cours d’arabe a sa page complète, et une autre explique comment proposer le vôtre {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) dit maintenant ce que le cours a de bon : une nouvelle leçon par jour et jamais deux, quatre façons de travailler chacune, et les 180 jours en une image. Elle se termine par ce que son auteur peut nous demander de changer.
+
+[Mettez votre cours ici](https://habitforge.aoneahsan.com/templates/offer-yours) est nouvelle. Elle explique comment un cours, un livre ou une routine arrive sur la liste, et ce qui reste à la personne qui l’a fait.
 
 ## Web, 2026-12-23 : Annuler fonctionne quand le panneau de Speak est ouvert {#web--2026-12-23--undo-in-speak-works-again}
 

@@ -5,7 +5,7 @@ description: "Siga um curso ou uma rotina pelos dias numerados. Escolha um model
 sidebar_label: Modelos
 sidebar_position: 6
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - hábitos
@@ -48,6 +48,8 @@ Se a conexão cair com a página aberta, as marcações e os dias concluídos fi
 
 Para um curso, um livro ou uma rotina que não está na lista, abra Modelos e aperte **Enviar um modelo**.
 
+[Coloque seu curso aqui](https://habitforge.aoneahsan.com/templates/offer-yours) explica tudo para quem ainda está decidindo: o que pedimos, como lemos, o que acontece depois e o que continua seu. Também tem um botão de e-mail, para perguntar sem conta.
+
 Digite os dias, uma linha para cada, com `;` entre duas coisas do mesmo dia. Dois-pontos põem uma coisa abaixo de outra. Colar de uma planilha funciona: cada linha vira um dia.
 
 ```text
@@ -65,6 +67,8 @@ Lemos cada modelo antes de ele entrar na lista. O sino conta o que decidimos. Se
 ## O que todos podem ver {#what-everybody-can-see}
 
 A página de um modelo mostra o nome, quem o escreveu, quantos dias tem e os assuntos que cobre. A lista completa dos dias abre quando você começa, porque ela pertence a quem a escreveu. Se é você e quer que a página seja corrigida ou retirada, escreva para nós pela própria página.
+
+A página do curso também mostra como é o cronograma, os 180 dias em uma imagem, e o que o autor pode nos pedir para mudar.
 
 ## Para onde ir agora {#where-to-next}
 

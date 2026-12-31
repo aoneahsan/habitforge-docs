@@ -5,7 +5,7 @@ description: "Suivez un cours ou une routine par ses jours numérotés. Choisiss
 sidebar_label: "Modèles"
 sidebar_position: 6
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - habitudes
@@ -48,6 +48,8 @@ Si la connexion tombe pendant que la page est ouverte, les coches et les jours t
 
 Pour un cours, un livre ou une routine qui n’est pas dans la liste, ouvrez Modèles et appuyez sur **Envoyer un modèle**.
 
+[Mettez votre cours ici](https://habitforge.aoneahsan.com/templates/offer-yours) explique tout à qui hésite encore : ce que nous demandons, comment nous le lisons, la suite, et ce qui reste à vous. Un bouton permet aussi d’écrire par e-mail, sans compte.
+
 Tapez les jours, une ligne chacun, avec `;` entre deux choses du même jour. Un deux-points range une chose sous une autre. Coller depuis un tableur marche aussi : chaque ligne devient un jour.
 
 ```text
@@ -65,6 +67,8 @@ Nous lisons chaque modèle avant qu’il n’entre dans la liste. La cloche vous
 ## Ce que tout le monde peut voir {#what-everybody-can-see}
 
 La page d’un modèle montre son nom, qui l’a écrit, combien de jours il compte et les sujets qu’il couvre. La liste complète des jours s’ouvre quand vous commencez, parce qu’elle appartient à la personne qui l’a écrite. Si c’est vous et que vous voulez faire corriger ou retirer la page, écrivez-nous depuis la page elle-même.
+
+La page du cours montre aussi son calendrier, les 180 jours en une image, et ce que son auteur peut nous demander de changer.
 
 ## Et ensuite {#where-to-next}
 

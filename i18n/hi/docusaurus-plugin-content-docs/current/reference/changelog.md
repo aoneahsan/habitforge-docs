@@ -5,7 +5,7 @@ description: 'HabitForge में नया क्या है, नया प�
 sidebar_label: बदलावों की सूची
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - बदलावों की सूची
@@ -19,6 +19,12 @@ keywords:
 # बदलावों की सूची
 
 **HabitForge में नया क्या है, नया पहले।** ये नोट ऐप के अपने रिलीज़ नोट के हिसाब से हैं, इसलिए यहाँ वही लिखा है जो जारी हुआ।
+
+## वेब, 2026-12-31: अरबी कोर्स का पूरा पेज, और एक पेज जो बताता है कि अपना कोर्स कैसे सुझाएँ {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) का पेज अब बताता है कि कोर्स में अच्छा क्या है: रोज़ एक नया पाठ और कभी दो नहीं, हर पाठ का अभ्यास चार तरह से, और पूरे 180 दिन एक तस्वीर में। आख़िर में लिखा है कि उसका लेखक हमसे क्या बदलवा सकता है।
+
+[अपना कोर्स यहाँ लगाएँ](https://habitforge.aoneahsan.com/templates/offer-yours) नया पेज है। यह बताता है कि कोई कोर्स, किताब या दिनचर्या सूची में कैसे आती है, और क्या बनाने वाले का ही रहता है।
 
 ## वेब — 2026-12-23 — Speak की शीट खुली हो तब भी वापस लेना काम करता है {#web--2026-12-23--undo-in-speak-works-again}
 

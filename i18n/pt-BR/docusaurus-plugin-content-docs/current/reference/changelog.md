@@ -5,7 +5,7 @@ description: "Novidades do HabitForge, da mais recente para a mais antiga: model
 sidebar_label: Registro de mudanças
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - registro de mudanças
@@ -19,6 +19,12 @@ keywords:
 # Registro de mudanças
 
 **O que há de novo no HabitForge, do mais recente para o mais antigo.** Estas notas repetem as notas de lançamento do app, então o que você lê aqui corresponde ao que foi lançado.
+
+## Web, 2026-12-31: o curso de árabe ganhou uma página completa, e outra explica como oferecer o seu {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) agora diz o que o curso tem de bom: uma aula nova por dia e nunca duas, quatro formas de praticar cada uma, e os 180 dias em uma imagem. No fim está o que o autor pode nos pedir para mudar.
+
+[Coloque seu curso aqui](https://habitforge.aoneahsan.com/templates/offer-yours) é nova. Ela explica como um curso, um livro ou uma rotina entra na lista, e o que continua sendo de quem fez.
 
 ## Web, 2026-12-23: Desfazer funciona com o painel do Speak aberto {#web--2026-12-23--undo-in-speak-works-again}
 

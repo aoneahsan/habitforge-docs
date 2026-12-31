@@ -5,7 +5,7 @@ description: "ما الجديد في HabitForge، الأحدث أولًا: قو�
 sidebar_label: "سجل التغييرات"
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - سجل التغييرات
@@ -19,6 +19,12 @@ keywords:
 # سجل التغييرات
 
 **ما الجديد في HabitForge، الأحدث أولًا.** تطابق هذه الملاحظات ملاحظات الإصدار في التطبيق نفسه: المكتوب هنا هو ما صدر بالضبط.
+
+## الويب، 2026-12-31: صار لدورة العربية صفحة كاملة، وصفحة أخرى تشرح كيف تقترح دورتك {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+تقول صفحة [Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) الآن ما الجيد في الدورة: درس جديد واحد في اليوم لا درسان، وأربع طرق للتمرّن على كل درس، والأيام الـ180 كلها في صورة واحدة. وتنتهي بما يستطيع مؤلفها أن يطلب منا تغييره.
+
+أما [ضع دورتك هنا](https://habitforge.aoneahsan.com/templates/offer-yours) فصفحة جديدة تشرح كيف تدخل دورة أو كتاب أو برنامج إلى القائمة، وما يبقى لمن صنعه.
 
 ## الويب — ⁦2026-12-23⁩ — التراجع يعمل ولوحة Speak مفتوحة {#web--2026-12-23--undo-in-speak-works-again}
 

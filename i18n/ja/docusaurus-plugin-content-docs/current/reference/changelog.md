@@ -5,7 +5,7 @@ description: 'HabitForgeの変更を新しい順に載せています。番号�
 sidebar_label: 変更履歴
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 変更履歴
@@ -19,6 +19,12 @@ keywords:
 # 変更履歴
 
 **HabitForgeの変更を、新しい順に載せています**。内容はアプリのリリースノートと同じなので、ここに書いてあることは、実際に公開したものと一致します。
+
+## Web、2026-12-31：アラビア語コースのページが充実し、コースを提案する方法のページもできました {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course)に、このコースのよいところを載せました。新しいレッスンは1日に1つだけ、どれも4つの方法で練習、そして180日を1枚の絵で。最後に、作者が私たちに変更を頼めることを書いています。
+
+[あなたのコースを、ここに](https://habitforge.aoneahsan.com/templates/offer-yours)は新しいページです。コース、本、日課が一覧に載るまでの流れと、作った人のものであり続けるものを説明しています。
 
 ## Web — 2026-12-23 — Speakのシートを開いたままでも元に戻せます {#web--2026-12-23--undo-in-speak-works-again}
 

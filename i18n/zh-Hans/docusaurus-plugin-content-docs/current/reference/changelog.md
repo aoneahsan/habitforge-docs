@@ -5,7 +5,7 @@ description: 'HabitForge 的新内容，最新的在前：按编号日子跟随�
 sidebar_label: 更新日志
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - 更新日志
@@ -19,6 +19,12 @@ keywords:
 # 更新日志
 
 **HabitForge 的新内容，最新的在前。** 这些说明与应用的发布说明一致，所以你在这里读到的就是已经发布的内容。
+
+## 网页版，2026-12-31：阿拉伯语课程有了完整的页面，另有一页说明怎样推荐你的课程 {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) 现在写明了这门课好在哪里：每天一节新课，从不两节；每节课用四种方式练习；一张图看完 180 天。页面最后写着作者可以要求我们修改什么。
+
+[把你的课程放到这里](https://habitforge.aoneahsan.com/templates/offer-yours)是新页面。它说明课程、书或日常安排怎样进入列表，以及什么仍然属于制作它的人。
 
 ## 网页，2026-12-23：Speak 面板打开时，撤销可以用了 {#web--2026-12-23--undo-in-speak-works-again}
 

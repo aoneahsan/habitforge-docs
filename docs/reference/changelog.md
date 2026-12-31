@@ -5,7 +5,7 @@ description: 'What is new in HabitForge, latest first: templates for courses wit
 sidebar_label: Changelog
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - changelog
@@ -19,6 +19,12 @@ keywords:
 # Changelog
 
 **What is new in HabitForge, latest first.** These notes mirror the app's release notes, so what you read here matches what shipped.
+
+## Web — 2026-12-31 — The Arabic course has a full page, and there is a page on offering yours {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) now says what is good about the course: one new lesson a day and never two, four kinds of practice for each, and all 180 days in one picture. It ends with what its author can ask us to change.
+
+[Put your course here](https://habitforge.aoneahsan.com/templates/offer-yours) is new. It explains how a course, a book or a routine gets on the list, and what stays with the person who made it.
 
 ## Web — 2026-12-23 — Undo works while the Speak sheet is open {#web--2026-12-23--undo-in-speak-works-again}
 

@@ -5,7 +5,7 @@ description: "HabitForge میں نیا کیا ہے، تازہ سب سے پہلے
 sidebar_label: "تبدیلیوں کی فہرست"
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - تبدیلیوں کی فہرست
@@ -19,6 +19,12 @@ keywords:
 # تبدیلیوں کی فہرست
 
 **HabitForge میں نیا کیا ہے، تازہ سب سے پہلے۔** یہ نوٹس ایپ کے ریلیز نوٹس جیسے ہی ہیں، اس لیے جو یہاں لکھا ہے وہی آیا ہے۔
+
+## ویب، 2026-12-31: عربی کورس کا مکمل صفحہ، اور ایک صفحہ جو بتاتا ہے کہ اپنا کورس کیسے تجویز کریں {#web--2026-12-31--the-arabic-course-page-and-offering-yours}
+
+[Arabic Language: The Complete Course](https://habitforge.aoneahsan.com/templates/arabic-language-the-complete-course) کا صفحہ اب بتاتا ہے کہ کورس میں اچھا کیا ہے: روز ایک نیا سبق اور کبھی دو نہیں، ہر سبق کی مشق چار طرح سے، اور پورے 180 دن ایک تصویر میں۔ آخر میں لکھا ہے کہ اس کا مصنف ہم سے کیا بدلوا سکتا ہے۔
+
+[اپنا کورس یہاں لگائیں](https://habitforge.aoneahsan.com/templates/offer-yours) نیا صفحہ ہے۔ یہ بتاتا ہے کہ کوئی کورس، کتاب یا معمول فہرست میں کیسے آتا ہے، اور کیا بنانے والے ہی کا رہتا ہے۔
 
 ## ویب، ⁦2026-12-23⁩: Speak کی شیٹ کھلی ہو تب بھی واپس لینا کام کرتا ہے {#web--2026-12-23--undo-in-speak-works-again}
 

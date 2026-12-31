@@ -5,7 +5,7 @@ description: "Sigue un curso o una rutina por sus días numerados. Elige una pla
 sidebar_label: Plantillas
 sidebar_position: 6
 last_update:
-  date: 2026-12-17
+  date: 2026-12-31
   author: Ahsan Mahmood
 topics:
   - hábitos
@@ -48,6 +48,8 @@ Si se corta la conexión con la página abierta, las marcas y los días terminad
 
 Para un curso, un libro o una rutina que no esté en la lista, abre Plantillas y presiona **Enviar una plantilla**.
 
+[Pon aquí tu curso](https://habitforge.aoneahsan.com/templates/offer-yours) lo explica todo para quien se lo está pensando: qué pedimos, cómo la leemos, qué pasa después y qué sigue siendo tuyo. También tiene un botón de correo, para preguntar sin cuenta.
+
 Escribe los días, uno por línea, con `;` entre dos cosas del mismo día. El signo de dos puntos pone una cosa debajo de otra. Pegar desde una hoja de cálculo funciona: cada fila se vuelve un día.
 
 ```text
@@ -65,6 +67,8 @@ Leemos todas las plantillas antes de ponerlas en la lista. La campana te dice qu
 ## Lo que puede ver todo el mundo {#what-everybody-can-see}
 
 La página de una plantilla muestra su nombre, quién la escribió, cuántos días tiene y los temas que cubre. La lista completa de días se abre cuando empiezas, porque le pertenece a quien la escribió. Si es tuya y quieres que se corrija o se retire la página, escríbenos desde la propia página.
+
+La página del curso muestra además cómo es su calendario, los 180 días en una imagen, y qué puede pedirnos su autor que cambiemos.
 
 ## Qué sigue {#where-to-next}
 
