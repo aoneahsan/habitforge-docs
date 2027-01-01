@@ -5,7 +5,7 @@ description: "ऑथेंटिकेटर ऐप से HabitForge में 
 slug: /developers/two-step-sign-in
 sidebar_label: दो-चरणीय साइन इन
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - डेवलपर

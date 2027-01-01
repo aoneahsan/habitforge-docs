@@ -5,7 +5,7 @@ description: "Включите двухэтапный вход в HabitForge ч�
 slug: /developers/two-step-sign-in
 sidebar_label: "Двухэтапный вход"
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - разработчикам

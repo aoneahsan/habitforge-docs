@@ -5,7 +5,7 @@ description: "認証アプリを使ってHabitForgeの2段階ログインをオ�
 slug: /developers/two-step-sign-in
 sidebar_label: 2段階ログイン
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - 開発者

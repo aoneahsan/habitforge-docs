@@ -5,7 +5,7 @@ description: "Activez la connexion en deux étapes de HabitForge avec une applic
 slug: /developers/two-step-sign-in
 sidebar_label: "Connexion en deux étapes"
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - développeurs

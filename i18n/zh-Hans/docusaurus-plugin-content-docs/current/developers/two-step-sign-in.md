@@ -5,7 +5,7 @@ description: "用身份验证器应用为 HabitForge 开启两步登录：恢复
 slug: /developers/two-step-sign-in
 sidebar_label: 两步登录
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - 开发者
