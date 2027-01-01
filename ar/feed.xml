@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/ar/</link>
     <description><![CDATA[تطبيق لتتبّع العادات يرسم التزامك حبلًا تراه يغلظ، ومعك آخرون يفتلون حبالهم بجانبك.]]></description>
     <language>ar</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>تسجيل الدخول بخطوتين في HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[فعّل تسجيل الدخول بخطوتين في HabitForge بتطبيق مصادقة: رموز الاسترداد، والمتصفح المحفوظ ثلاثين يومًا، وما الذي تفعله إذا فقدت هاتفك ورموزك معًا.]]></description>
+    </item>
     <item>
       <title>أدلة الانتقال إلى HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/ar/docs/compare/</link>
@@ -265,13 +272,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/mcp</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[اربط مساعدًا ذكيًا مع HabitForge عبر MCP: العنوان، والخطوات في Claude وChatGPT وClaude Code وCursor، وصفحة الموافقة، وحذف لا يتم إلا بتأكيدك.]]></description>
-    </item>
-    <item>
-      <title>تسجيل الدخول بخطوتين في HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in/</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ar/docs/developers/two-step-sign-in</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[فعّل تسجيل الدخول بخطوتين في HabitForge بتطبيق مصادقة: رموز الاسترداد، والمتصفح المحفوظ ثلاثين يومًا، وما الذي تفعله إذا فقدت هاتفك ورموزك معًا.]]></description>
     </item>
     <item>
       <title>رسائل webhooks: الأحداث والتوقيعات</title>

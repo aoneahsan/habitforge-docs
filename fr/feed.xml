@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/fr/</link>
     <description><![CDATA[Un suivi d’habitudes qui dessine votre régularité comme une corde que vous voyez s’épaissir, avec d’autres personnes qui construisent la leur à côté de vous.]]></description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/fr/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Connexion en deux étapes pour HabitForge</title>
+      <link>https://habitforge-docs.aoneahsan.com/fr/docs/developers/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[Activez la connexion en deux étapes de HabitForge avec une application d’authentification : codes de récupération, navigateur mémorisé 30 jours, téléphone perdu.]]></description>
+    </item>
     <item>
       <title>Passer à HabitForge : tous les guides</title>
       <link>https://habitforge-docs.aoneahsan.com/fr/docs/compare/</link>
@@ -265,13 +272,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/developers/mcp</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[Connectez un assistant IA à HabitForge par MCP : l’adresse, les étapes pour Claude, ChatGPT, Claude Code et Cursor, l’accord et les suppressions confirmées.]]></description>
-    </item>
-    <item>
-      <title>Connexion en deux étapes pour HabitForge</title>
-      <link>https://habitforge-docs.aoneahsan.com/fr/docs/developers/two-step-sign-in/</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/fr/docs/developers/two-step-sign-in</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Activez la connexion en deux étapes de HabitForge avec une application d’authentification : codes de récupération, navigateur mémorisé 30 jours, téléphone perdu.]]></description>
     </item>
     <item>
       <title>Webhooks HabitForge : événements et signatures</title>

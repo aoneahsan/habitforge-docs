@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/zh-Hans/</link>
     <description><![CDATA[一款习惯追踪器，把你的坚持画成一根看着它变粗的绳子，身边还有其他人在编自己的那一根。]]></description>
     <language>zh-Hans</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/zh-Hans/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>为 HabitForge 开启两步登录</title>
+      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[用身份验证器应用为 HabitForge 开启两步登录：恢复码的用途，怎样让一个浏览器记住 30 天，还有哪些操作会要求验证码，以及手机丢失时应该怎样做。]]></description>
+    </item>
     <item>
       <title>从其他习惯追踪器搬到 HabitForge</title>
       <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/compare/</link>
@@ -265,13 +272,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/mcp</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[通过 MCP 将 AI 助手连接到 HabitForge：连接地址，Claude、ChatGPT、Claude Code 和 Cursor 的步骤，批准页面会询问什么，以及删除为什么总要由你确认。]]></description>
-    </item>
-    <item>
-      <title>为 HabitForge 开启两步登录</title>
-      <link>https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in/</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[用身份验证器应用为 HabitForge 开启两步登录：恢复码的用途，怎样让一个浏览器记住 30 天，还有哪些操作会要求验证码，以及手机丢失时应该怎样做。]]></description>
     </item>
     <item>
       <title>HabitForge Webhook：事件和签名</title>

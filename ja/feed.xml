@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/ja/</link>
     <description><![CDATA[続ける力を、太くなっていくロープとして描く習慣トラッカー。隣では、ほかの人も自分のロープを育てています。]]></description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ja/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForgeの2段階ログイン</title>
+      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[認証アプリを使ってHabitForgeの2段階ログインをオンにする方法です。リカバリーコード、30日間のブラウザの記憶、スマホをなくしたときの手続きも説明します。]]></description>
+    </item>
     <item>
       <title>HabitForgeへの乗り換えガイド</title>
       <link>https://habitforge-docs.aoneahsan.com/ja/docs/compare/</link>
@@ -265,13 +272,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/mcp</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[AIアシスタントをMCPでHabitForgeにつなぐ方法です。Claude、ChatGPT、Claude Code、Cursorでの手順と、承認のページを説明します。]]></description>
-    </item>
-    <item>
-      <title>HabitForgeの2段階ログイン</title>
-      <link>https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in/</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[認証アプリを使ってHabitForgeの2段階ログインをオンにする方法です。リカバリーコード、30日間のブラウザの記憶、スマホをなくしたときの手続きも説明します。]]></description>
     </item>
     <item>
       <title>HabitForgeのWebhook：イベントと署名</title>

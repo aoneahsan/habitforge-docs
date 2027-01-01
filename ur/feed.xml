@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/ur/</link>
     <description><![CDATA[عادتوں کی ایسی ایپ جو آپ کی باقاعدگی کو رسی بنا کر دکھاتی ہے، جو آپ کے سامنے موٹی ہوتی ہے، اور ساتھ دوسرے لوگ اپنی اپنی بنا رہے ہوتے ہیں۔]]></description>
     <language>ur</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/ur/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForge کا دو مرحلہ سائن اِن</title>
+      <link>https://habitforge-docs.aoneahsan.com/ur/docs/developers/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[کوڈ والی ایپ سے HabitForge کا دو مرحلہ سائن اِن آن کریں: ریکوری کوڈ، 30 دن یاد رہنے والا براؤزر، اور فون کھو جائے تو کیا کریں۔]]></description>
+    </item>
     <item>
       <title>HabitForge پر منتقل ہونا: سب رہنما</title>
       <link>https://habitforge-docs.aoneahsan.com/ur/docs/compare/</link>
@@ -265,13 +272,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/developers/mcp</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[AI اسسٹنٹ کو MCP سے HabitForge کے ساتھ جوڑیں: پتہ، Claude، ChatGPT، Claude Code اور Cursor کے قدم، منظوری کا صفحہ، اور حذف کرنے سے پہلے آپ کی تصدیق۔]]></description>
-    </item>
-    <item>
-      <title>HabitForge کا دو مرحلہ سائن اِن</title>
-      <link>https://habitforge-docs.aoneahsan.com/ur/docs/developers/two-step-sign-in/</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/ur/docs/developers/two-step-sign-in</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[کوڈ والی ایپ سے HabitForge کا دو مرحلہ سائن اِن آن کریں: ریکوری کوڈ، 30 دن یاد رہنے والا براؤزر، اور فون کھو جائے تو کیا کریں۔]]></description>
     </item>
     <item>
       <title>HabitForge کے ویب ہُک: واقعات اور دستخط</title>

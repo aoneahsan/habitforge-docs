@@ -5,8 +5,15 @@
     <link>https://habitforge-docs.aoneahsan.com/hi/</link>
     <description><![CDATA[आदत ट्रैकर जो आपकी निरंतरता को मोटी होती रस्सी की तरह दिखाता है, और जहाँ दूसरे लोग पास ही अपनी रस्सी बना रहे हैं।]]></description>
     <language>hi</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://habitforge-docs.aoneahsan.com/hi/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HabitForge में दो-चरणीय साइन इन</title>
+      <link>https://habitforge-docs.aoneahsan.com/hi/docs/developers/two-step-sign-in/</link>
+      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[ऑथेंटिकेटर ऐप से HabitForge में दो-चरणीय साइन इन चालू करें: रिकवरी कोड, 30 दिन तक याद रखा ब्राउज़र, और फ़ोन खो जाने पर क्या करना है।]]></description>
+    </item>
     <item>
       <title>दूसरे आदत ट्रैकर से HabitForge पर आना</title>
       <link>https://habitforge-docs.aoneahsan.com/hi/docs/compare/</link>
@@ -265,13 +272,6 @@
       <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/developers/mcp</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[MCP से AI सहायक को HabitForge से जोड़ें: पता, Claude, ChatGPT, Claude Code और Cursor के चरण, मंज़ूरी वाला पेज, और मिटाने से पहले आपकी पुष्टि।]]></description>
-    </item>
-    <item>
-      <title>HabitForge में दो-चरणीय साइन इन</title>
-      <link>https://habitforge-docs.aoneahsan.com/hi/docs/developers/two-step-sign-in/</link>
-      <guid isPermaLink="true">https://habitforge-docs.aoneahsan.com/hi/docs/developers/two-step-sign-in</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[ऑथेंटिकेटर ऐप से HabitForge में दो-चरणीय साइन इन चालू करें: रिकवरी कोड, 30 दिन तक याद रखा ब्राउज़र, और फ़ोन खो जाने पर क्या करना है।]]></description>
     </item>
     <item>
       <title>HabitForge वेबहुक: इवेंट और हस्ताक्षर</title>
