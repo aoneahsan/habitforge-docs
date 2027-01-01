@@ -5,7 +5,7 @@ description: "فعّل تسجيل الدخول بخطوتين في HabitForge ب
 slug: /developers/two-step-sign-in
 sidebar_label: "تسجيل الدخول بخطوتين"
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - المطوّرون

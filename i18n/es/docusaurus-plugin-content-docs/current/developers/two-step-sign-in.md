@@ -5,7 +5,7 @@ description: "Activa el inicio de sesión en dos pasos con una app de autenticac
 slug: /developers/two-step-sign-in
 sidebar_label: Inicio de sesión en dos pasos
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - desarrolladores

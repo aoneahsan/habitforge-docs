@@ -5,7 +5,7 @@ description: "Ligue o login em duas etapas do HabitForge com um app autenticador
 slug: /developers/two-step-sign-in
 sidebar_label: Login em duas etapas
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - desenvolvedores

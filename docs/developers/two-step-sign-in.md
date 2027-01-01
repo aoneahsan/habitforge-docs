@@ -5,7 +5,7 @@ description: "Turn on two-step sign-in for HabitForge with an authenticator app:
 slug: /developers/two-step-sign-in
 sidebar_label: Two-step sign-in
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - developers

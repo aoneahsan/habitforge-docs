@@ -5,7 +5,7 @@ description: "کوڈ والی ایپ سے HabitForge کا دو مرحلہ سائ
 slug: /developers/two-step-sign-in
 sidebar_label: "دو مرحلہ سائن اِن"
 last_update:
-  date: 2026-11-20
+  date: 2027-01-01
   author: Ahsan Mahmood
 topics:
   - ڈویلپرز
