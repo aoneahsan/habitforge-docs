@@ -4,11 +4,17 @@
  * 🔴 THIS SITE'S OWN ANGLE: what to have ready before you start, and what will stop you. The website
  * (`habitforge.aoneahsan.com/ecosystem/<id>`) writes about the habit each product goes with instead, so the two hosts
  * never tell a product the same way. Every requirement was read on the product's own live pages on
- * `ECOSYSTEM_PAGES_CHECKED`. No prices: a price needs its source and date beside it, and the product's own page has both.
+ * `ecosystemPageDay`. No prices: a price needs its source and date beside it, and the product's own page has both.
  */
 
 /** The day the requirements were read and the pages last changed: their `lastmod`. */
-export const ECOSYSTEM_PAGES_CHECKED = '2026-12-22';
+const ECOSYSTEM_PAGES_CHECKED = '2026-12-22';
+/** Pages written after that day, each with its own, so the others keep the day their facts were read. */
+const ECOSYSTEM_PAGE_DAYS: Readonly<Record<string, string>> = { learnquest: '2027-01-01' };
+/** The day one product's page last changed. */
+export const ecosystemPageDay = (id: string): string => ECOSYSTEM_PAGE_DAYS[id] ?? ECOSYSTEM_PAGES_CHECKED;
+/** The day the list last changed: its newest page. */
+export const ECOSYSTEM_LIST_CHANGED = '2027-01-01';
 
 export interface EcosystemPageCopy {
   readonly title: string;

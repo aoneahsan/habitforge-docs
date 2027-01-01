@@ -34,6 +34,7 @@
   "eco.line.capacitor-auth-manager": "Version 4 switches on Google and nothing else, so any other sign-in needs a second package.",
   "eco.line.clearhire": "Verification waits on the employer's reply: nothing is marked confirmed until a named company answers.",
   "eco.line.eatthis": "It will not answer every question; the medical ones it hands back to you, for a doctor.",
+  "eco.line.learnquest": "Friends in it cheer each other with stamps. There is nowhere to type a message, and that is on purpose.",
   "eco.line.empora": "Runs inside WordPress alone, so a shop on another platform cannot use it.",
   "eco.line.labflow": "One kind of lab only, the diagnostic kind, and no result leaves it until a second person has agreed.",
   "eco.line.lifewell": "Nothing past people and moments is required; the health, mind and life-stage parts wait until you want them.",

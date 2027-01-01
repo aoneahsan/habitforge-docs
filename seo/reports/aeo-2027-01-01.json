@@ -1,0 +1,215 @@
+{
+ "project": "habitforge",
+ "date": "2027-01-01",
+ "checklist": "1.0.0",
+ "runs": {
+  "product-build": {
+   "verdict": "GATE AEO: FAIL (2 open, 0 waived, 0 not run, 3 waiting on consoles)",
+   "pages": 500,
+   "of": 870,
+   "results": [
+    {
+     "id": "AEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-03",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-04",
+     "severity": "major",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "no block with id=\"key-facts\" on the home or /about",
+       "expected": "Key facts"
+      }
+     ]
+    },
+    {
+     "id": "AEO-05",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-06",
+     "severity": "major",
+     "status": "na",
+     "why": "no compare pages on this site"
+    },
+    {
+     "id": "AEO-07",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-08",
+     "severity": "major",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/",
+       "measured": "app described: HabitForge is a habit tracker that turns your consistency into a visual rope. It uses the cue-routine-reward habit loop, daily check-ins that build streaks, points and a ten-tier level, weekly analytics, a",
+       "expected": "HabitForge turns consistency into a rope you can see — and gives you people to build it with."
+      }
+     ]
+    },
+    {
+     "id": "AEO-09",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-10",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-11",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "AEO-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "AEO-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "AEO-15",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  },
+  "docs-build": {
+   "verdict": "GATE AEO: PASS (0 open, 0 waived, 0 not run, 3 waiting on consoles)",
+   "pages": 500,
+   "of": 870,
+   "results": [
+    {
+     "id": "AEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-03",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-04",
+     "severity": "major",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "AEO-05",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-06",
+     "severity": "major",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "AEO-07",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-08",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-09",
+     "severity": "major",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "AEO-10",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-11",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "AEO-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "AEO-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "AEO-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "AEO-15",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  }
+ }
+}

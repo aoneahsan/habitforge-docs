@@ -16,7 +16,7 @@ import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 import { blogFeedItems, isBlogContent, isDocsContent, siteFeedItems } from '../src/plugins/discoveryFeed';
 import { ABOUT_UPDATED } from '../src/data/aboutDeveloper';
 import roster from '../src/data/ecosystem.json';
-import { ECOSYSTEM_PAGES_CHECKED } from '../src/data/ecosystemPages';
+import { ECOSYSTEM_LIST_CHANGED, ecosystemPageDay } from '../src/data/ecosystemPages';
 import { LOCALES } from '../src/i18n/locales';
 import { currentLocale, nodeWords, WRITTEN, wordsDir } from '../src/i18n/node-words';
 import { APPS_LASTMOD } from '../src/data/platforms';
@@ -278,7 +278,8 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
     const pathname = routeKey(new URL(item.url).pathname);
     const lastmod =
       (pathname === `${siteBase}/apps` ? APPS_LASTMOD : undefined) ??
-      (pathname === `${siteBase}/ecosystem` || pathname.startsWith(`${siteBase}/ecosystem/`) ? ECOSYSTEM_PAGES_CHECKED : undefined) ??
+      (pathname === `${siteBase}/ecosystem` ? ECOSYSTEM_LIST_CHANGED : undefined) ??
+      (pathname.startsWith(`${siteBase}/ecosystem/`) ? ecosystemPageDay(pathname.slice(`${siteBase}/ecosystem/`.length)) : undefined) ??
       (pathname === `${siteBase}/about-developer` ? ABOUT_UPDATED : undefined) ??
       datedPages.get(pathname) ??
       (listsEverything.has(pathname) ? newest(() => true) : newest((doc) => doc.startsWith(`${pathname}/`)));

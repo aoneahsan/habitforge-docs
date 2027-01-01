@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "e74207a6001f77ef0f673ab9c0bef2f51b373d5c",
-  "vendoredOn": "2026-12-22",
+  "sourceCommit": "f7c8701ac53745953973cac059b4c38499053328",
+  "vendoredOn": "2027-01-01",
   "filter": "showcase: true, HabitForge itself dropped",
   "products": [
     {
@@ -71,7 +71,7 @@
       "name": "windowsweep",
       "category": "desktop-app-cli",
       "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "visitName": "windowsweep",
       "mainOrder": 8
     },
@@ -143,7 +143,7 @@
       "name": "Tilawah",
       "category": "web-app",
       "liveUrl": "https://tilawah.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://tilawah-docs.aoneahsan.com",
       "visitName": "Tilawah",
       "mainOrder": 17
     },
@@ -190,6 +190,15 @@
       "liveUrl": "https://eatthis.aoneahsan.com/",
       "docsUrl": "https://eatthis-docs.aoneahsan.com/",
       "visitName": "Eat This",
+      "mainOrder": null
+    },
+    {
+      "id": "learnquest",
+      "name": "LearnQuest",
+      "category": "web-app",
+      "liveUrl": "https://learnqai.aoneahsan.com",
+      "docsUrl": "https://learnqai-docs.aoneahsan.com",
+      "visitName": "LearnQuest",
       "mainOrder": null
     },
     {

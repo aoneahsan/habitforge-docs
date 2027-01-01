@@ -1,0 +1,844 @@
+{
+ "project": "habitforge",
+ "date": "2027-01-01",
+ "checklist": "1.0.0",
+ "runs": {
+  "product-build": {
+   "verdict": "GATE SEO: FAIL (5 open, 0 waived, 6 not run, 10 waiting on consoles)",
+   "pages": 500,
+   "of": 870,
+   "results": [
+    {
+     "id": "SEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-03",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-04",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-05",
+     "severity": "blocker",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://habitforge.aoneahsan.com/robots.txt",
+       "measured": "https://habitforge-docs.aoneahsan.com/sitemap.xml",
+       "expected": "https://habitforge.aoneahsan.com/sitemap.xml"
+      }
+     ]
+    },
+    {
+     "id": "SEO-06",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-07",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-08",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-09",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-10",
+     "severity": "blocker",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-11",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-12",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-13",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-14",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-15",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-16",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-17",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-18",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-19",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-20",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-21",
+     "severity": "major",
+     "status": "fail",
+     "count": 301,
+     "evidence": [
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/about-developer/",
+       "measured": "links https://habitforge.aoneahsan.com/signin: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/",
+       "measured": "links https://habitforge.aoneahsan.com/compare: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/do-habits/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/do-habits: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/everyday/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/everyday: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/fabulous/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/fabulous: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habit-daily-tracker/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habit-daily-tracker: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-daily-routine/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habit-tracker-daily-routine: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habit-tracker-innergrow/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habit-tracker-innergrow: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habitbox/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habitbox: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habitbull/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habitbull: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habitica/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habitica: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habitify/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habitify: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habitkit/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habitkit: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/habitnow/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/habitnow: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/loop-habit-tracker/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/loop-habit-tracker: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/productive/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/productive: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/streaks/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/streaks: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/strides/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/strides: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/compare/way-of-life/",
+       "measured": "links https://habitforge.aoneahsan.com/compare/way-of-life: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/docs/features/ai-and-speak/",
+       "measured": "links https://habitforge.aoneahsan.com/pricing: 404",
+       "expected": "200"
+      }
+     ]
+    },
+    {
+     "id": "SEO-22",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-23",
+     "severity": "blocker",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://habitforge-docs.aoneahsan.com/",
+       "measured": "SoftwareApplication lacks image, screenshot, datePublished, dateModified, softwareVersion, downloadUrl",
+       "expected": "a complete app node"
+      }
+     ]
+    },
+    {
+     "id": "SEO-24",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-25",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-26",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-27",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-28",
+     "severity": "major",
+     "status": "fail",
+     "count": 10,
+     "evidence": [
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "no pricing page (/pricing)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "no features page (/how-habitforge-works)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "no compare page (/compare)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "home does not link /about-developer",
+       "expected": "linked"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "home does not link /about-developer",
+       "expected": "linked"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "home does not link /feed",
+       "expected": "linked"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "home does not link /ecosystem",
+       "expected": "linked"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "no privacy page (/privacy)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "no terms page (/terms)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://habitforge.aoneahsan.com",
+       "measured": "0 compare pages",
+       "expected": "3 or more"
+      }
+     ]
+    },
+    {
+     "id": "SEO-29",
+     "severity": "major",
+     "status": "na",
+     "why": "docs only"
+    },
+    {
+     "id": "SEO-30",
+     "severity": "major",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://habitforge.aoneahsan.com/feed.xml",
+       "measured": "52 links leave the host: https://habitforge-docs.aoneahsan.com/docs/compare/",
+       "expected": "https://habitforge.aoneahsan.com"
+      }
+     ]
+    },
+    {
+     "id": "SEO-31",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-32",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-33",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-34",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-35",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-36",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "SEO-37",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "runs after the deploy"
+    },
+    {
+     "id": "SEO-38",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-01",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-02",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-03",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-04",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-05",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-06",
+     "severity": "minor",
+     "status": "na",
+     "why": "no related products named"
+    },
+    {
+     "id": "BL-07",
+     "severity": "minor",
+     "status": "na",
+     "why": "no posts"
+    },
+    {
+     "id": "BL-08",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-09",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-10",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-11",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-15",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-16",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  },
+  "docs-build": {
+   "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
+   "pages": 500,
+   "of": 870,
+   "results": [
+    {
+     "id": "SEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-03",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-04",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-05",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-06",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-07",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-08",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-09",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-10",
+     "severity": "blocker",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-11",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-12",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-13",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-14",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-15",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-16",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-17",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-18",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-19",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-20",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-21",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-22",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-23",
+     "severity": "blocker",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-24",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-25",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-26",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-27",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-28",
+     "severity": "major",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-29",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-30",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-31",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-32",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-33",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-34",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-35",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-36",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "SEO-37",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "runs after the deploy"
+    },
+    {
+     "id": "SEO-38",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-01",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-02",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-03",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-04",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-05",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-06",
+     "severity": "minor",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "BL-07",
+     "severity": "minor",
+     "status": "na",
+     "why": "no posts"
+    },
+    {
+     "id": "BL-08",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-09",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-10",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-11",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-15",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-16",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  }
+ }
+}

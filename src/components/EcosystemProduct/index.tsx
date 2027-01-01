@@ -8,7 +8,7 @@ import PAGES from '@words/ecosystem-pages.json';
 
 import { ProductMark } from '@site/src/components/MoreFromZaions/ProductLinks';
 import { ECOSYSTEM, productPath } from '@site/src/data/ecosystem';
-import { ECOSYSTEM_PAGES_CHECKED, pageCopy } from '@site/src/data/ecosystemPages';
+import { ecosystemPageDay, pageCopy } from '@site/src/data/ecosystemPages';
 import { PERSON_ID } from '@site/src/data/publisherIds';
 import { fill, useLocale } from '@site/src/i18n/words';
 import styles from '@site/src/pages/ecosystem.module.css';
@@ -41,7 +41,7 @@ export default function EcosystemProduct({ entry }: { readonly entry: { readonly
         url,
         description: copy.description,
         inLanguage: locale,
-        dateModified: ECOSYSTEM_PAGES_CHECKED,
+        dateModified: ecosystemPageDay(product.id),
         about,
         author: { '@id': PERSON_ID },
       },
