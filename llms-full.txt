@@ -1927,7 +1927,7 @@ one emails you, so you know if it was not you.
 
 On the code screen you can tick Remember this browser for 30 days . It is off unless you tick it. For that month
 this browser skips the code; Google is still asked every time. A remembered browser never counts for showing a
-key again or for admin pages, which always want a fresh code. Settings → Security lists the browsers you
+key again, which always wants a fresh code. Settings → Security lists the browsers you
 remembered, and Forget ends one at once.
 
 ## Where else does it ask for a code?
@@ -1944,7 +1944,7 @@ up again on the new phone.
 
 ## Do admins have to use it?
 
-Yes. HabitForge's own team cannot open an admin page without a code entered in that same sign-in.
+Yes. HabitForge's own team cannot open an admin page without it.
 
 Edit this page
 Last updated on Nov 20, 2026
