@@ -3464,7 +3464,7 @@ Last updated on Nov 13, 2026
 
 Source: https://habitforge-docs.aoneahsan.com/ecosystem/
 
-Everything else Ahsan Mahmood builds and runs under the Zaions name: 24 products, from phone apps to developer packages. Under each name is the one limit its own docs are plain about, so you know it before you open the product.
+Everything else Ahsan Mahmood builds and runs under the Zaions name: 25 products, from phone apps to developer packages. Under each name is the one limit its own docs are plain about, so you know it before you open the product.
 
 -
 
@@ -3520,7 +3520,7 @@ Visit ZTools ZTools docs Before you start
 ## windowsweep
 
 It will not choose among your personal files for you: each one is picked by hand, row by row.
-Visit windowsweep Before you start
+Visit windowsweep windowsweep docs Before you start
 
 -
 
@@ -3576,7 +3576,7 @@ Visit PregnancyPal PregnancyPal docs Before you start
 ## Tilawah
 
 Recitation sessions are one-on-one, booked in your timezone; everything else is recorded and self-paced.
-Visit Tilawah Before you start
+Visit Tilawah Tilawah docs Before you start
 
 -
 
@@ -3612,6 +3612,13 @@ Visit Capacitor Auth Manager Capacitor Auth Manager docs Before you start
 
 It will not answer every question; the medical ones it hands back to you, for a doctor.
 Visit Eat This Eat This docs Before you start
+
+-
+
+## LearnQuest
+
+Friends in it cheer each other with stamps. There is nowhere to type a message, and that is on purpose.
+Visit LearnQuest LearnQuest docs Before you start
 
 -
 
@@ -3793,6 +3800,26 @@ Entering, checking and releasing results all need a connection, so plan a paper 
 ## What will an auditor ask?
 
 Whether it is certified. It is not, and its site says no software can be. What it keeps is the history: a correction becomes a new version, and the first one stays readable.
+
+---
+
+# Before you set up LearnQuest
+
+Source: https://habitforge-docs.aoneahsan.com/ecosystem/learnquest/
+
+A grown-up sets it up and a child plays. Agree on the minutes before you open it, because the daily limit is yours to set.
+
+## Does a child need an email address?
+
+No. At home you add the child yourself, and in a class the students join with one code.
+
+## How many children fit on the free plan?
+
+Two, and one class. For a third child you need a larger plan.
+
+## What will it refuse to do?
+
+Give the answer. A child who is stuck gets a hint and works out the rest.
 
 ---
 
