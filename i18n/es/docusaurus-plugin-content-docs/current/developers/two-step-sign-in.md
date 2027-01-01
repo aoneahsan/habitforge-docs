@@ -34,7 +34,7 @@ uno recibes un correo, para que sepas si no fuiste tú.
 
 En la pantalla del código puedes marcar **Recordar este navegador durante 30 días**. Está desactivado mientras no lo marques. Durante ese mes,
 este navegador omite el código; Google se sigue pidiendo siempre. Un navegador recordado nunca vale para volver a mostrar una
-clave ni para las páginas de administración, que siempre quieren un código nuevo. **Configuración → Seguridad** enumera los navegadores que
+clave, que siempre quiere un código nuevo. **Configuración → Seguridad** enumera los navegadores que
 recordaste, y **Olvidar** termina con uno al instante.
 
 ## ¿Dónde más pide un código? {#where-else-does-it-ask-for-a-code}
@@ -51,4 +51,4 @@ otra vez en el celular nuevo.
 
 ## ¿La administración tiene que usarlo? {#do-admins-have-to-use-it}
 
-Sí. El propio equipo de HabitForge no puede abrir una página de administración sin un código escrito en ese mismo inicio de sesión.
+Sí. El propio equipo de HabitForge no puede abrir una página de administración sin él.

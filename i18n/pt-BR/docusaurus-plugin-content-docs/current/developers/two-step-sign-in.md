@@ -34,7 +34,7 @@ um envia um e-mail a você, para você saber se não foi você.
 
 Na tela do código, você pode marcar **Lembrar deste navegador por 30 dias**. A opção fica desligada, a menos que você marque. Durante esse mês,
 este navegador pula o código; o Google continua sendo pedido todas as vezes. Um navegador lembrado nunca vale para mostrar uma
-chave de novo nem para as páginas de administração, que sempre querem um código novo. **Configurações → Segurança** lista os navegadores
+chave de novo, o que sempre pede um código novo. **Configurações → Segurança** lista os navegadores
 lembrados, e **Esquecer** encerra um na hora.
 
 ## Onde mais ele pede um código? {#where-else-does-it-ask-for-a-code}
@@ -51,4 +51,4 @@ configurá-lo de novo no celular novo.
 
 ## Quem administra precisa usá-lo? {#do-admins-have-to-use-it}
 
-Sim. A própria equipe do HabitForge não consegue abrir uma página de administração sem um código digitado naquele mesmo login.
+Sim. A própria equipe do HabitForge não consegue abrir uma página de administração sem ele.
